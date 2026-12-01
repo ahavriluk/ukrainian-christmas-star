@@ -13,6 +13,7 @@ const hashes = () => files.map(file => createHash('sha256').update(fs.readFileSy
 const before = hashes();
 const original = fs.readFileSync(originalPath, 'utf8');
 const input = JSON.parse(fs.readFileSync(path.join(kit, 'design-inputs.json'), 'utf8'));
+const report = JSON.parse(fs.readFileSync(path.join(root, 'base-kit', 'validation.json'), 'utf8'));
 assert.equal(input.revision, 'BETHLEHEM-M-APPLIQUE-LASER-02');
 const palette = { deep: '#12375C', gold: '#D4AF37', baby: '#A9D6ED' };
 const n = v => Number(v.toFixed(5));
@@ -115,6 +116,40 @@ ${text(800, 1253, 'Paint proposal only. Cutting geometry is unchanged. Keep glue
 const demo = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 608" role="img" aria-label="Three-colour paint proposal with independent rotor controls">${defs}<g id="blue-rotor">${blue}</g><g id="gold-rotor">${gold}</g><g id="fixed-relief" transform="translate(320 315)">${fixed}</g></svg>`;
 fs.writeFileSync(path.join(out, 'assembly-front.svg'), demo.replace('viewBox=', 'width="640mm" height="608mm" viewBox=')
   .replace(`${defs}`, `<title>Current Christmas star with fixed Bethlehem relief and revised rotating M</title><desc>1:1 front reference, not a cutting file. Current gold-bordered blue faces, eight small stars on M and a stationary D1-D3 relief. Front bolt head hidden beneath D3; no printed nut cover.</desc>${defs}`) + '\n');
+const mount = report.handleMount;
+const handleTop = -mount.holeFromUntaperedEndMm, handleBottom = handleTop + mount.handleLengthMm;
+const frontCx = 360, frontCy = 400, starRadius = report.assembledEnvelopeMm.height / 2;
+const handleTopY = frontCy + handleTop, handleBottomY = frontCy + handleBottom;
+const dimension = (x1, y1, x2, y2) =>
+  `<path d="M${x1} ${y1} L${x2} ${y2} M${x1 - 7} ${y1 - 7} l14 14 M${x2 - 7} ${y2 - 7} l14 14" fill="none" stroke="#64727b" stroke-width="1.5"/>`;
+fs.writeFileSync(path.join(out, 'assembly-overview.svg'), `<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="${n(handleBottomY + 100)}mm" viewBox="0 0 900 ${n(handleBottomY + 100)}" role="img">
+<title>Complete Christmas-star assembly with its full-length stationary handle</title>
+<desc>Front elevation at 1:1 in this standalone SVG, not a cutting file. The actual current star artwork is drawn over the complete nominal ${mount.handleLengthMm} mm handle. Its cross-hole is ${mount.holeFromUntaperedEndMm} mm below the untapered end. The handle is not shortened or vertically compressed. Nominal maximum cylindrical handle envelope only; taper, physical hardware fit and strength remain unverified.</desc>
+${defs}<rect width="900" height="${n(handleBottomY + 100)}" fill="#f3efe7"/>
+<g font-family="Arial,sans-serif" fill="#263544">
+${text(450, 38, 'COMPLETE ASSEMBLY - FRONT', 27, true, 'middle')}
+${text(450, 66, 'Fixed handle and relief / independently rotating blue and gold stars', 18, false, 'middle')}
+<g data-complete-front="true" transform="translate(${frontCx} ${frontCy})">
+<rect data-full-handle="true" data-length-mm="${mount.handleLengthMm}" data-hole-from-end-mm="${mount.holeFromUntaperedEndMm}" x="${n(-mount.maximumHandleDiameterMm / 2)}" y="${handleTop}" width="${mount.maximumHandleDiameterMm}" height="${mount.handleLengthMm}" rx="3" fill="${palette.deep}" stroke="#263b4a" stroke-width=".6"/>
+${full}</g>
+${dimension(frontCx - starRadius, 96, frontCx + starRadius, 96)}
+${text(frontCx, 88, `${report.assembledEnvelopeMm.width} mm star`, 20, false, 'middle')}
+${dimension(55, frontCy - starRadius, 55, handleBottomY)}
+<text transform="translate(33 ${n((frontCy - starRadius + handleBottomY) / 2)}) rotate(-90)" text-anchor="middle" font-size="21">${n(starRadius + handleBottom)} mm overall, nominal</text>
+${dimension(735, handleTopY, 735, handleBottomY)}
+<text transform="translate(764 ${n((handleTopY + handleBottomY) / 2)}) rotate(-90)" text-anchor="middle" font-size="22">${mount.handleLengthMm} mm / 57 in - complete handle</text>
+<path d="M${n(frontCx + mount.maximumHandleDiameterMm / 2)} 900 H420" fill="none" stroke="#64727b" stroke-width="1.5"/>
+${text(430, 894, 'Stationary deep-blue handle', 20, true)}
+${text(430, 924, `Maximum diameter: ${mount.maximumHandleDiameterMm} mm`, 18)}
+${text(430, 965, `Axle: ${mount.holeFromUntaperedEndMm} mm below the mount end`, 18)}
+${text(430, 995, 'Top end is hidden behind the star.', 18)}
+${text(430, 1065, 'Head hidden inside the fixed relief.', 18)}
+${text(430, 1095, 'Locking nut behind the handle.', 18)}
+${text(430, 1155, 'See the side view for depth', 18)}
+${text(430, 1185, 'and axle hardware.', 18)}
+${text(450, n(handleBottomY + 48), 'Uniform scale in both axes. Nominal cylindrical handle envelope; taper is not modelled.', 17, false, 'middle')}
+${text(450, n(handleBottomY + 78), 'Reference only, not a cutting file or a verified hardware/load specification.', 17, false, 'middle')}
+</g></svg>\n`);
 fs.writeFileSync(path.join(out, 'START-HERE.html'), `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Midnight and Winter Sky - 3 mm gold face borders</title><style>body{margin:0;background:#f3efe7;color:#263544;font:18px/1.5 system-ui,sans-serif}main{max-width:1300px;margin:auto;padding:28px}h1,h2{line-height:1.2}img,svg{max-width:100%;height:auto}table{border-collapse:collapse;width:100%}td,th{border:1px solid #c8b99a;padding:10px;text-align:left}a{color:#145b8b}.chip{display:inline-block;width:25px;height:25px;vertical-align:middle;border:1px solid #8e979d;margin-right:8px}.demo{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}label{display:block;margin:20px 0}input{width:100%}@media(max-width:800px){.demo{grid-template-columns:1fr}}</style><main><h1>Midnight and Winter Sky - 3 mm gold face borders</h1><p><b>Deep-blue and baby-blue plywood faces have a 3 mm-wide metallic-gold border along their outside outlines only.</b> Measure the border inward from the cut edge; it is visible from the front, not just on the sidewalls. Do not outline decorative cutouts. Gold parts remain gold throughout. Keep the eight rear rays deep blue and the eight front rays gold rather than alternating face colours around either rotor.</p><p><a href="colour-scheme.svg">Open the scalable paint board</a> | <a href="colour-scheme.png">Rendered picture</a>. Screen hex values are visual targets, not paint-brand matches or a metallic reflectance specification. The borders are shown at their actual 3 mm design width on the part geometry, not as new cuts or engraving. The angled centre view also shows gold outer sidewalls on nominal 3 mm plywood. Border width and material thickness are separate dimensions.</p><img src="colour-scheme.svg" alt="Full star with 3 mm-wide gold outer face borders on blue parts, plus an angled centre detail"/>
 <h2>Face-colour key</h2><p><b>The table specifies the main face colours. Blue plywood gets a 3 mm gold outer face border and gold outer sidewalls, with no gold border around internal cutouts.</b></p><table><tr><th>Face colour</th><th>Parts</th><th>Placement</th></tr>${rows.map(([name, colour, ids, description]) => `<tr><td><span class="chip" style="background:${colour}"></span>${name}<br><code>${colour}</code></td><td>${ids}</td><td>${description}</td></tr>`).join('')}</table>
 <p>For the centre, rear to front: <b>deep-blue M, gold D1, baby-blue D2, gold D3</b>. M and D2 each get the same 3 mm-wide gold outer face border. The eight small glued stars and existing narrow circular border on M remain gold. C is hidden; leave its bonding/contact surfaces bare. Suggested finishes: satin deep blue and baby blue, metallic gold. No new engraving or decorative cutter paths are required.</p>

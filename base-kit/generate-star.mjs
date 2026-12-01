@@ -427,40 +427,41 @@ function layerRange(item, t) {
   return range.map(z => n(offset + z));
 }
 
+function rotorLayers(rotor, t) {
+  const layers = new Map();
+  for (const item of production.filter(item => item.rotor === rotor)) {
+    const range = layerRange(item, t);
+    const key = range.join(',');
+    if (!layers.has(key)) layers.set(key, { range, items: [] });
+    layers.get(key).items.push(item);
+  }
+  return [...layers.values()].sort((a, b) => a.range[0] - b.range[0]).map(layer => {
+    const ids = layer.items.map(item => item.name).sort((a, b) =>
+      a.localeCompare(b, 'en', { numeric: true }));
+    const part = layer.items[0].part;
+    const rayLayer = layer.items.some(item => item.part === B || item.part === G);
+    const gold = rotor === 'gold';
+    return {
+      ...layer, ids,
+      label: rayLayer ? `${gold ? 'G1-G8 + C2' : 'B1-B8 + C1'}` : ids[0],
+      caption: rayLayer ? 'One ray/infill plane' :
+        part === T ? (ids[0].endsWith('1') ? 'Rear retainer' : 'Front retainer') :
+        part === H2 || part === GH ? 'Rear plate' :
+        part === H1 ? 'Front root cover' :
+        part === F ? 'Front window plate' : 'Medallion/front retainer',
+      radius: Math.max(...layer.items.flatMap(item =>
+        pointsOf(item.part.outer).map(p => Math.hypot(...p)))),
+      bore: rayLayer ? BORE : part.holes[0].r * 2,
+      fill: part === M ? '#12375c' : gold ? '#dfb03e' : '#145d99',
+    };
+  });
+}
+
 function sideViewSvg() {
   const m = mechanism(THICKNESS);
   const mount = handleMount(m);
   const t = THICKNESS;
-  const layersFor = rotor => {
-    const layers = new Map();
-    for (const item of production.filter(item => item.rotor === rotor)) {
-      const range = layerRange(item, t);
-      const key = range.join(',');
-      if (!layers.has(key)) layers.set(key, { range, items: [] });
-      layers.get(key).items.push(item);
-    }
-    return [...layers.values()].sort((a, b) => a.range[0] - b.range[0]).map(layer => {
-      const ids = layer.items.map(item => item.name).sort((a, b) =>
-        a.localeCompare(b, 'en', { numeric: true }));
-      const part = layer.items[0].part;
-      const rayLayer = layer.items.some(item => item.part === B || item.part === G);
-      const gold = rotor === 'gold';
-      return {
-        ...layer, ids,
-        label: rayLayer ? `${gold ? 'G1-G8 + C2' : 'B1-B8 + C1'}` : ids[0],
-        caption: rayLayer ? 'One ray/infill plane' :
-          part === T ? (ids[0].endsWith('1') ? 'Rear retainer' : 'Front retainer') :
-          part === H2 || part === GH ? 'Rear plate' :
-          part === H1 ? 'Front root cover' :
-          part === F ? 'Front window plate' : 'Medallion/front retainer',
-        radius: Math.max(...layer.items.flatMap(item =>
-          pointsOf(item.part.outer).map(p => Math.hypot(...p)))),
-        bore: rayLayer ? BORE : part.holes[0].r * 2,
-        fill: part === M ? '#12375c' : gold ? '#dfb03e' : '#145d99',
-      };
-    });
-  };
-  const blueLayers = layersFor('blue'), goldLayers = layersFor('gold');
+  const blueLayers = rotorLayers('blue', t), goldLayers = rotorLayers('gold', t);
   const hardware = [
     { id: 'BH', range: mount.headRangeZMm, radius: BOLT_AF / 2, bore: 0, fill: '#454b50' },
     { id: 'W1', range: mount.headWasherRangeZMm, radius: WASHER_OD / 2, bore: WASHER_ID, fill: '#69747d' },
@@ -820,7 +821,7 @@ function instructionsHtml(report, centre) {
 <style>
 body{margin:0;background:#f3efe7;color:#23303b;font:16px/1.6 system-ui,sans-serif}
 main{max-width:1060px;margin:auto;padding:28px}h1{line-height:1.15;font-size:34px}
-h2{margin-top:32px}a{color:#145d99}.hero{display:block;width:min(100%,760px);height:auto;margin:auto}
+h2{margin-top:32px}a{color:#145d99}.hero{display:block;width:auto;max-width:100%;height:auto;max-height:min(1000px,85vh);margin:auto}
 .side{width:100%;height:auto}.controls{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:14px;background:white}
 .controls label{display:block}.controls input{width:100%}
 .notice{border-left:5px solid #c18b1b;background:#fff5da;padding:15px 20px}
@@ -846,11 +847,20 @@ This revision uses <b>two bearings total</b>. M is both the gold medallion and i
 Two eight-ray stars, botanical openings, baby-blue window plates and a fixed gold/baby-blue/gold Bethlehem relief.
 The deep-blue M has its circular border and eight glued stars, not the old engraved star or crosses.
 Blue and gold paint colours are separate from laser-operation colours.</p>
-<img class="hero" data-current-front src="../christmas-star-colour-scheme/assembly-front.svg" alt="Current star: three-tier stationary Bethlehem centre, eight accents on rotating M and 3 mm gold borders on blue faces">
+<h2>Complete assembly, including the full handle</h2>
+<img class="hero" data-current-overview src="../christmas-star-colour-scheme/assembly-overview.svg" alt="Complete front assembly: 550 mm star and full-length 1447.8 mm deep-blue handle, with the axle 40 mm below the mounting end">
+<p><a href="../christmas-star-colour-scheme/assembly-overview.svg">Open the complete front assembly</a>.
+The full nominal ${fmt(mount.handleLengthMm)} mm handle is shown without a break or shortened length.
+Its top is hidden behind the star; the axle is ${fmt(mount.holeFromUntaperedEndMm)} mm below that end.
+The handle does not rotate. The enlarged front detail below is deliberately separate from this complete view.</p>
+<h2>Star-face detail</h2>
+<img class="side" data-current-front src="../christmas-star-colour-scheme/assembly-front.svg" alt="Enlarged star face only: three-tier stationary Bethlehem centre, eight accents on rotating M and 3 mm gold borders on blue faces">
 <p><a href="../christmas-star-colour-scheme/START-HERE.html">Open the current interactive view to turn each rotor independently</a>.
 The initial ray offset is 22.5 degrees, not a fixed connection. M and its small stars turn with gold; the large relief stays fixed.</p>
-<p><b>Reference scales:</b> the standalone current front SVG is 1:1. The current centre section preserves the same scale
-in both axes; its clamp-path boxes are explicitly schematic. Browser images resize these references.
+<p><b>Reference scales:</b> the standalone front overview and star-face SVGs are 1:1.
+The side drawing includes an unbroken full-length handle and two full-diameter rotor envelopes,
+plus separately enlarged axle and centre details. Every geometric view preserves the same scale
+in both axes; only the labelled clamp-path boxes are schematic. Browser images resize these references.
 Use cutting SVGs, not an illustration, for machine dimensions.</p>
 <div class="notice"><b>Digital fabrication template, not a physically tested prototype.</b>
 Geometry and SVG rendering are checked; actual plywood, kerf, bearings, glue joints and axle assembly must be trial-fitted.
@@ -904,9 +914,11 @@ not in a cartridge behind it. Its axial midpoint coincides with the middle ray/i
 An M8-compatible axle with smooth 8 mm bearing journals is preferable to bearing directly on screw threads.
 Secure the axle against rotation and axial movement through the approved wooden handle mount described below.
 Each star carries its own bearing outer race; both inner races and the three metal sleeves stay stationary.</p>
-<p><a href="current-assembly-side.svg">Open the current flipped-bolt assembly illustration</a>.
-The clamp-path row puts N1 behind the handle and BH inside the front star pockets.
-The front-centre section shows stationary C/D1-D3 separate from rotating M.
+<p><a href="current-assembly-side.svg">Open the complete current side assembly and enlarged axle details</a>.
+The overall view includes the full handle, both complete rotor envelopes and the front relief.
+The enlarged axle view shows all ten plywood layers, both bearings, four outer-race shims,
+three metal sleeves, three washers and the reversed head/nut arrangement at their actual nominal axial positions.
+The clamp-path row and front-centre section explain the stationary C/D1-D3 independently of rotating M.
 B1-B8 and C1 occupy one shared plane; G1-G8 and C2 occupy another.</p>
 <div class="good"><b>There are THREE stationary METAL sleeves, not plywood spacers.</b>
 <ul><li><b>S1 REAR (green): ${fmt(m.sleevesMm.rear)} mm</b>, W2 rear washer to BB1's rear inner race.</li>
@@ -919,7 +931,7 @@ Its ends touch the <b>inner races only</b>; it does not rotate with either star.
 It passes inside the wood openings, so its length is not the 12 mm bare-part gap or the ${fmt(m.starFaceGapMm)} mm large-plate gap.
 The drawing shows sleeves at their <b>12 mm maximum outside envelope</b> and a <b>nominal 8.2 mm bore</b>;
 this is not a verified hardware fit. Actual shaft clearance and the bearing inner-race contact land govern.</div>
-<img class="side" data-current-side src="current-assembly-side.svg" alt="Current assembly: rear locking nut, three stationary metal sleeves and front bolt head inside the fixed Bethlehem star">
+<img class="side" data-current-side src="current-assembly-side.svg" alt="Complete side assembly with full-length handle and both rotor envelopes; enlarged ten-layer axle stack, rear locking nut and front head inside the fixed Bethlehem star">
 <table><thead><tr><th>Assembly</th><th>Back-to-front plywood order</th><th>Own fasteners</th></tr></thead><tbody>
 <tr><td>Blue rotor, 13 pieces</td><td>BT1, H2, [B1-B8 and C1 in one plane], H1, BT2</td><td>Four M3 bolts through blue only</td></tr>
 <tr><td>Gold rotor, 13 pieces</td><td>GT1, GH, [G1-G8 and C2 in one plane], F, M</td><td>Four M3 bolts through gold only</td></tr>
@@ -1504,7 +1516,8 @@ fs.writeFileSync(path.join(OUT, 'independent-rotation-side-view.svg'), sideView)
 for (const view of bearingFitViews) fs.writeFileSync(path.join(OUT, view.name), view.svg);
 fs.writeFileSync(path.join(OUT, 'validation.json'), JSON.stringify(report, null, 2) + '\n');
 const currentCentre = JSON.parse(fs.readFileSync(path.join(OUT, '..', 'bethlehem-star-laser-kit', 'design-inputs.json'), 'utf8'));
-fs.writeFileSync(path.join(OUT, 'current-assembly-side.svg'), currentSideView(report, currentCentre));
+fs.writeFileSync(path.join(OUT, 'current-assembly-side.svg'), currentSideView(report, currentCentre,
+  [...rotorLayers('blue', THICKNESS), ...rotorLayers('gold', THICKNESS)]));
 fs.writeFileSync(path.join(OUT, 'START-HERE.html'), instructionsHtml(report, currentCentre));
 console.log(JSON.stringify({ outputDirectory: OUT, parts: production.length, sheets: sheets.length,
   closedCutContours: report.productionContours, minimumWoodBridgeMm: report.minimumWebMm,

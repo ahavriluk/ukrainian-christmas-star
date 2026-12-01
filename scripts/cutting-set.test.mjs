@@ -72,6 +72,7 @@ test('regenerated assembly guide uses the flipped bolt and Bethlehem front finis
 
 test('main guide displays only current front, side and seven production-sheet illustrations', () => {
   const guide = read('base-kit', 'START-HERE.html');
+  assert.match(guide, /data-current-overview src="\.\.\/christmas-star-colour-scheme\/assembly-overview\.svg"/);
   assert.match(guide, /data-current-front src="\.\.\/christmas-star-colour-scheme\/assembly-front\.svg"/);
   assert.match(guide, /data-current-side src="current-assembly-side\.svg"/);
   assert.equal([...guide.matchAll(/data-current-sheet="\d+"/g)].length, 7);
@@ -86,6 +87,52 @@ test('main guide displays only current front, side and seven production-sheet il
   for (const id of ['D1', 'D2', 'D3', ...Array.from({ length: 8 }, (_, i) => `MS${i + 1}`)]) {
     assert.match(front, new RegExp(`data-paint-part="${id}"`));
   }
+});
+
+test('complete front and side views retain the full handle at uniform scale', () => {
+  const { handleMount: mount } = JSON.parse(read('base-kit', 'validation.json'));
+  const front = read('christmas-star-colour-scheme', 'assembly-overview.svg');
+  const side = read('base-kit', 'current-assembly-side.svg');
+  for (const svg of [front, side]) {
+    const handles = [...svg.matchAll(/<g data-full-handle[^>]*>|<rect data-full-handle[^>]*>/g)];
+    assert(handles.length > 0, 'Missing the actual handle geometry, not merely a HANDLE label');
+    for (const [handle] of handles) {
+      assert.match(handle, new RegExp(`data-length-mm="${mount.handleLengthMm}"`));
+      assert.match(handle, new RegExp(`data-hole-from-end-mm="${mount.holeFromUntaperedEndMm}"`));
+    }
+  }
+  const frontHandle = front.match(/<rect data-full-handle[^>]*>/)[0];
+  assert.match(frontHandle, new RegExp(`y="${-mount.holeFromUntaperedEndMm}"`));
+  assert.match(frontHandle, new RegExp(`height="${mount.handleLengthMm}"`));
+  assert(front.indexOf('data-full-handle') < front.indexOf('data-paint-part="B1"'), 'Handle must be behind the rotors');
+  assert.match(side, /data-full-side="true" data-view-scale="0.8" transform="translate\(230 350\) scale\(0.8\)"/);
+  assert.match(side, /data-axle-detail="true" clip-path="url\(#axle-crop\)"/);
+  const fullHandleBottom = mount.handleLengthMm - mount.holeFromUntaperedEndMm;
+  assert(side.includes(`V${fullHandleBottom} H${mount.handleFullRangeZMm[0]}`), 'Full side handle must not be a cropped fragment');
+});
+
+test('complete side model includes both production rotor stacks and the reversed hardware', () => {
+  const base = JSON.parse(read('base-kit', 'validation.json'));
+  const input = JSON.parse(read('bethlehem-star-laser-kit', 'design-inputs.json'));
+  const side = read('base-kit', 'current-assembly-side.svg');
+  const parts = [...side.matchAll(/data-model-part="([^"]+)" data-z-mm="([^"]+)"/g)]
+    .map(([, ids, range]) => ({ ids: ids.split(' '), range: range.split(' ').map(Number) }));
+  for (const component of base.mechanism.components) {
+    const matches = parts.filter(p => p.ids.includes(component.id));
+    assert.equal(matches.length, 2, `${component.id} must appear in both full side and axle detail`);
+    for (const match of matches) assert.deepEqual(match.range, component.zMm, component.id);
+  }
+  for (const id of ['BB1', 'GB1', 'S1', 'S2', 'S3', 'W1', 'W2', 'W3', 'C', 'D1', 'D2', 'D3',
+    'BH', 'blue-rear-shim', 'blue-front-shim', 'gold-rear-shim', 'gold-front-shim']) {
+    assert.equal(parts.filter(p => p.ids.includes(id)).length, 2, id);
+  }
+  const nut = parts.find(p => p.ids.includes('N1'));
+  const head = parts.find(p => p.ids.includes('BH'));
+  const carrier = parts.find(p => p.ids.includes('C'));
+  assert.equal(nut.range[1], base.handleMount.headWasherRangeZMm[0]);
+  assert(nut.range[1] < base.handleMount.handleSeatRangeZMm[0], 'Nut must be behind the handle');
+  assert.equal(head.range[0], carrier.range[1]);
+  assert.equal(head.range[0], base.handleMount.frontWasherRangeZMm[1] + input.plywoodThicknessMm);
 });
 
 test('current section derives carrier, pockets and head positions from current inputs', () => {
