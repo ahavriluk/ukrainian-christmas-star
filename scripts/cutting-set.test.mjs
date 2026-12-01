@@ -69,3 +69,34 @@ test('regenerated assembly guide uses the flipped bolt and Bethlehem front finis
   assert(!guide.includes('assemble: <b>BH head, W1 washer, HANDLE'));
   assert.match(guide, /<details><summary>Legacy axle candidate and screening calculations/);
 });
+
+test('main guide displays only current front, side and seven production-sheet illustrations', () => {
+  const guide = read('base-kit', 'START-HERE.html');
+  assert.match(guide, /data-current-front src="\.\.\/christmas-star-colour-scheme\/assembly-front\.svg"/);
+  assert.match(guide, /data-current-side src="current-assembly-side\.svg"/);
+  assert.equal([...guide.matchAll(/data-current-sheet="\d+"/g)].length, 7);
+  assert(!guide.includes('printed-cover-front'));
+  assert(!/<img[^>]+src="(?:assembly-preview|independent-rotation-side-view)\.svg"/.test(guide));
+  assert(!guide.includes('each of the six production files'));
+  assert(!guide.includes('original engraved Bethlehem-star medallion'));
+  const front = read('christmas-star-colour-scheme', 'assembly-front.svg');
+  assert(front.indexOf('id="gold-rotor"') < front.indexOf('id="fixed-relief"'));
+  for (const id of ['D1', 'D2', 'D3', ...Array.from({ length: 8 }, (_, i) => `MS${i + 1}`)]) {
+    assert.match(front, new RegExp(`data-paint-part="${id}"`));
+  }
+});
+
+test('current section derives carrier, pockets and head positions from current inputs', () => {
+  const input = JSON.parse(read('bethlehem-star-laser-kit', 'design-inputs.json'));
+  const base = JSON.parse(read('base-kit', 'validation.json'));
+  const side = read('base-kit', 'current-assembly-side.svg');
+  const path = [...side.matchAll(/data-clamp-part="([^"]+)"/g)].map(m => m[1]);
+  assert.deepEqual(path, ['N1', 'W1', 'HANDLE', 'W2', 'S1', 'BB1', 'S2', 'GB1', 'S3', 'W3', 'C', 'BH']);
+  const positions = id => side.match(new RegExp(`data-section-part="${id}" data-z-mm="([^"]+)"`))[1].split(' ').map(Number);
+  const carrierRear = base.handleMount.frontWasherRangeZMm[1];
+  assert.deepEqual(positions('C'), [carrierRear, carrierRear + input.plywoodThicknessMm]);
+  const [headRear, headFront] = positions('BH');
+  assert.equal(headRear, positions('D1')[0]);
+  assert(Math.abs(headFront - headRear - input.assumedBoltHeadHeightMm) < .00001);
+  assert(headFront < positions('D3')[0]);
+});

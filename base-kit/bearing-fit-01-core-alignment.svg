@@ -28,7 +28,7 @@
 <path d="M740,453 L740,465" fill="none" stroke="#554c42" stroke-width="1.2"/>
 <path d="M848,453 L848,465" fill="none" stroke="#554c42" stroke-width="1.2"/><path d="M740,459 L848,459" fill="none" stroke="#554c42" stroke-width="1.2"/>
 <text x="794" y="484" text-anchor="middle" font-size="18" fill="#554c42">3t = 9 mm</text>
-<text x="30" y="519" font-size="18">All six bores: 22 mm nominal. Coupon-select a close SLIDING bearing fit, not a forced fit.</text>
+<text x="30" y="519" font-size="18">All six bores: 22 mm nominal. Verify a close SLIDING bearing fit, not a forced fit.</text>
 <text x="30" y="549" font-size="17">Use M3 alignment holes and a straight removable bore mandrel. Rays share the infill plane. Sections: 3:1.</text>
 <text x="30" y="583" font-size="15">Reference illustration only. Uniform scales; wood sections are cropped, not compressed. Verify actual fit before assembly.</text>
 </g></svg>

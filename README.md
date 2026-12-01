@@ -40,7 +40,7 @@ The layouts fit the intended approximately 498 x 319 mm machine area. A nominal 
 - This centre uses the bolt **head at the front and locking nut at the rear**. Retain the three stationary metal inner-race sleeves S1/S2/S3. Do not replace them with printed outer-race shims.
 - Current clamp path: **head - C - W3 - S3 - gold inner race - S2 - blue inner race - S1 - W2 - handle - W1 - rear locking nut**. No glue connects the fixed relief to M. CAP1 is for the alternative original front-nut arrangement, **not this centre**.
 
-Read the [current centre assembly guide](bethlehem-star-laser-kit/START-HERE.html) before the [base mechanical guide](base-kit/START-HERE.html#front-finish). Both guides specify the flipped bolt and Bethlehem front finish. The base guide's front-nut/CAP1 and engraved-M pictures and collapsed axle-screening section are legacy references only; they do not validate the current reversed-bolt hardware.
+Read the [current assembly guide](base-kit/START-HERE.html) and [centre assembly details](bethlehem-star-laser-kit/START-HERE.html). The assembly guide shows the current front view, flipped-bolt section and seven cutting sheets. Old front-nut/CAP1 and engraved-M drawings are linked only inside its closed legacy section, not shown as the current design.
 
 **Hardware compatibility:** the centre openings have no added fit allowance. A generic M8 bolt may have an 8 mm shank and a 13 mm head and therefore may not fit the specified 7.7 mm hole / 12.8 mm pockets. Match the actual measured bolt, smooth bearing-journal surfaces, head height, length and rear nut engagement to the design; do not force hardware into plywood. The nominal 6 mm hex cavity assumes a 5.5 mm head. These dimensions and the new plywood carrier's clamp-load path require physical verification.
 
@@ -50,6 +50,7 @@ Read the [current centre assembly guide](bethlehem-star-laser-kit/START-HERE.htm
 - [Bearing and equal shims](base-kit/bearing-fit-02-bearing-and-shims.svg)
 - [Outer-race versus inner-race contact zones](base-kit/bearing-fit-03-contact-zones.svg)
 - [Three stationary metal sleeves](base-kit/bearing-fit-04-stationary-sleeves.svg)
+- [Current flipped-bolt and Bethlehem-centre section](base-kit/current-assembly-side.svg)
 - [PETG outer-race shim guide](base-kit/SHIMS/START-HERE.html), [editable OpenSCAD](base-kit/SHIMS/ORS-shim.scad), [single-shim STL](base-kit/SHIMS/ORS-shim.stl) (four required)
 - [CAP1 CAD/reference](base-kit/CAP1/START-HERE.html), for the original front-nut alternative only
 - [Small-star glue-placement reference](bethlehem-star-laser-kit/GLUE-PLACEMENT-reference.svg) (print at 100%; not a toolpath)

@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { cap1Design, generateCap1 } from './CAP1/generate-cap1.mjs';
 import { SHIM_REFERENCE, shimDesign, generateShims } from './SHIMS/generate-shims.mjs';
+import { currentSideView } from './current-side-view.mjs';
 
 const OUT = path.dirname(fileURLToPath(import.meta.url));
 const boreArg = process.argv.find(arg => arg.startsWith('--bearing-bore='));
@@ -701,7 +702,7 @@ ${[['H2', 'C1', 'H1'], ['GH', 'C2', 'F']].map((ids, j) => ids.map((id, i) => {
 <text x="670" y="260" font-size="16">REAR</text><text x="895" y="260" font-size="16">FRONT</text>
 ${dimension(blueX, blueX + scale * 3 * t, 459, `3t = ${fmt(3 * t)} mm`)}
 ${dimension(goldX, goldX + scale * 3 * t, 459, `3t = ${fmt(3 * t)} mm`)}
-<text x="30" y="519" font-size="18">All six bores: ${fmt(BORE)} mm nominal. Coupon-select a close SLIDING bearing fit, not a forced fit.</text>
+<text x="30" y="519" font-size="18">All six bores: ${fmt(BORE)} mm nominal. Verify a close SLIDING bearing fit, not a forced fit.</text>
 <text x="30" y="549" font-size="17">Use M3 alignment holes and a straight removable bore mandrel. Rays share the infill plane. Sections: 3:1.</text>`);
   const bearingStart = m.blueBearingFacesZMm[0], bearingEnd = m.blueBearingFacesZMm[1];
   const sectionX = 360, sectionY = 250;
@@ -802,10 +803,17 @@ ${dimension(stackX(m.goldBearingFacesZMm[1]), stackX(m.stationaryWasherFacesZMm[
   return [first, second, third, fourth];
 }
 
-function instructionsHtml(report) {
+function instructionsHtml(report, centre) {
   const m = report.mechanism;
   const mount = report.handleMount;
   const m3 = mechanism(3), mEighth = mechanism(3.175);
+  const currentSheetCount = sheets.length + 1;
+  const currentPartCount = report.productionParts + 4 + centre.accentCentresMm.length;
+  const currentSheets = sheets.map(sheet => ({
+    name: sheet.name,
+    description: sheet.name.startsWith('sheet-04-') ? 'H2 and C2 only. The original engraved M is omitted.' : sheet.description,
+  }));
+  currentSheets.push({ name: 'sheet-07-bethlehem-centre.svg', description: 'Revised M, carrier C, fixed D1-D3 and eight MS star accents.' });
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rotor mechanism and current Bethlehem-star front finish</title>
@@ -823,34 +831,27 @@ table{border-collapse:collapse;width:100%;background:#fff}td,th{border:1px solid
 code{background:#e9e3da;padding:2px 5px}li{margin:7px 0}.red{color:#d00000}.blue{color:#0000c0}
 @media print{body{background:white}main{padding:0}.card{break-inside:avoid}a{color:inherit}}
 </style></head><body><main>
-<div class="notice"><b>BASE MECHANISM REFERENCE, not the current cutting package.</b>
-Use <a href="../START-HERE.html">the project start page</a> and <a href="../laser-current/manifest.json">current seven-sheet manifest</a>.
-The baseline drawings illustrate the original engraved M and front nut/CAP1 arrangement, not the current front finish.
-The current instructions below use the Bethlehem centre with the bolt head at the front and locking nut at the rear; CAP1 is not used.
-The base fit coupon is optional reference material, not part of the current cutting set.</div>
-<h1>Two independently rotating Christmas stars<br>IR4 handle mount - ${report.sheetCount}-sheet, 550 mm design</h1>
-<div class="notice"><b>IR4 adds the approved cross-bolt handle mount and identifies the fixed hardware.</b>
-All IR3 laser-cut files remain unchanged. <b>S1, the rear metal sleeve, is now 5 mm longer</b> to clear the round handle outside its flats.
-Do not use the previous S1 length or old four-bearing hub stacks.
+<div class="notice"><b>CURRENT DESIGN: Bethlehem-star centre and flipped bolt.</b>
+The bolt head is at the front inside the fixed star relief; the locking nut is at the rear behind the handle.
+There is no front nut or printed cover. Use <a href="../laser-current/manifest.json">the current seven-sheet manifest</a>
+or <a href="../START-HERE.html">the project start page</a>. Historical drawings are linked only under the closed legacy section below.</div>
+<h1>Ukrainian Christmas star<br>550 mm / ${currentSheetCount} sheets / stationary Bethlehem centre</h1>
+<div class="notice"><b>Two independent rotors behind a stationary layered centre.</b>
+The cross-bolt handle mount retains three stationary metal sleeves.
 Blue and gold remain <b>two separate structural assemblies</b>, each with <b>one bearing centred in its three-layer star core</b>
 and its own four M3 bolts. There are no separate rear bearing cartridges.
 There is <b>no glue or through-bolt connecting the two stars</b>. Only the stationary axle and inner-race sleeves are shared.
 This revision uses <b>two bearings total</b>. M is both the gold medallion and its front bearing retainer.</div>
 <p>Original traditional-style design, inspired by the supplied reference photos rather than tracing their floral pattern or printed artwork.
-Two eight-ray stars, botanical openings, gold window plates and an original engraved Bethlehem-star medallion.
-Blue and gold are paint suggestions, not laser-operation colors.</p>
-${assemblySvg().replace('<svg ', '<svg class="hero" ')}
-<div class="controls">
-<label for="blue-angle">Blue rotor: <output id="blue-value">0 deg</output><input id="blue-angle" type="range" min="0" max="360" value="0" step="1"></label>
-<label for="gold-angle">Gold rotor: <output id="gold-value">0 deg</output><input id="gold-angle" type="range" min="0" max="360" value="0" step="1"></label>
-</div>
-<p>Move either control independently. The initial ray offset is 22.5 degrees; it is <b>not a fixed connection</b>.
-The controls show the front projection only, not a physical bearing test. The medallion rotates with gold; the axle and cover stay fixed.</p>
-<p><b>Reference drawing scales:</b> the standalone front SVG is <b>1:1</b>.
-The assembly drawing has an overall view at <b>1:2</b>, a centre section at <b>3:1</b> and a handle cross-section at <b>3:1</b>;
-both preserve the same scale horizontally and vertically. The centre detail is cropped and enlarged, never flattened or stretched.
-Browser views, sheet thumbnails and PNG previews may resize these drawings. Use the standalone SVG at 100% and check its scale bars
-before measuring a print. These reference drawings are not cutting files.</p>
+Two eight-ray stars, botanical openings, baby-blue window plates and a fixed gold/baby-blue/gold Bethlehem relief.
+The deep-blue M has its circular border and eight glued stars, not the old engraved star or crosses.
+Blue and gold paint colours are separate from laser-operation colours.</p>
+<img class="hero" data-current-front src="../christmas-star-colour-scheme/assembly-front.svg" alt="Current star: three-tier stationary Bethlehem centre, eight accents on rotating M and 3 mm gold borders on blue faces">
+<p><a href="../christmas-star-colour-scheme/START-HERE.html">Open the current interactive view to turn each rotor independently</a>.
+The initial ray offset is 22.5 degrees, not a fixed connection. M and its small stars turn with gold; the large relief stays fixed.</p>
+<p><b>Reference scales:</b> the standalone current front SVG is 1:1. The current centre section preserves the same scale
+in both axes; its clamp-path boxes are explicitly schematic. Browser images resize these references.
+Use cutting SVGs, not an illustration, for machine dimensions.</p>
 <div class="notice"><b>Digital fabrication template, not a physically tested prototype.</b>
 Geometry and SVG rendering are checked; actual plywood, kerf, bearings, glue joints and axle assembly must be trial-fitted.
 The single-bearing cores are for a lightweight, hand-turned decorative star, not a motorized or high-speed rotor.
@@ -862,17 +863,16 @@ Do not add a motor, heavy ornaments or lights without separately reviewing the m
 <ul>
 <li><b>Wooden size:</b> 550 x 550 mm in the initial display. During rotation, tip corners sweep a circle of
 ${fmt(report.maximumSweptDiameterMm)} mm diameter. Allow room for that full sweep, plus any accessories.</li>
-<li><b>Stock:</b> ${report.sheetCount} nominal 12 x 20 inch (304.8 x 508 mm) birch sheets. Every production SVG is 498 x 304.8 mm,
+<li><b>Stock:</b> ${currentSheetCount} nominal 12 x 20 inch (304.8 x 508 mm) birch sheets. Every current cutting SVG is 498 x 304.8 mm,
 matching the smaller usable width of the machine and plywood, with at least 5 mm geometry margin.
 Check the physical sheet size and your clamps before cutting. Run with the 498 mm side along the machine's long axis.</li>
 <li><b>Calculation thickness:</b> ${THICKNESS} mm. Material sold as 1/8 inch is nominally 3.175 mm; measure every central
 lamination and use actual stack measurements. The tube lengths below depend on thickness. There are no thickness-dependent press-fit joints.</li>
-<li><b>Parts:</b> 26 production pieces: <b>13 blue-rotor pieces</b> and <b>13 gold-rotor pieces</b>.
-The floral ray outlines and 550 mm initial size are unchanged. H2/C1/H1 form the blue bearing seat; GH/C2/F form the gold seat.
-Their six centre openings are now bearing-sized, and M has an 18 mm retainer opening.</li>
-<li><a href="00-bearing-fit-coupon.svg">00-bearing-fit-coupon.svg</a>: 104 x 174 mm canvas; cut on scrap first.
-Nominal test holes are 21.6 through 22.3 mm in 0.1 mm increments. The numbers are line-engraved paths.</li>
-<li><a href="assembly-preview.svg">Front preview</a> and <a href="independent-rotation-side-view.svg">axial side view</a>
+<li><b>Parts:</b> ${currentPartCount} pieces: 26 structural rotor pieces, eight small accents glued to M,
+and four stationary centre parts C/D1/D2/D3. M remains the gold front bearing retainer with an 18 mm round opening.
+H2/C1/H1 form the blue bearing seat; GH/C2/F form the gold seat.</li>
+<li><b>No cutting coupon is included.</b> Use the actual measured material and hardware and dry-fit without forcing any opening.</li>
+<li><a href="../christmas-star-colour-scheme/assembly-front.svg">Current front preview</a> and <a href="current-assembly-side.svg">current flipped-bolt section</a>
 are reference illustrations only. <b>Do not send either preview to the laser.</b></li>
 </ul>
 <h2>Laser settings and import</h2>
@@ -884,19 +884,19 @@ the medallion measures <b>144 mm</b>, and each production document is <b>498 x 3
 Set blue to line mode, not fill/raster. Disable any other colors.</li>
 <li>Run blue engraving first, interior red openings next, and red part outlines last. SVG grouping is not a substitute
 for configuring the operation order in your laser software. No page rectangle or live text is present in the cut files.</li>
-<li>No kerf compensation is baked in. Make a material test and bearing-fit coupon using your actual cut settings.
+<li>No kerf compensation is baked in. Verify the actual laser kerf and hardware fit without forcing the parts.
 Do not interpret the displayed stroke width as the physical kerf. Do not prescribe laser power or speed without testing your specific machine.</li>
 <li>Keep the original scale. Globally scaling these files changes the bearing bores, screw holes and wood bridges.
 Use ventilation, manufacturer-recommended material settings and active fire supervision.</li>
 </ol>
-<h2>${report.sheetCount} production layouts</h2>
+<h2>${currentSheetCount} current production layouts</h2>
 <p>Sheets <b>01 and 02</b> each supply <b>four B rays and two G rays</b>.
 Sheet <b>03</b> supplies the <b>four remaining G rays</b>. Blue retainers BT1/BT2 are on sheet 01; gold rear retainer GT1 is on sheet 02.
-Cut <b>each of the six production files once</b>. Keep BT parts with blue and GT1/M with gold.
-These are the unchanged IR3 cutting layouts used with the IR4 mounting instructions.
-IDs in the colored thumbnails below are assembly labels only; they are not extra laser paths.</p>
-<div class="grid">${sheets.map((sheet, i) => `<section class="card"><h3><a href="${sheet.name}">Sheet ${String(i + 1).padStart(2, '0')}</a></h3>
-${sheetPreview(sheet)}<p>${sheet.description}</p></section>`).join('')}</div>
+Cut <b>each of the seven current files once</b>. Sheet 04 omits the original engraved M;
+sheet 07 supplies revised M, C/D1-D3 and the eight small accents. Keep BT parts with blue and GT1/M with gold.
+These thumbnails show the actual current cutting files, not the superseded source layouts.</p>
+<div class="grid">${currentSheets.map((sheet, i) => `<section class="card"><h3><a href="../laser-current/${sheet.name}">Sheet ${String(i + 1).padStart(2, '0')}</a></h3>
+<img class="side" data-current-sheet="${i + 1}" src="../laser-current/${sheet.name}" alt="Current cutting sheet ${i + 1}: ${esc(sheet.description)}"><p>${sheet.description}</p></section>`).join('')}</div>
 <h2>One centred bearing per star and a stationary axle</h2>
 <p>Use <b>two matching bearings</b>, each measured <b>8 mm ID x 21.94 mm OD x ${BEARING_WIDTH} mm width</b>:
 <b>BB1</b> for blue and <b>GB1</b> for gold. Each outer race seats directly in the reinforced star core,
@@ -904,12 +904,10 @@ not in a cartridge behind it. Its axial midpoint coincides with the middle ray/i
 An M8-compatible axle with smooth 8 mm bearing journals is preferable to bearing directly on screw threads.
 Secure the axle against rotation and axial movement through the approved wooden handle mount described below.
 Each star carries its own bearing outer race; both inner races and the three metal sleeves stay stationary.</p>
-<p><b>Legacy drawing:</b> <a href="independent-rotation-side-view.svg">open the original full-size labelled assembly diagram</a>.
-Its bolt-head, nut and CAP1 positions are superseded by <a href="#front-finish">the current Bethlehem front finish</a>.
-Panel A shows the true, thin side profile of the complete star. Panel B enlarges only the centre region, using a uniform scale.
-Its numbers 1-5 match the <b>rear-to-front layer table</b> in panel C, which identifies all 26 plywood pieces.
-B1-B8 and C1 occupy one shared plane; G1-G8 and C2 occupy another.
-Panel D is an end-section looking along the handle through the axle hole. The long handle is cropped, not compressed.</p>
+<p><a href="current-assembly-side.svg">Open the current flipped-bolt assembly illustration</a>.
+The clamp-path row puts N1 behind the handle and BH inside the front star pockets.
+The front-centre section shows stationary C/D1-D3 separate from rotating M.
+B1-B8 and C1 occupy one shared plane; G1-G8 and C2 occupy another.</p>
 <div class="good"><b>There are THREE stationary METAL sleeves, not plywood spacers.</b>
 <ul><li><b>S1 REAR (green): ${fmt(m.sleevesMm.rear)} mm</b>, W2 rear washer to BB1's rear inner race.</li>
 <li><b>S2 MIDDLE (red): ${fmt(m.sleevesMm.betweenRotors)} mm</b>, BB1's front inner race to GB1's rear inner race.</li>
@@ -921,7 +919,7 @@ Its ends touch the <b>inner races only</b>; it does not rotate with either star.
 It passes inside the wood openings, so its length is not the 12 mm bare-part gap or the ${fmt(m.starFaceGapMm)} mm large-plate gap.
 The drawing shows sleeves at their <b>12 mm maximum outside envelope</b> and a <b>nominal 8.2 mm bore</b>;
 this is not a verified hardware fit. Actual shaft clearance and the bearing inner-race contact land govern.</div>
-<img class="side" src="independent-rotation-side-view.svg" alt="Scaled handle assembly: individually identified S1 rear, S2 middle and S3 front metal sleeves; three washers, bolt head, bearings, locking nut and cover concept; handle cross-section and all 26 plywood IDs">
+<img class="side" data-current-side src="current-assembly-side.svg" alt="Current assembly: rear locking nut, three stationary metal sleeves and front bolt head inside the fixed Bethlehem star">
 <table><thead><tr><th>Assembly</th><th>Back-to-front plywood order</th><th>Own fasteners</th></tr></thead><tbody>
 <tr><td>Blue rotor, 13 pieces</td><td>BT1, H2, [B1-B8 and C1 in one plane], H1, BT2</td><td>Four M3 bolts through blue only</td></tr>
 <tr><td>Gold rotor, 13 pieces</td><td>GT1, GH, [G1-G8 and C2 in one plane], F, M</td><td>Four M3 bolts through gold only</td></tr>
@@ -971,6 +969,10 @@ The old head-to-bearing and front-nut calculations below do not verify this reve
 The current 7.7 mm carrier hole and 12.8 mm across-flats pockets also do not accept every generic M8 bolt.
 Use <a href="../bethlehem-star-laser-kit/START-HERE.html">the current centre guide</a> and measured hardware; never force the fit.</p>
 <details><summary>Legacy axle candidate and screening calculations - original front-nut arrangement only</summary>
+<p><a href="independent-rotation-side-view.svg">Archived original side drawing</a> |
+<a href="assembly-preview.svg">Archived engraved-M front drawing</a> |
+<a href="CAP1/START-HERE.html">Superseded CAP1 cover CAD</a>.
+These are not the current design and are not displayed in the main guide.</p>
 <table><thead><tr><th>Fixed hardware</th><th>Selected nominal dimensions / source</th></tr></thead><tbody>
 <tr><td>BH and axle: partial-thread M8 x 1.25 hex bolt</td><td><a href="https://belmetric.com/m8x1-25-hex-head-cap-screw-a2-70-stainless-din-931-933/">BelMetric: select Partial Thread, 100 mm</a>,
 SKU BR8X100PSS. <a href="https://belmetric.com/content/A-PDF_Drawings/BR8X100PSS.pdf/">Supplier drawing</a>:
@@ -1011,7 +1013,7 @@ Trial-build the mount and bearing cores under the intended decorative-star load 
 Check for splitting, pole flex, axle loosening and wobble. Do not treat the bolt grade or dimensional checks as a mounting load rating.</p>
 <h2 id="bearing-fit">Bearing fit and the three stationary metal sleeves</h2>
 <p>H2, C1, H1, GH, C2 and F have <b>${BORE.toFixed(2)} mm nominal</b> centre bores.
-Cut the coupon with your actual laser settings; choose a close sliding fit and change all <b>six</b> bores if needed.
+Verify a close sliding fit with the actual cut material; any bore adjustment must stay consistent across all <b>six</b> bores.
 Do not force bearings into plywood. BT1, BT2, GT1 and M have <b>18 mm openings</b> to retain the outer-race rim.
 M's larger centre opening is intentional; it now also retains the gold bearing.
 All central M3 holes are 3.4 mm on a 50 x 50 mm square.</p>
@@ -1109,12 +1111,14 @@ swept volume, and repeat the complete rotation test. Do not motorize this untest
 <p><b>Centred support geometry:</b> BB1's midpoint coincides with the B/C1 plane, and GB1's midpoint with the G/C2 plane.
 The checks verify the six bearing-seat openings, four retainer faces, equal front/rear shim gaps and five-plywood-layer clamp stack per rotor.
 This verifies placement, not the bearing's moment stiffness, the wood's strength, or suitability under the actual handling load.</p>
-<p><b>Independent rotation:</b> every one of the 26 plywood pieces is assigned to exactly one rotor and an axial layer.
+<p><b>Independent rotation of the base mechanism:</b> each of the 26 structural rotor pieces has an assigned rotor and axial layer.
 The complete blue envelope, including bounded M3 hardware, ends before the complete gold envelope starts.
 Their ${fmt(m.minimumAllAngleClearanceMm)} mm axial separation proves noncontact for <b>all relative rotation angles</b>,
 not just the display pose. The check is conditional on actual hardware staying inside its stated envelope; it is not a physical test.</p>
-<p>${report.productionParts} production parts; ${report.productionContours} closed production cut contours;
-${report.sheetCount} full-size sheet layouts. No duplicate cut contours, overlapping parts, intersecting holes,
+<p><a href="../laser-current/manifest.json">Current manifest</a>: ${currentPartCount} pieces on ${currentSheetCount} sheets.
+The base checks cover ${report.productionParts} structural parts and ${report.productionContours} cut contours;
+<a href="../bethlehem-star-laser-kit/validation.json">centre-kit checks</a> cover the revised M, accents and fixed relief.
+The consolidated manifest checks that each current piece occurs once. No duplicate cut contours, overlapping parts, intersecting holes,
 open cut paths, or nested retained islands. All cut geometry stays at least 5 mm inside its sheet.
 The narrowest computed retained-wood bridge is <b>${report.minimumWebMm.toFixed(2)} mm</b>
 (measured between separate contours, with curved circles sampled for validation). This does not certify physical strength.
@@ -1124,19 +1128,9 @@ clipping or CSS are required for cutting. The decorative preview and this guide 
 <p><a href="validation.json">Digital geometry validation results</a>. Source:
 <a href="generate-star.mjs">generate-star.mjs</a> (requires Node.js only).
 This guide and preview are reference material, not laser toolpaths.</p>
-<p>To regenerate this baseline from the project root:
-<code>node .\\base-kit\\generate-star.mjs --plywood-thickness=3 --bearing-bore=22</code>.
-Use measured thickness and a verified bore fit. This rewrites the base SVGs/guide/report, not the current centre or paint files.
-The published full-project build uses the nominal 3 mm baseline; changes to material or hardware require reviewing all dependent parts.</p>
-<script>
-for (const color of ['blue', 'gold']) {
-  const input = document.getElementById(color + '-angle');
-  input.addEventListener('input', () => {
-    document.getElementById(color + '-rotor').setAttribute('transform', 'rotate(' + input.value + ' 320 315)');
-    document.getElementById(color + '-value').textContent = input.value + ' deg';
-  });
-}
-</script>
+<p>To regenerate the complete current project from its root, run <code>npm run build</code>, then <code>npm test</code>.
+This updates the current guide, front/section illustrations, centre kit and consolidated cutting sheets together.
+The published build uses nominal 3 mm stock; changes to material or hardware require reviewing all dependent parts.</p>
 </main></body></html>`;
 }
 
@@ -1510,7 +1504,9 @@ fs.writeFileSync(path.join(OUT, 'assembly-preview.svg'), frontView);
 fs.writeFileSync(path.join(OUT, 'independent-rotation-side-view.svg'), sideView);
 for (const view of bearingFitViews) fs.writeFileSync(path.join(OUT, view.name), view.svg);
 fs.writeFileSync(path.join(OUT, 'validation.json'), JSON.stringify(report, null, 2) + '\n');
-fs.writeFileSync(path.join(OUT, 'START-HERE.html'), instructionsHtml(report));
+const currentCentre = JSON.parse(fs.readFileSync(path.join(OUT, '..', 'bethlehem-star-laser-kit', 'design-inputs.json'), 'utf8'));
+fs.writeFileSync(path.join(OUT, 'current-assembly-side.svg'), currentSideView(report, currentCentre));
+fs.writeFileSync(path.join(OUT, 'START-HERE.html'), instructionsHtml(report, currentCentre));
 console.log(JSON.stringify({ outputDirectory: OUT, parts: production.length, sheets: sheets.length,
   closedCutContours: report.productionContours, minimumWoodBridgeMm: report.minimumWebMm,
   bearingSeatNominalMm: BORE, revision: report.revision, bearings: mechanismReport.bearingCount,
