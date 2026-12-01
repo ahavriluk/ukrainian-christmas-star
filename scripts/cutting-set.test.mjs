@@ -77,6 +77,8 @@ test('main guide displays only current front, side and seven production-sheet il
   assert.equal([...guide.matchAll(/data-current-sheet="\d+"/g)].length, 7);
   assert(!guide.includes('printed-cover-front'));
   assert(!/<img[^>]+src="(?:assembly-preview|independent-rotation-side-view)\.svg"/.test(guide));
+  const activeGuide = guide.replace(/<details\b[^>]*>[\s\S]*?<\/details>/g, '');
+  assert(!/href="(?:assembly-preview\.svg|independent-rotation-side-view\.svg|CAP1\/)/.test(activeGuide));
   assert(!guide.includes('each of the six production files'));
   assert(!guide.includes('original engraved Bethlehem-star medallion'));
   const front = read('christmas-star-colour-scheme', 'assembly-front.svg');
