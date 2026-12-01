@@ -54,3 +54,18 @@ test('paint borders remain inside outside outlines and never add cutter operatio
     assert.equal([...borderPath.matchAll(/[Mm](?=[-+\d])/g)].length, 1, id);
   }
 });
+
+test('regenerated assembly guide uses the flipped bolt and Bethlehem front finish', () => {
+  const guide = read('base-kit', 'START-HERE.html');
+  const finish = guide.match(/<h2 id="front-finish">([\s\S]*?)<h2 id="bearing-fit">/)?.[1];
+  assert(finish, 'Missing current front-finish section');
+  assert.match(finish, /Front finish: stationary Bethlehem-star laser SVG kit/);
+  assert.match(finish, /BH bolt head at the front, N1 steel locking nut at the rear/);
+  assert.match(finish, /BH head - C - W3 - S3 - GB1 inner race - S2 - BB1 inner race - S1 - W2 - HANDLE - W1 - N1 rear locking nut/);
+  assert.match(finish, /\.\.\/bethlehem-star-laser-kit\/START-HERE\.html/);
+  assert.match(finish, /Do not glue or screw the fixed relief to M or either rotor/);
+  assert(!guide.includes('Front finish: steel locking nut with a removable printed cover'));
+  assert(!guide.includes('Install <b>BH bolt head - W1 washer - HANDLE'));
+  assert(!guide.includes('assemble: <b>BH head, W1 washer, HANDLE'));
+  assert.match(guide, /<details><summary>Legacy axle candidate and screening calculations/);
+});

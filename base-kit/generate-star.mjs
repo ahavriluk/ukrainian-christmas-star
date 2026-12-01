@@ -808,7 +808,7 @@ function instructionsHtml(report) {
   const m3 = mechanism(3), mEighth = mechanism(3.175);
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IR4 - labelled handle mount and front nut for independent Christmas stars</title>
+<title>Rotor mechanism and current Bethlehem-star front finish</title>
 <style>
 body{margin:0;background:#f3efe7;color:#23303b;font:16px/1.6 system-ui,sans-serif}
 main{max-width:1060px;margin:auto;padding:28px}h1{line-height:1.15;font-size:34px}
@@ -825,8 +825,8 @@ code{background:#e9e3da;padding:2px 5px}li{margin:7px 0}.red{color:#d00000}.blue
 </style></head><body><main>
 <div class="notice"><b>BASE MECHANISM REFERENCE, not the current cutting package.</b>
 Use <a href="../START-HERE.html">the project start page</a> and <a href="../laser-current/manifest.json">current seven-sheet manifest</a>.
-This baseline illustrates the original engraved M and front nut/CAP1 arrangement.
-The current Bethlehem centre replaces M's artwork, reverses the axle head/nut arrangement, and does not use CAP1.
+The baseline drawings illustrate the original engraved M and front nut/CAP1 arrangement, not the current front finish.
+The current instructions below use the Bethlehem centre with the bolt head at the front and locking nut at the rear; CAP1 is not used.
 The base fit coupon is optional reference material, not part of the current cutting set.</div>
 <h1>Two independently rotating Christmas stars<br>IR4 handle mount - ${report.sheetCount}-sheet, 550 mm design</h1>
 <div class="notice"><b>IR4 adds the approved cross-bolt handle mount and identifies the fixed hardware.</b>
@@ -904,7 +904,8 @@ not in a cartridge behind it. Its axial midpoint coincides with the middle ray/i
 An M8-compatible axle with smooth 8 mm bearing journals is preferable to bearing directly on screw threads.
 Secure the axle against rotation and axial movement through the approved wooden handle mount described below.
 Each star carries its own bearing outer race; both inner races and the three metal sleeves stay stationary.</p>
-<p><a href="independent-rotation-side-view.svg">Open the full-size labelled assembly diagram</a>.
+<p><b>Legacy drawing:</b> <a href="independent-rotation-side-view.svg">open the original full-size labelled assembly diagram</a>.
+Its bolt-head, nut and CAP1 positions are superseded by <a href="#front-finish">the current Bethlehem front finish</a>.
 Panel A shows the true, thin side profile of the complete star. Panel B enlarges only the centre region, using a uniform scale.
 Its numbers 1-5 match the <b>rear-to-front layer table</b> in panel C, which identifies all 26 plywood pieces.
 B1-B8 and C1 occupy one shared plane; G1-G8 and C2 occupy another.
@@ -945,7 +946,7 @@ end fasteners its envelope is ${fmt(m.goldEnvelopeZMm[1] - m.blueEnvelopeZMm[0])
 The fixed washer contact faces span ${fmt(m.stationaryWasherFaceSpanMm)} mm, before adding washer/nut thickness,
 handle clamping thickness and thread engagement. Measure these to confirm the nominal axle selection below.</li>
 </ul>
-<h2>Chosen handle mount and nominal axle selection</h2>
+<h2>Handle mount with the reversed bolt</h2>
 <p>Handle: <a href="https://www.homedepot.com/p/57-in-Tapered-Utility-Handle-with-1-13-in-Diameter-78755-947/331033737">57-inch tapered utility handle, model 78755-947</a>.
 Listed nominal length is ${fmt(HANDLE_LENGTH)} mm and diameter ${fmt(HANDLE_DIAMETER)} mm.
 <b>Use the full-width UNTAPERED end for the mount.</b> Measure the maximum actual diameter over the portion behind the swept star;
@@ -958,11 +959,18 @@ Use a clamped jig; keep the hole centred and avoid split, cracked or damaged woo
 <li>The calculated seat-to-seat thickness is <b>${fmt(mount.seatToSeatMm)} mm</b>.
 The flat width is <b>${fmt(mount.flatWidthMm)} mm</b>, supporting the 16 mm washer without bridging the curved wood.
 Measure the finished seats; do not use the nominal round diameter as the mounting thickness.</li>
-<li>Install <b>BH bolt head - W1 washer - HANDLE - W2 washer - S1</b> from rear to front.
-W1 spreads the bolt-head contact on the rear flat; W2 seats on the front flat and contacts S1.
+<li>The current rear-to-front handle sequence is <b>N1 rear locking nut - W1 washer - HANDLE - W2 washer - S1</b>.
+W1 spreads the rear locking-nut contact on the rear flat; W2 seats on the front flat and contacts S1.
+BH is now at the front inside the stationary Bethlehem centre, not behind the handle.
 The whole unflattened handle is calculated to remain <b>${fmt(mount.minimumHandleEnvelopeClearanceMm)} mm</b> behind the rear rotating fastener envelope.
 Check the real handle, paint, bending and hardware at all rotor angles; maintain at least 5 mm actual clearance.</li>
 </ol>
+<p><b>Recheck the actual reversed axle:</b> both bearings must sit on suitably fitting smooth journals,
+and the rear locking nut must fully engage without bottoming on the shank or thread runout.
+The old head-to-bearing and front-nut calculations below do not verify this reversed arrangement.
+The current 7.7 mm carrier hole and 12.8 mm across-flats pockets also do not accept every generic M8 bolt.
+Use <a href="../bethlehem-star-laser-kit/START-HERE.html">the current centre guide</a> and measured hardware; never force the fit.</p>
+<details><summary>Legacy axle candidate and screening calculations - original front-nut arrangement only</summary>
 <table><thead><tr><th>Fixed hardware</th><th>Selected nominal dimensions / source</th></tr></thead><tbody>
 <tr><td>BH and axle: partial-thread M8 x 1.25 hex bolt</td><td><a href="https://belmetric.com/m8x1-25-hex-head-cap-screw-a2-70-stainless-din-931-933/">BelMetric: select Partial Thread, 100 mm</a>,
 SKU BR8X100PSS. <a href="https://belmetric.com/content/A-PDF_Drawings/BR8X100PSS.pdf/">Supplier drawing</a>:
@@ -972,35 +980,32 @@ SKU BR8X100PSS. <a href="https://belmetric.com/content/A-PDF_Drawings/BR8X100PSS
 <tr><td>N1: front steel nylon-insert locking nut</td><td><a href="https://belmetric.com/nylon-locking-nut-a2-stainless-din-985/">BelMetric NN8SS: select M8 x 1.25</a>.
 <a href="https://belmetric.com/content/A-PDF_Drawings/NN8SS.pdf/">Supplier drawing</a>: 13 mm across flats, 8 mm total height.</td></tr>
 </tbody></table>
-<div class="notice"><b>The 100 mm bolt is a NOMINAL candidate, not a verified precision bearing axle.</b>
-Your previous Amazon bolt is fully threaded and is not the chosen final axle.
+<div class="notice"><b>The original 100 mm bolt is a NOMINAL legacy candidate, not a verified axle for the Bethlehem centre.</b>
+A fully threaded bolt is not the chosen smooth-journal arrangement.
 Both bearings must sit entirely on a suitably fitting smooth journal.
-At the current dimensions the last bearing ends ${fmt(mount.lastBearingDistanceFromHeadMm)} mm from the underside of the bolt head,
-and the front nut seats ${fmt(mount.nutSeatDistanceFromHeadMm)} mm from it.
+At the baseline model dimensions the last bearing ends ${fmt(mount.lastBearingDistanceFromHeadMm)} mm from the underside of the rear bolt head,
+and the original front nut seats ${fmt(mount.nutSeatDistanceFromHeadMm)} mm from it.
 Our screening interval for the measured smooth length is <b>${mount.measuredSmoothShankAcceptanceMm.map(fmt).join('-')} mm</b>;
 also turn the actual nut to its intended clamping position and check that it does not bottom on the shank/runout.
 The supplier's +/- 3 mm thread-length tolerance means <b>not every supplied bolt necessarily passes</b>.
 Test journal diameter, bearing fit and tilt; if loose or incompatible, stop and select a properly fitting axle, not packing across the bearing seals.</div>
-<p>After measuring the actual handle and plywood, regenerate from the parent folder (your home folder for the saved copy):
-<code>node .\\ukrainian-christmas-star-550mm\\generate-star.mjs --plywood-thickness=&lt;measured-mm&gt; --handle-diameter=&lt;measured-maximum-mm&gt; --bearing-bore=&lt;coupon-mm&gt;</code>.
-The nominal hardware checks deliberately stop on an incompatible mount rather than changing spacer lengths silently.</p>
-<h2>Front finish: steel locking nut with a removable printed cover</h2>
-<p><a href="CAP1/START-HERE.html"><b>Open CAP1 CAD and printing instructions</b></a>:
-<a href="CAP1/CAP1.scad">editable OpenSCAD CAD</a>,
-<a href="CAP1/CAP1.stl">printable STL</a> and <a href="CAP1/CAP1-dimensions.svg">dimensioned section</a>.
-Use <b>TPU 95A</b>; this retention lip is not intended for PLA or rigid PETG.</p>
-<p>The front sequence is <b>GB1 inner race - S3 - W3 steel washer - N1 steel locking nut - decorative CAP1 cover</b>.
-N1 secures the stationary clamp stack. CAP1 stays fixed with the axle, not either rotating star.
-Its prototype envelope is <b>${COVER_OD} mm diameter x ${fmt(mount.coverRangeZMm[1] - mount.coverRangeZMm[0])} mm long</b>
-with a nominal ${COVER_ID} mm cavity and 2 mm front wall.
-The bolt is calculated to project ${fmt(mount.frontThreadProjectionMm)} mm beyond N1 at the current dimensions.</p>
-<p><b>CAP1 CAD and STL are supplied as an unprinted, fit-test prototype.</b>
-Its flexible 15.2 mm throat stretches over W3's 16 mm outside rim and seats behind it, outside S3's contact land.
-It has nominal 1.5 mm bolt-tip clearance and 1.6 mm radial clearance to a 12 mm S3 sleeve.
-Verify the actual nut, washer, exposed thread and TPU print quality before installation.
-The cover must not sit between a washer and sleeve, carry clamp load or touch a rotor.
-Remove it by peeling the TPU rim off the washer, not twisting the locking nut.
-Fit and remove it without disturbing N1, then repeat both independent-rotation checks.</p>
+</details>
+<h2 id="front-finish">Front finish: stationary Bethlehem-star laser SVG kit</h2>
+<p><a href="../bethlehem-star-laser-kit/START-HERE.html"><b>Open the Bethlehem-star laser SVG kit and assembly instructions</b></a>.
+The bolt is flipped: <b>BH bolt head at the front, N1 steel locking nut at the rear</b>.
+There is no front locking nut or printed CAP1 cover in the current design.</p>
+<p>From the front toward the handle, the fixed clamp path is
+<b>BH head - C - W3 - S3 - GB1 inner race - S2 - BB1 inner race - S1 - W2 - HANDLE - W1 - N1 rear locking nut</b>.
+Carrier C sits against W3 and supports the head. D1 and D2 provide the aligned hex pockets; solid D3 covers the head.
+Dry-fit and check rear nut engagement, bearing journals and independent rotation before gluing D3 in place.</p>
+<p><b>M still rotates with the gold-ray rotor</b>, retaining its round 18 mm opening and four M3 mounting holes.
+C and D1/D2/D3 stay stationary. Do not glue or screw the fixed relief to M or either rotor.
+The eight small gold stars are glued to M and rotate with it.
+Cut only <a href="../laser-current/manifest.json">the current seven-sheet set</a>; its sheet 07 already contains these centre parts.</p>
+<img class="side" src="../bethlehem-star-laser-kit/appearance-preview.svg" alt="Current Bethlehem centre: revised rotating M with eight glued stars behind the stationary C and D1-D3 relief">
+<p><b>The carrier clamp load, plywood compression, head fit and relief stiffness remain physically unverified.</b>
+The original front-nut/CAP1 drawings and calculated bolt projections are legacy references only, not validation of the flipped bolt.
+<a href="CAP1/START-HERE.html">CAP1 CAD is retained only for that superseded arrangement</a>.</p>
 <p><b>This drilled wooden joint is not strength-rated or load-tested.</b>
 Trial-build the mount and bearing cores under the intended decorative-star load before cutting all rays.
 Check for splitting, pole flex, axle loosening and wobble. Do not treat the bolt grade or dimensional checks as a mounting load rating.</p>
@@ -1056,7 +1061,9 @@ preserve at least 5 mm running clearance after real projections, warp and runout
 <p>W2's nearest face is <b>11 mm behind BT1</b>; W3's nearest face is
 <b>6 mm ahead of M</b>. The extra rear clearance accounts for the round handle outside its 3 mm-deep flats.
 Check the whole handle against the swept rear hardware envelope, not only the flat at the axle hole.
-The M8 clamp load passes through <b>sleeves and inner races only</b>, not plywood, outer races or seals.
+Within the bearing stack the M8 clamp load passes through <b>sleeves and inner races only</b>, not rotating plywood, outer races or seals.
+In the current Bethlehem finish, the stationary plywood carrier C also carries the bolt-head load against W3;
+its strength and compression require a physical test.
 Check the entire clamp stack before applying locking hardware; do not preload the bearings by overtightening.</p>
 <h2>Assemble blue and gold on separate benches / flat cauls</h2>
 <ol>
@@ -1077,11 +1084,13 @@ Fit the removable rear retainer: BT1 on H2, GT1 on GH. Check bearing centring an
 Install <b>four M3 bolts per rotor</b>, from BT2's front face for blue or M's front face for gold to that rotor's rear retainer.
 Blue bolts terminate at BT1; gold bolts terminate at GT1. No M3 bolt spans both stars.
 Use snug, non-crushing clamping and enforce the 3 mm front / 4 mm rear hardware-projection limits.</li>
-<li>On the fixed axle, assemble: <b>BH head, W1 washer, HANDLE, W2 rear washer, S1 rear sleeve, BB1/blue rotor,
-S2 middle sleeve, GB1/gold rotor, S3 front sleeve, W3 front washer and N1 locking nut</b>.
-The sleeve ends contact the appropriate inner-race faces, never the rotating wood. Leave both stars free to choose any relative angle.</li>
-<li>Paint the blue sandwich blue and the gold sandwich gold as desired, keeping moving interfaces clean.
-The medallion and F/GH belong only to gold. The displayed 22.5-degree ray offset is a convenient pose, not a joint to glue or lock.</li>
+<li>For the current finish, use the flipped bolt with <b>BH head, C, W3, S3, GB1/gold rotor, S2, BB1/blue rotor,
+S1, W2, HANDLE, W1 and N1 rear locking nut</b>, listed front to rear.
+Assemble the fixed C/D1/D2/D3 relief using <a href="../bethlehem-star-laser-kit/START-HERE.html">the centre guide</a>.
+The sleeve ends contact the appropriate inner-race faces, never rotating wood. Leave both stars free to choose any relative angle.</li>
+<li>Follow <a href="../christmas-star-colour-scheme/START-HERE.html">the current deep-blue, gold and baby-blue paint guide</a>,
+keeping moving interfaces and glue lands clean. M and F/GH belong mechanically to the gold-ray rotor, regardless of paint colour.
+The displayed 22.5-degree ray offset is a convenient pose, not a joint to glue or lock.</li>
 </ol>
 <h2>Mandatory physical rotation checks before use</h2>
 <ol>
