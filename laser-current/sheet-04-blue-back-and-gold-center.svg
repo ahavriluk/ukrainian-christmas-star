@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="498mm" height="304.8mm" viewBox="0 0 498 304.8">
+<title>sheet-04-blue-back-and-gold-center.svg</title>
+<desc>Current sheet 04: H2 and C2 only. The original M cut and all original M engraving are omitted. Cut revised M on sheet 07. Units mm, 1:1, 498 x 304.8 mm. Red through cut, blue line engrave. No kerf compensation.</desc>
+<g id="ENGRAVE-BLUE" fill="none" stroke="#0000ff" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+<g id="engrave-H2"><path d="M94.7983,282.3037 L113,242.4 L181,242.4 L199.2017,282.3037"/><path d="M201.9436,281.168 L186.598,240.0812 L234.6812,191.998 L275.768,207.3436"/><path d="M276.9037,204.6017 L237,186.4 L237,118.4 L276.9037,100.1983"/><path d="M275.768,97.4564 L234.6812,112.802 L186.598,64.7188 L201.9436,23.632"/><path d="M199.2017,22.4963 L181,62.4 L113,62.4 L94.7983,22.4963"/><path d="M92.0564,23.632 L107.402,64.7188 L59.3188,112.802 L18.232,97.4564"/><path d="M17.0963,100.1983 L57,118.4 L57,186.4 L17.0963,204.6017"/><path d="M18.232,207.3436 L59.3188,191.998 L107.402,240.0812 L92.0564,281.168"/></g>
+
+</g>
+<g id="CUT-RED" fill="none" stroke="#ff0000" stroke-width="0.1">
+<g id="cut-H2" data-rotor="blue">
+<circle cx="147" cy="152.4" r="11"/>
+<circle cx="122" cy="177.4" r="1.7"/>
+<circle cx="172" cy="177.4" r="1.7"/>
+<circle cx="172" cy="127.4" r="1.7"/>
+<circle cx="122" cy="127.4" r="1.7"/>
+<circle cx="147" cy="152.4" r="142"/>
+</g>
+
+<g id="cut-C2" data-rotor="gold">
+<circle cx="354" cy="228" r="11"/>
+<circle cx="329" cy="253" r="1.7"/>
+<circle cx="379" cy="253" r="1.7"/>
+<circle cx="379" cy="203" r="1.7"/>
+<circle cx="329" cy="203" r="1.7"/>
+<circle cx="354" cy="228" r="67"/>
+</g>
+</g>
+</svg>

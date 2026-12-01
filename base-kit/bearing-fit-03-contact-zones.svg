@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260mm" height="150mm" viewBox="0 0 1040 600" role="img" aria-labelledby="fit-title fit-desc">
+<title id="fit-title">3. CHECK RETAINER OVERLAP AND SLEEVE CLEARANCE</title><desc id="fit-desc">Front-face overlay at 3:1: measured bearing OD 21.94 mm, measured outer-race boundary 18.35 mm, PETG shim 21.8 mm OD/18.55 mm ID, 18 mm retainer opening and maximum 12 mm metal sleeve. Other bearing internal dimensions remain unmodelled.</desc>
+<defs><clipPath id="blue-core-clip"><rect x="120" y="110" width="330" height="325"/></clipPath>
+<clipPath id="gold-core-clip"><rect x="650" y="110" width="330" height="325"/></clipPath>
+<clipPath id="bearing-pocket-clip"><rect x="330" y="90" width="265" height="320"/></clipPath>
+<clipPath id="sleeve-stack-clip"><rect x="70" y="100" width="560" height="285"/></clipPath></defs>
+<rect width="1040" height="600" fill="#f7f6f2"/>
+<g font-family="Arial,sans-serif" fill="#292721">
+<text x="30" y="35" font-size="25" font-weight="bold">3. CHECK RETAINER OVERLAP AND SLEEVE CLEARANCE</text>
+
+<text x="30" y="73" font-size="17">Front-face overlay, NOT an internal bearing/race drawing. Scale 3:1.</text>
+<g data-fit-scale="12" transform="translate(285 260) scale(12)">
+<circle r="10.97" fill="#d1d8de" stroke="#554c42" stroke-width=".08" data-fit-circle="bearing-od" data-diameter-mm="21.94"/>
+<path d="M-10.9,0 a10.9,10.9 0 1,0 21.8,0 a10.9,10.9 0 1,0 -21.8,0 Z M-9.275,0 a9.275,9.275 0 1,0 18.55,0 a9.275,9.275 0 1,0 -18.55,0 Z" fill="#ae6a36" fill-rule="evenodd"/>
+<circle r="9.175" fill="none" stroke="#bb3c31" stroke-width=".06" stroke-dasharray=".3 .15" data-fit-circle="outer-race-boundary" data-diameter-mm="18.35"/>
+<circle r="9" fill="none" stroke="#145d99" stroke-width=".12" stroke-dasharray=".4 .2" data-fit-circle="retainer-opening" data-diameter-mm="18"/>
+<circle r="6" fill="none" stroke="#23776b" stroke-width=".12" stroke-dasharray=".4 .2" data-fit-circle="max-sleeve-od" data-diameter-mm="12"/>
+<circle r="4" fill="#f7f6f2" stroke="#554c42" stroke-width=".08" data-fit-circle="bearing-id" data-diameter-mm="8"/>
+</g>
+<text x="510" y="142" font-size="18" font-weight="bold" fill="#ae6a36">Brown: PETG ring 21.8 OD / 18.55 ID</text>
+<text x="510" y="172" font-size="17">Red boundary 18.35 mm; 0.1 mm radial hole margin.</text>
+<path d="M500,154 L450,154 L395,194" fill="none" stroke="#ae6a36" stroke-width="1.2"/>
+<text x="510" y="231" font-size="18" font-weight="bold" fill="#145d99">Blue dashed circle: 18 mm retainer opening</text>
+<path d="M500,242 L420,242 L393,260" fill="none" stroke="#145d99" stroke-width="1.2"/>
+<text x="510" y="293" font-size="18" font-weight="bold" fill="#23776b">Green dashed circle: 12 mm MAXIMUM sleeve OD</text>
+<text x="510" y="323" font-size="17">Must also fit the ACTUAL inner-race contact land.</text>
+<path d="M500,307 L420,307 L357,260" fill="none" stroke="#23776b" stroke-width="1.2"/>
+<text x="510" y="382" font-size="18">White centre: measured 8 mm bearing bore</text>
+<path d="M500,394 L445,394 L285,293" fill="none" stroke="#554c42" stroke-width="1.2"/>
+<text x="30" y="451" font-size="18">18 mm opening - 12 mm sleeve = 3 mm radial clearance. Sleeve bore 8.1-8.3 mm is provisional.</text>
+<text x="30" y="493" font-size="18" font-weight="bold">Shims touch OUTER-race rims. Metal sleeves touch INNER races only. Retainer overlap: 1.97 mm.</text>
+<text x="30" y="531" font-size="17">Rim boundary is user-measured. Other race/land widths remain unknown. Inspect all four actual bearing faces.</text>
+<text x="30" y="583" font-size="15">Reference illustration only. Uniform scales; wood sections are cropped, not compressed. Verify actual fit before assembly.</text>
+</g></svg>

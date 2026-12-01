@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260mm" height="160mm" viewBox="0 0 1040 640" role="img" aria-labelledby="shim-title shim-desc">
+<title id="shim-title">ORS - printable PETG outer-race shim</title>
+<desc id="shim-desc">One flat ring, 21.8 mm OD, 18.55 mm ID, 1.01 mm thick. Print four. Both views use uniform 3:1 scale.</desc>
+<rect width="1040" height="640" fill="#f7f6f2"/>
+<g font-family="Arial,sans-serif" fill="#292721">
+<text x="30" y="38" font-size="25" font-weight="bold">ORS-PETG-01 - OUTER-RACE SHIM</text>
+<text x="30" y="72" font-size="18">Print FOUR separate identical rings. PETG. Measured-bearing prototype, not a precision metal shim.</text>
+<text x="250" y="111" text-anchor="middle" font-size="18" font-weight="bold">FACE VIEW - 3:1</text>
+<g transform="translate(250 260) scale(12)" data-shim-scale="12">
+<path data-shim-profile="face" fill="#ae6a36" fill-rule="evenodd" stroke="#554c42" stroke-width=".05"
+ d="M10.9,0 A10.9,10.9 0 1 0 -10.9,0 A10.9,10.9 0 1 0 10.9,0 Z M9.275,0 A9.275,9.275 0 1 0 -9.275,0 A9.275,9.275 0 1 0 9.275,0 Z"/>
+<circle r="9.175" fill="none" stroke="#bb3c31" stroke-width=".05" stroke-dasharray=".3 .15" data-shim-boundary-mm="18.35"/>
+</g>
+<path d="M119.19999999999999,412 V424 M380.8,412 V424 M119.19999999999999,418 H380.8" fill="none" stroke="#37434d"/>
+<text x="250" y="443" text-anchor="middle" font-size="18">Outside diameter 21.80 mm</text>
+<text x="30" y="485" font-size="18">Opening diameter: 18.55 mm</text>
+<text x="30" y="515" font-size="17" fill="#bb3c31">Red dashed: measured 18.35 mm rim boundary.</text>
+<text x="30" y="543" font-size="17">Hole clears this boundary by 0.10 mm radially.</text>
+<text x="630" y="111" text-anchor="middle" font-size="18" font-weight="bold">AXIAL SECTION - 3:1</text>
+<g transform="translate(625 260) scale(12)" data-shim-scale="12">
+<path data-shim-profile="section" fill="#ae6a36" fill-rule="evenodd" stroke="#554c42" stroke-width=".05"
+ d="M0,-10.9 H1.01 V10.9 H0 Z M0,-9.275 H1.01 V9.275 H0 Z"/>
+</g>
+<path d="M637.12,139 H700" fill="none" stroke="#554c42"/>
+<text x="713" y="143" font-size="18">Flat, square faces.</text>
+<text x="713" y="175" font-size="17">No countersink or taper.</text>
+<text x="713" y="237" font-size="18" font-weight="bold">1.625 mm radial ring width</text>
+<text x="713" y="270" font-size="17">No contact with shields</text>
+<text x="713" y="298" font-size="17">or bearing inner race.</text>
+<path d="M625,412 V424 M637.12,412 V424 M625,418 H637.12" fill="none" stroke="#37434d"/>
+<text x="631.06" y="443" text-anchor="middle" font-size="18">Thickness 1.010 mm</text>
+<text x="550" y="485" font-size="18">(9.000 mm pocket - 6.980 mm bearing) / 2</text>
+<text x="550" y="515" font-size="17">One ring at each bearing face; two bearings total.</text>
+<text x="550" y="543" font-size="17">Measure both finished faces; print fit must be checked.</text>
+<text x="30" y="590" font-size="17" font-weight="bold">Outer rings rotate with each star. S1, S2 and S3 remain METAL and stationary.</text>
+<text x="30" y="620" font-size="15">Reference drawing only, NOT laser toolpaths. Geometry is to scale; displayed/printed page size may vary.</text>
+</g></svg>

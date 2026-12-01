@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260mm" height="150mm" viewBox="0 0 1040 600" role="img" aria-labelledby="fit-title fit-desc">
+<title id="fit-title">4. THREE METAL SLEEVES - INNER-RACE CONTACT ONLY</title><desc id="fit-desc">Assembled centre at 2:1 with fixed washers W2 and W3. S1 15.01 mm, S2 20.02 mm, S3 10.01 mm. Grey wood context is cropped; bearing interior details omitted.</desc>
+<defs><clipPath id="blue-core-clip"><rect x="120" y="110" width="330" height="325"/></clipPath>
+<clipPath id="gold-core-clip"><rect x="650" y="110" width="330" height="325"/></clipPath>
+<clipPath id="bearing-pocket-clip"><rect x="330" y="90" width="265" height="320"/></clipPath>
+<clipPath id="sleeve-stack-clip"><rect x="70" y="100" width="560" height="285"/></clipPath></defs>
+<rect width="1040" height="600" fill="#f7f6f2"/>
+<g font-family="Arial,sans-serif" fill="#292721">
+<text x="30" y="35" font-size="25" font-weight="bold">4. THREE METAL SLEEVES - INNER-RACE CONTACT ONLY</text>
+
+<text x="30" y="73" font-size="17">Assembled sleeve/inner-race clamp path. Rear is LEFT; front is RIGHT. Scale 2:1.</text>
+<g clip-path="url(#sleeve-stack-clip)"><g data-fit-scale="8" transform="translate(185 240) scale(8)">
+<g opacity=".25">
+<g data-fit-id="BT1" data-fit-range-mm="0 3" data-fit-od-mm="90" data-fit-bore-mm="18">
+<path d="M0,-45 L3,-45 L3,45 L0,45 Z M0,-9 L3,-9 L3,9 L0,9 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="H2" data-fit-range-mm="3 6" data-fit-od-mm="284" data-fit-bore-mm="22">
+<path d="M3,-142 L6,-142 L6,142 L3,142 Z M3,-11 L6,-11 L6,11 L3,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="C1" data-fit-range-mm="6 9" data-fit-od-mm="174" data-fit-bore-mm="22">
+<path d="M6,-87 L9,-87 L9,87 L6,87 Z M6,-11 L9,-11 L9,11 L6,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="H1" data-fit-range-mm="9 12" data-fit-od-mm="284" data-fit-bore-mm="22">
+<path d="M9,-142 L12,-142 L12,142 L9,142 Z M9,-11 L12,-11 L12,11 L9,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="BT2" data-fit-range-mm="12 15" data-fit-od-mm="90" data-fit-bore-mm="18">
+<path d="M12,-45 L15,-45 L15,45 L12,45 Z M12,-9 L15,-9 L15,9 L12,9 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g>
+<g data-fit-id="GT1" data-fit-range-mm="27 30" data-fit-od-mm="90" data-fit-bore-mm="18">
+<path d="M27,-45 L30,-45 L30,45 L27,45 Z M27,-9 L30,-9 L30,9 L27,9 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g>
+<g data-fit-id="GH" data-fit-range-mm="30 33" data-fit-od-mm="230" data-fit-bore-mm="22">
+<path d="M30,-115 L33,-115 L33,115 L30,115 Z M30,-11 L33,-11 L33,11 L30,11 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="C2" data-fit-range-mm="33 36" data-fit-od-mm="134" data-fit-bore-mm="22">
+<path d="M33,-67 L36,-67 L36,67 L33,67 Z M33,-11 L36,-11 L36,11 L33,11 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="F" data-fit-range-mm="36 39" data-fit-od-mm="230" data-fit-bore-mm="22">
+<path d="M36,-115 L39,-115 L39,115 L36,115 Z M36,-11 L39,-11 L39,11 L36,11 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g>
+<g data-fit-id="M" data-fit-range-mm="39 42" data-fit-od-mm="144" data-fit-bore-mm="18">
+<path d="M39,-72 L42,-72 L42,72 L39,72 Z M39,-9 L42,-9 L42,9 L39,9 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g>
+</g>
+<g data-fit-id="W2" data-fit-range-mm="-12.6 -11" data-fit-od-mm="16" data-fit-bore-mm="8.4">
+<path d="M-12.6,-8 L-11,-8 L-11,8 L-12.6,8 Z M-12.6,-4.2 L-11,-4.2 L-11,4.2 L-12.6,4.2 Z" fill="#69747d" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="S1" data-fit-range-mm="-11 4.01" data-fit-od-mm="12" data-fit-bore-mm="8.2">
+<path d="M-11,-6 L4.01,-6 L4.01,6 L-11,6 Z M-11,-4.1 L4.01,-4.1 L4.01,4.1 L-11,4.1 Z" fill="#23776b" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="BB1" data-fit-range-mm="4.01 10.99" data-fit-od-mm="21.94" data-fit-bore-mm="8">
+<path d="M4.01,-10.97 L10.99,-10.97 L10.99,10.97 L4.01,10.97 Z M4.01,-4 L10.99,-4 L10.99,4 L4.01,4 Z" fill="#8898a7" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="S2" data-fit-range-mm="10.99 31.01" data-fit-od-mm="12" data-fit-bore-mm="8.2">
+<path d="M10.99,-6 L31.01,-6 L31.01,6 L10.99,6 Z M10.99,-4.1 L31.01,-4.1 L31.01,4.1 L10.99,4.1 Z" fill="#bb3c31" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="GB1" data-fit-range-mm="31.01 37.99" data-fit-od-mm="21.94" data-fit-bore-mm="8">
+<path d="M31.01,-10.97 L37.99,-10.97 L37.99,10.97 L31.01,10.97 Z M31.01,-4 L37.99,-4 L37.99,4 L31.01,4 Z" fill="#8898a7" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="S3" data-fit-range-mm="37.99 48" data-fit-od-mm="12" data-fit-bore-mm="8.2">
+<path d="M37.99,-6 L48,-6 L48,6 L37.99,6 Z M37.99,-4.1 L48,-4.1 L48,4.1 L37.99,4.1 Z" fill="#76519a" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="W3" data-fit-range-mm="48 49.6" data-fit-od-mm="16" data-fit-bore-mm="8.4">
+<path d="M48,-8 L49.6,-8 L49.6,8 L48,8 Z M48,-4.2 L49.6,-4.2 L49.6,4.2 L48,4.2 Z" fill="#69747d" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g>
+<g data-fit-id="fixed-8mm-axle" data-fit-range-mm="-14 51" data-fit-od-mm="8" data-fit-bore-mm="0">
+<path d="M-14,-4 L51,-4 L51,4 L-14,4 Z " fill="#454b50" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g>
+</g></g>
+<text x="245" y="194" text-anchor="middle" font-size="14" font-weight="bold">BB1</text>
+<text x="461" y="194" text-anchor="middle" font-size="14" font-weight="bold">GB1</text>
+<text x="82" y="123" font-size="17" font-weight="bold">W2</text><path d="M96,130 L90.6,174" fill="none" stroke="#554c42" stroke-width="1.2"/>
+<text x="575.4" y="123" text-anchor="middle" font-size="17" font-weight="bold">W3</text>
+<path d="M575.4,130 L575.4,174" fill="none" stroke="#554c42" stroke-width="1.2"/>
+<path d="M97,404 L97,416" fill="none" stroke="#23776b" stroke-width="1.2"/>
+<path d="M217.08,404 L217.08,416" fill="none" stroke="#23776b" stroke-width="1.2"/><path d="M97,410 L217.08,410" fill="none" stroke="#23776b" stroke-width="1.2"/>
+<text x="157.04" y="435" text-anchor="middle" font-size="18" fill="#23776b">S1 rear: 15.01 mm</text>
+<path d="M272.92,451 L272.92,463" fill="none" stroke="#bb3c31" stroke-width="1.2"/>
+<path d="M433.08,451 L433.08,463" fill="none" stroke="#bb3c31" stroke-width="1.2"/><path d="M272.92,457 L433.08,457" fill="none" stroke="#bb3c31" stroke-width="1.2"/>
+<text x="353" y="482" text-anchor="middle" font-size="18" fill="#bb3c31">S2 middle: 20.02 mm</text>
+<path d="M488.92,404 L488.92,416" fill="none" stroke="#76519a" stroke-width="1.2"/>
+<path d="M569,404 L569,416" fill="none" stroke="#76519a" stroke-width="1.2"/><path d="M488.92,410 L569,410" fill="none" stroke="#76519a" stroke-width="1.2"/>
+<text x="528.96" y="435" text-anchor="middle" font-size="18" fill="#76519a">S3 front: 10.01 mm</text>
+<text x="665" y="153" font-size="18" font-weight="bold">Sleeves do NOT rotate.</text>
+<text x="665" y="188" font-size="17">Ends must touch INNER-race lands.</text>
+<text x="665" y="223" font-size="17">No contact with plywood or seals.</text>
+<text x="665" y="273" font-size="17">Shown OD: 12 mm MAXIMUM.</text>
+<text x="665" y="308" font-size="17">Shown bore: 8.2 mm nominal.</text>
+<text x="665" y="343" font-size="17">Measure race land and shaft fit.</text>
+<text x="665" y="398" font-size="17">Grey bearing blocks show envelopes,</text>
+<text x="665" y="428" font-size="17">not internal race dimensions.</text>
+<text x="30" y="524" font-size="17">Clamp path: W2 - S1 - BB1 INNER race - S2 - GB1 INNER race - S3 - W3.</text>
+<text x="30" y="552" font-size="17">Metal carries axle clamp load. Rotating wood and outer races remain separate; never overtighten to hide play.</text>
+<text x="30" y="583" font-size="15">Reference illustration only. Uniform scales; wood sections are cropped, not compressed. Verify actual fit before assembly.</text>
+</g></svg>

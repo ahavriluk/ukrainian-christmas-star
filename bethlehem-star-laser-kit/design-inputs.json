@@ -1,0 +1,33 @@
+{
+  "revision": "BETHLEHEM-M-APPLIQUE-LASER-02",
+  "units": "mm",
+  "plywoodThicknessMm": 3,
+  "medallionDiameterMm": 144,
+  "medallionCentreHoleMm": 18,
+  "screwSquareMm": 50,
+  "screwHoleMm": 3.4,
+  "borderRadiusMm": 67,
+  "carrierDiameterMm": 24,
+  "carrierHoleMm": 7.7,
+  "starRadiiMm": [[64, 27], [54, 22], [44, 17]],
+  "hexAcrossFlatsMm": 12.8,
+  "assumedBoltHeadHeightMm": 5.5,
+  "protectedCentreRadiusMm": 12,
+  "accentOuterRadiusMm": 4,
+  "accentInnerRadiusMm": 1.7,
+  "accentCentresMm": [
+    [19.8995, 48.0417],
+    [48.0417, 19.8995],
+    [48.0417, -19.8995],
+    [19.8995, -48.0417],
+    [-19.8995, -48.0417],
+    [-48.0417, -19.8995],
+    [-48.0417, 19.8995],
+    [-19.8995, 48.0417]
+  ],
+  "accentMaterial": "birch plywood, same sheet as the other parts",
+  "accentThicknessMm": 3,
+  "accentAdhesiveThicknessMm": null,
+  "nominalAccentHeightSpaceMm": 10.6,
+  "physicalFitAndLoadTests": "pending"
+}

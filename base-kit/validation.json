@@ -1,0 +1,832 @@
+{
+  "status": "passed",
+  "revision": "IR4-cross-bolt-handle",
+  "cuttingRevision": "IR3-single-bearing-cores",
+  "drawingRevision": "IR4-PETG-SHIM-CAD",
+  "units": "mm",
+  "plywoodNominalThicknessMm": 3,
+  "assembledEnvelopeMm": {
+    "width": 550,
+    "height": 550
+  },
+  "maximumSweptDiameterMm": 550.2327,
+  "bearingMeasuredMm": {
+    "innerDiameter": 8,
+    "outerDiameter": 21.94,
+    "width": 6.98,
+    "outerRaceBoundaryDiameter": 18.35
+  },
+  "bearingSeatNominalMm": 22,
+  "hubMountPatternMm": {
+    "square": 50,
+    "clearanceDiameter": 3.4
+  },
+  "retainerOpeningDiameterMm": 18,
+  "mechanism": {
+    "thicknessMm": 3,
+    "bearingCount": 2,
+    "bearingsPerRotor": 1,
+    "bearingWidthMm": 6.98,
+    "bearingPocketLengthMm": 9,
+    "outerRaceShimPerFaceMm": 1.01,
+    "outerRaceShimFaces": 4,
+    "blueBodyEndZMm": 15,
+    "goldStartZMm": 27,
+    "goldBodyEndZMm": 42,
+    "blueEnvelopeZMm": [
+      -4,
+      18
+    ],
+    "goldEnvelopeZMm": [
+      23,
+      45
+    ],
+    "blueBearingFacesZMm": [
+      4.01,
+      10.99
+    ],
+    "goldBearingFacesZMm": [
+      31.01,
+      37.99
+    ],
+    "interRotorWoodGapMm": 12,
+    "starFaceGapMm": 18,
+    "minimumAllAngleClearanceMm": 5,
+    "maximumFrontFastenerProjectionMm": 3,
+    "maximumRearFastenerProjectionMm": 4,
+    "stationaryWasherFacesZMm": [
+      -11,
+      48
+    ],
+    "stationaryWasherFaceSpanMm": 59,
+    "sleevesMm": {
+      "rear": 15.01,
+      "betweenRotors": 20.02,
+      "front": 10.01
+    },
+    "status": "passed",
+    "components": [
+      {
+        "id": "B1",
+        "rotor": "blue",
+        "zMm": [
+          6,
+          9
+        ]
+      },
+      {
+        "id": "B2",
+        "rotor": "blue",
+        "zMm": [
+          6,
+          9
+        ]
+      },
+      {
+        "id": "B3",
+        "rotor": "blue",
+        "zMm": [
+          6,
+          9
+        ]
+      },
+      {
+        "id": "B4",
+        "rotor": "blue",
+        "zMm": [
+          6,
+          9
+        ]
+      },
+      {
+        "id": "G1",
+        "rotor": "gold",
+        "zMm": [
+          33,
+          36
+        ]
+      },
+      {
+        "id": "G2",
+        "rotor": "gold",
+        "zMm": [
+          33,
+          36
+        ]
+      },
+      {
+        "id": "BT1",
+        "rotor": "blue",
+        "zMm": [
+          0,
+          3
+        ]
+      },
+      {
+        "id": "BT2",
+        "rotor": "blue",
+        "zMm": [
+          12,
+          15
+        ]
+      },
+      {
+        "id": "B5",
+        "rotor": "blue",
+        "zMm": [
+          6,
+          9
+        ]
+      },
+      {
+        "id": "B6",
+        "rotor": "blue",
+        "zMm": [
+          6,
+          9
+        ]
+      },
+      {
+        "id": "B7",
+        "rotor": "blue",
+        "zMm": [
+          6,
+          9
+        ]
+      },
+      {
+        "id": "B8",
+        "rotor": "blue",
+        "zMm": [
+          6,
+          9
+        ]
+      },
+      {
+        "id": "G3",
+        "rotor": "gold",
+        "zMm": [
+          33,
+          36
+        ]
+      },
+      {
+        "id": "G4",
+        "rotor": "gold",
+        "zMm": [
+          33,
+          36
+        ]
+      },
+      {
+        "id": "GT1",
+        "rotor": "gold",
+        "zMm": [
+          27,
+          30
+        ]
+      },
+      {
+        "id": "G5",
+        "rotor": "gold",
+        "zMm": [
+          33,
+          36
+        ]
+      },
+      {
+        "id": "G6",
+        "rotor": "gold",
+        "zMm": [
+          33,
+          36
+        ]
+      },
+      {
+        "id": "G7",
+        "rotor": "gold",
+        "zMm": [
+          33,
+          36
+        ]
+      },
+      {
+        "id": "G8",
+        "rotor": "gold",
+        "zMm": [
+          33,
+          36
+        ]
+      },
+      {
+        "id": "H2",
+        "rotor": "blue",
+        "zMm": [
+          3,
+          6
+        ]
+      },
+      {
+        "id": "M",
+        "rotor": "gold",
+        "zMm": [
+          39,
+          42
+        ]
+      },
+      {
+        "id": "C2",
+        "rotor": "gold",
+        "zMm": [
+          33,
+          36
+        ]
+      },
+      {
+        "id": "H1",
+        "rotor": "blue",
+        "zMm": [
+          9,
+          12
+        ]
+      },
+      {
+        "id": "C1",
+        "rotor": "blue",
+        "zMm": [
+          6,
+          9
+        ]
+      },
+      {
+        "id": "F",
+        "rotor": "gold",
+        "zMm": [
+          36,
+          39
+        ]
+      },
+      {
+        "id": "GH",
+        "rotor": "gold",
+        "zMm": [
+          30,
+          33
+        ]
+      }
+    ],
+    "bearingSupport": [
+      {
+        "rotor": "blue",
+        "pocketPartIds": [
+          "H2",
+          "C1",
+          "H1"
+        ],
+        "retainerIds": [
+          "BT1",
+          "BT2"
+        ],
+        "bearingCenterZMm": 7.5,
+        "rayPlaneCenterZMm": 7.5,
+        "pocketZMm": [
+          3,
+          12
+        ],
+        "status": "passed"
+      },
+      {
+        "rotor": "gold",
+        "pocketPartIds": [
+          "GH",
+          "C2",
+          "F"
+        ],
+        "retainerIds": [
+          "GT1",
+          "M"
+        ],
+        "bearingCenterZMm": 34.5,
+        "rayPlaneCenterZMm": 34.5,
+        "pocketZMm": [
+          30,
+          39
+        ],
+        "status": "passed"
+      }
+    ],
+    "proof": "One bearing is centred in each three-layer structural core and ray plane. Rotor axial swept envelopes are disjoint for all relative angles. Actual bearing suitability, stiffness, fit and runout require physical testing."
+  },
+  "handleMount": {
+    "status": "nominal-geometry-passed-physical-fit-pending",
+    "handleLengthMm": 1447.8,
+    "maximumHandleDiameterMm": 28.702,
+    "flatDepthEachMm": 3,
+    "flatLengthMm": 24,
+    "seatToSeatMm": 22.702,
+    "flatWidthMm": 17.562,
+    "crossHoleDiameterMm": 8.5,
+    "holeFromUntaperedEndMm": 40,
+    "minimumHandleEnvelopeClearanceMm": 5.6,
+    "boltLengthUnderHeadMm": 100,
+    "nominalSmoothShankMm": 78,
+    "supplierThreadLengthMm": 22,
+    "supplierThreadLengthToleranceMm": 3,
+    "pitchMm": 1.25,
+    "nutHeightMm": 8,
+    "washerCount": 3,
+    "washerIdMm": 8.4,
+    "washerOdMm": 16,
+    "washerThicknessMm": 1.6,
+    "headRangeZMm": [
+      -42.202,
+      -36.902
+    ],
+    "headWasherRangeZMm": [
+      -36.902,
+      -35.302
+    ],
+    "rearWasherRangeZMm": [
+      -12.6,
+      -11
+    ],
+    "handleSeatRangeZMm": [
+      -35.302,
+      -12.6
+    ],
+    "handleFullRangeZMm": [
+      -38.302,
+      -9.6
+    ],
+    "frontWasherRangeZMm": [
+      48,
+      49.6
+    ],
+    "nutRangeZMm": [
+      49.6,
+      57.6
+    ],
+    "axleRangeZMm": [
+      -36.902,
+      63.098
+    ],
+    "nominalThreadStartZMm": 41.098,
+    "lastBearingDistanceFromHeadMm": 74.892,
+    "nutSeatDistanceFromHeadMm": 86.502,
+    "measuredSmoothShankAcceptanceMm": [
+      75.392,
+      84.002
+    ],
+    "frontThreadProjectionMm": 5.498,
+    "coverRangeZMm": [
+      47.4,
+      66.598
+    ],
+    "coverOdMm": 20.6,
+    "coverNominalCavityIdMm": 16.6,
+    "coverStatus": "TPU-prototype-CAD-and-STL-supplied-physical-fit-pending",
+    "caveat": "Use actual washer seats, stock stacks and bolt measurements. Supplier thread-length tolerance can put a bearing on threads; screen the actual bolt. A smooth bolt shank is not a verified precision bearing journal. Cover retention, fit and mounting strength are untested."
+  },
+  "mechanismThicknessChecks": [
+    {
+      "thicknessMm": 2.8,
+      "status": "passed",
+      "minimumAllAngleClearanceMm": 5,
+      "mountStatus": "nominal-geometry-passed-physical-fit-pending",
+      "nominalThreadProjectionMm": 7.498,
+      "measuredSmoothShankAcceptanceMm": [
+        73.892,
+        82.002
+      ]
+    },
+    {
+      "thicknessMm": 3,
+      "status": "passed",
+      "minimumAllAngleClearanceMm": 5,
+      "mountStatus": "nominal-geometry-passed-physical-fit-pending",
+      "nominalThreadProjectionMm": 5.498,
+      "measuredSmoothShankAcceptanceMm": [
+        75.392,
+        84.002
+      ]
+    },
+    {
+      "thicknessMm": 3.175,
+      "status": "passed",
+      "minimumAllAngleClearanceMm": 5,
+      "mountStatus": "nominal-geometry-passed-physical-fit-pending",
+      "nominalThreadProjectionMm": 3.748,
+      "measuredSmoothShankAcceptanceMm": [
+        76.7045,
+        85.752
+      ]
+    },
+    {
+      "thicknessMm": 3.3,
+      "status": "passed",
+      "minimumAllAngleClearanceMm": 5,
+      "mountStatus": "nominal-geometry-passed-physical-fit-pending",
+      "nominalThreadProjectionMm": 2.498,
+      "measuredSmoothShankAcceptanceMm": [
+        77.642,
+        87.002
+      ]
+    }
+  ],
+  "diagramLabels": {
+    "status": "passed",
+    "plywoodPieceIds": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "BT1",
+      "BT2",
+      "C1",
+      "C2",
+      "F",
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8",
+      "GH",
+      "GT1",
+      "H1",
+      "H2",
+      "M"
+    ],
+    "hardwareIds": [
+      "BH",
+      "W1",
+      "W2",
+      "S1",
+      "BB1",
+      "S2",
+      "GB1",
+      "S3",
+      "W3",
+      "N1",
+      "CAP1"
+    ]
+  },
+  "referenceDrawingScales": {
+    "status": "passed",
+    "frontScale": 1,
+    "overallSideScale": 0.5,
+    "centreDetailScale": 3,
+    "handleSectionScale": 3,
+    "sameScaleInBothAxes": true,
+    "s2LengthMm": 20.02,
+    "sleeveIllustratedMaximumOdMm": 12,
+    "sleeveIllustratedNominalIdMm": 8.2
+  },
+  "bearingFitIllustrations": {
+    "status": "passed",
+    "files": [
+      "bearing-fit-01-core-alignment.svg",
+      "bearing-fit-02-bearing-and-shims.svg",
+      "bearing-fit-03-contact-zones.svg",
+      "bearing-fit-04-stationary-sleeves.svg"
+    ],
+    "stepNumbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "physicalScales": [
+      3,
+      3,
+      3,
+      2
+    ],
+    "drawingSource": "current production-part bores, plate diameters and mechanism dimensions",
+    "caveat": "Bearing envelope and user-measured outer-race boundary; remaining race/seal/contact-land widths are not invented."
+  },
+  "productionParts": 26,
+  "productionContours": 268,
+  "sheetCount": 6,
+  "minimumWebMm": 4.8,
+  "counts": {
+    "B": 8,
+    "G": 8,
+    "H1": 1,
+    "H2": 1,
+    "C1": 1,
+    "C2": 1,
+    "GH": 1,
+    "F": 1,
+    "M": 1,
+    "T": 3
+  },
+  "partReports": [
+    {
+      "id": "B",
+      "name": "Blue rear ray",
+      "minimumWebMm": 5.2114,
+      "closestContours": "outline / hole 8",
+      "holes": 11,
+      "closedContours": 12
+    },
+    {
+      "id": "G",
+      "name": "Gold front ray",
+      "minimumWebMm": 4.8,
+      "closestContours": "holes 3 / 1",
+      "holes": 11,
+      "closedContours": 12
+    },
+    {
+      "id": "H1",
+      "name": "Blue front root cover",
+      "minimumWebMm": 22.6553,
+      "closestContours": "holes 1 / 0",
+      "holes": 5,
+      "closedContours": 6
+    },
+    {
+      "id": "H2",
+      "name": "Blue rear plate with ray glue guides",
+      "minimumWebMm": 22.6553,
+      "closestContours": "holes 1 / 0",
+      "holes": 5,
+      "closedContours": 6
+    },
+    {
+      "id": "C1",
+      "name": "Blue central infill",
+      "minimumWebMm": 22.6553,
+      "closestContours": "holes 1 / 0",
+      "holes": 5,
+      "closedContours": 6
+    },
+    {
+      "id": "C2",
+      "name": "Gold central infill",
+      "minimumWebMm": 22.6553,
+      "closestContours": "holes 1 / 0",
+      "holes": 5,
+      "closedContours": 6
+    },
+    {
+      "id": "GH",
+      "name": "Gold rear window plate with ray glue guides",
+      "minimumWebMm": 6.9898,
+      "closestContours": "outline / hole 5",
+      "holes": 13,
+      "closedContours": 14
+    },
+    {
+      "id": "F",
+      "name": "Gold front window ring",
+      "minimumWebMm": 6.9898,
+      "closestContours": "outline / hole 5",
+      "holes": 13,
+      "closedContours": 14
+    },
+    {
+      "id": "M",
+      "name": "Bethlehem-star medallion and gold front bearing retainer",
+      "minimumWebMm": 24.6553,
+      "closestContours": "holes 1 / 0",
+      "holes": 5,
+      "closedContours": 6
+    },
+    {
+      "id": "T",
+      "name": "Bearing outer-race retainer",
+      "minimumWebMm": 7.9436,
+      "closestContours": "outline / hole 1",
+      "holes": 5,
+      "closedContours": 6
+    },
+    {
+      "id": "Q",
+      "name": "Bearing fit coupon, cut first",
+      "minimumWebMm": 11.15,
+      "closestContours": "outline / hole 1",
+      "holes": 8,
+      "closedContours": 9
+    }
+  ],
+  "sheetReports": [
+    {
+      "file": "sheet-01-rays.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "parts": 8,
+      "minimumSheetMarginMm": 5,
+      "minimumPartGapMm": 5
+    },
+    {
+      "file": "sheet-02-rays.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "parts": 7,
+      "minimumSheetMarginMm": 5,
+      "minimumPartGapMm": 5
+    },
+    {
+      "file": "sheet-03-gold-rays.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "parts": 4,
+      "minimumSheetMarginMm": 5,
+      "minimumPartGapMm": 5
+    },
+    {
+      "file": "sheet-04-blue-back-and-gold-center.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "parts": 3,
+      "minimumSheetMarginMm": 5,
+      "minimumPartGapMm": 5.3882
+    },
+    {
+      "file": "sheet-05-blue-front-and-infill.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "parts": 2,
+      "minimumSheetMarginMm": 5,
+      "minimumPartGapMm": 20.4608
+    },
+    {
+      "file": "sheet-06-gold-window-plates.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "parts": 2,
+      "minimumSheetMarginMm": 5,
+      "minimumPartGapMm": 36.044
+    },
+    {
+      "file": "00-bearing-fit-coupon.svg",
+      "widthMm": 104,
+      "heightMm": 174,
+      "parts": 1,
+      "minimumSheetMarginMm": 5,
+      "minimumPartGapMm": null
+    }
+  ],
+  "checks": [
+    "simple closed cut contours",
+    "contained disjoint openings",
+    "no nested retained islands",
+    "minimum 3 mm retained bridges",
+    "minimum 5 mm sheet margins",
+    "minimum 5 mm part spacing",
+    "no duplicate cut contours",
+    "engraving stays on retained wood",
+    "production part counts",
+    "550 x 550 mm assembled ray envelope",
+    "same-plane assembled rays do not collide",
+    "central infills clear same-plane ray roots",
+    "26 pieces assigned to exactly two independent rotors",
+    "separate five-layer blue and gold M3 clamp stacks",
+    "all-angle swept envelopes separated by at least 5 mm including bounded fastener projections",
+    "one bearing centred in each structural core and ray plane",
+    "two-bearing inner-race sleeve stack closes",
+    "equal front and rear outer-race shim gaps",
+    "gold windows remain clear through both plates and the ray layer",
+    "thickness checks at 2.8, 3.0, 3.175 and 3.3 mm",
+    "all 26 plywood IDs labelled exactly once in the axial-order table",
+    "both bearings, three sleeves, three washers, bolt head, locking nut and TPU cap labelled",
+    "front reference at 1:1, overall side at 1:2, centre and handle sections at 3:1",
+    "same geometric scale in both axes and all three sleeves dimensioned",
+    "flat seats support the washers and unflattened handle clears rear rotating hardware",
+    "nominal bolt covers bearing journals and engages front nut; actual bolt screening remains mandatory"
+  ],
+  "caveat": "Digital geometry only; no physical cut, load test, kerf calibration or hardware fit has been performed.",
+  "cap1": {
+    "revision": "CAP1-TPU-01",
+    "material": "TPU 95A",
+    "units": "mm",
+    "lengthMm": 19.198,
+    "outsideDiameterMm": 20.6,
+    "cavityDiameterMm": 16.6,
+    "throatDiameterMm": 15.2,
+    "sideWallMm": 2,
+    "frontWallMm": 2,
+    "washerRearLocalZMm": 0.6,
+    "washerFrontLocalZMm": 2.2,
+    "washerDiameterMm": 16,
+    "washerThicknessMm": 1.6,
+    "nutAcrossFlatsMm": 13,
+    "nutHeightMm": 8,
+    "nutCornerDiameterMm": 15.011107,
+    "nutRadialClearanceMm": 0.794447,
+    "washerRadialClearanceMm": 0.3,
+    "sleeveRadialClearanceMm": 1.6,
+    "boltTipLocalZMm": 15.698,
+    "boltTipClearanceMm": 1.5,
+    "minimumRadialClearanceToNutMm": 0.794447,
+    "lipRadialEngagementMm": 0.4,
+    "throatStretchToPassWasherPercent": 5.263158,
+    "capRearAssemblyZMm": 47.4,
+    "capFrontAssemblyZMm": 66.598,
+    "capRearToRotatingHardwareMm": 2.4,
+    "profileRZMm": [
+      [
+        9.3,
+        0
+      ],
+      [
+        10.3,
+        1
+      ],
+      [
+        10.3,
+        17.198
+      ],
+      [
+        8.3,
+        19.198
+      ],
+      [
+        0,
+        19.198
+      ],
+      [
+        0,
+        17.198
+      ],
+      [
+        8.3,
+        17.198
+      ],
+      [
+        8.3,
+        0.6
+      ],
+      [
+        7.6,
+        0.5
+      ],
+      [
+        7.6,
+        0.35
+      ],
+      [
+        8.3,
+        0
+      ]
+    ],
+    "physicalStatus": "unprinted-prototype-fit-and-retention-pending",
+    "meshStatus": "passed",
+    "stlStatus": "passed",
+    "cadFile": "CAP1/CAP1.scad",
+    "printFile": "CAP1/CAP1.stl",
+    "guideFile": "CAP1/START-HERE.html"
+  },
+  "printedShims": {
+    "revision": "ORS-PETG-01",
+    "material": "PETG",
+    "units": "mm",
+    "quantity": 4,
+    "plywoodThicknessMm": 3,
+    "pocketDepthMm": 9,
+    "bearingWidthMm": 6.98,
+    "bearingOuterDiameterMm": 21.94,
+    "outerRaceBoundaryDiameterMm": 18.35,
+    "outsideDiameterMm": 21.8,
+    "insideDiameterMm": 18.55,
+    "thicknessMm": 1.01,
+    "radialShieldClearanceMm": 0.1,
+    "diametralOuterClearanceMm": 0.14,
+    "radialRingWidthMm": 1.625,
+    "retainerOpeningDiameterMm": 18,
+    "retainerSupportWidthMm": 1.625,
+    "profileRZMm": [
+      [
+        10.9,
+        0
+      ],
+      [
+        10.9,
+        1.01
+      ],
+      [
+        9.275,
+        1.01
+      ],
+      [
+        9.275,
+        0
+      ]
+    ],
+    "physicalStatus": "unprinted-PETG-prototype-contact-thickness-and-creep-checks-pending",
+    "measurementSource": "User baseline: plywood 3 mm, bearing width 6.98 mm, outer-race boundary diameter 18.35 mm; bearing OD 21.94 mm from earlier measurement. Current model parameters are recorded above.",
+    "meshStatus": "passed",
+    "stlStatus": "passed",
+    "cadFile": "SHIMS/ORS-shim.scad",
+    "printFile": "SHIMS/ORS-shim.stl",
+    "guideFile": "SHIMS/START-HERE.html"
+  }
+}

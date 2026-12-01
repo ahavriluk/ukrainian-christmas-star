@@ -1,0 +1,227 @@
+{
+  "design": {
+    "revision": "CAP1-TPU-01",
+    "material": "TPU 95A",
+    "units": "mm",
+    "lengthMm": 19.198,
+    "outsideDiameterMm": 20.6,
+    "cavityDiameterMm": 16.6,
+    "throatDiameterMm": 15.2,
+    "sideWallMm": 2,
+    "frontWallMm": 2,
+    "washerRearLocalZMm": 0.6,
+    "washerFrontLocalZMm": 2.2,
+    "washerDiameterMm": 16,
+    "washerThicknessMm": 1.6,
+    "nutAcrossFlatsMm": 13,
+    "nutHeightMm": 8,
+    "nutCornerDiameterMm": 15.011107,
+    "nutRadialClearanceMm": 0.794447,
+    "washerRadialClearanceMm": 0.3,
+    "sleeveRadialClearanceMm": 1.6,
+    "boltTipLocalZMm": 15.698,
+    "boltTipClearanceMm": 1.5,
+    "minimumRadialClearanceToNutMm": 0.794447,
+    "lipRadialEngagementMm": 0.4,
+    "throatStretchToPassWasherPercent": 5.263158,
+    "capRearAssemblyZMm": 47.4,
+    "capFrontAssemblyZMm": 66.598,
+    "capRearToRotatingHardwareMm": 2.4,
+    "profileRZMm": [
+      [
+        9.3,
+        0
+      ],
+      [
+        10.3,
+        1
+      ],
+      [
+        10.3,
+        17.198
+      ],
+      [
+        8.3,
+        19.198
+      ],
+      [
+        0,
+        19.198
+      ],
+      [
+        0,
+        17.198
+      ],
+      [
+        8.3,
+        17.198
+      ],
+      [
+        8.3,
+        0.6
+      ],
+      [
+        7.6,
+        0.5
+      ],
+      [
+        7.6,
+        0.35
+      ],
+      [
+        8.3,
+        0
+      ]
+    ],
+    "physicalStatus": "unprinted-prototype-fit-and-retention-pending"
+  },
+  "mesh": {
+    "status": "passed",
+    "watertight": true,
+    "singleConnectedSolid": true,
+    "consistentOutwardNormals": true,
+    "degenerateTriangles": 0,
+    "duplicateTriangles": 0,
+    "facets": 192,
+    "vertices": 1730,
+    "triangles": 3456,
+    "edges": 5184,
+    "boundingBoxMm": [
+      [
+        -10.3,
+        10.3
+      ],
+      [
+        -10.3,
+        10.3
+      ],
+      [
+        0,
+        19.198
+      ]
+    ],
+    "signedVolumeMm3": 2536.873615,
+    "analyticVolumeMm3": 2537.32647,
+    "chordErrorMm": 0.001379,
+    "printOrientation": "closed flat front on Z=0; open rear facing up"
+  },
+  "serializedStl": {
+    "status": "passed",
+    "watertight": true,
+    "singleConnectedSolid": true,
+    "consistentOutwardNormals": true,
+    "degenerateTriangles": 0,
+    "duplicateTriangles": 0,
+    "facets": 192,
+    "vertices": 1730,
+    "triangles": 3456,
+    "edges": 5184,
+    "boundingBoxMm": [
+      [
+        -10.3,
+        10.3
+      ],
+      [
+        -10.3,
+        10.3
+      ],
+      [
+        0,
+        19.198
+      ]
+    ],
+    "signedVolumeMm3": 2536.873463,
+    "analyticVolumeMm3": 2537.32647,
+    "chordErrorMm": 0.001379,
+    "printOrientation": "closed flat front on Z=0; open rear facing up"
+  },
+  "assemblyReference": {
+    "handleMount": {
+      "status": "nominal-geometry-passed-physical-fit-pending",
+      "handleLengthMm": 1447.8,
+      "maximumHandleDiameterMm": 28.702,
+      "flatDepthEachMm": 3,
+      "flatLengthMm": 24,
+      "seatToSeatMm": 22.702,
+      "flatWidthMm": 17.562,
+      "crossHoleDiameterMm": 8.5,
+      "holeFromUntaperedEndMm": 40,
+      "minimumHandleEnvelopeClearanceMm": 5.6,
+      "boltLengthUnderHeadMm": 100,
+      "nominalSmoothShankMm": 78,
+      "supplierThreadLengthMm": 22,
+      "supplierThreadLengthToleranceMm": 3,
+      "pitchMm": 1.25,
+      "nutHeightMm": 8,
+      "washerCount": 3,
+      "washerIdMm": 8.4,
+      "washerOdMm": 16,
+      "washerThicknessMm": 1.6,
+      "headRangeZMm": [
+        -42.202,
+        -36.902
+      ],
+      "headWasherRangeZMm": [
+        -36.902,
+        -35.302
+      ],
+      "rearWasherRangeZMm": [
+        -12.6,
+        -11
+      ],
+      "handleSeatRangeZMm": [
+        -35.302,
+        -12.6
+      ],
+      "handleFullRangeZMm": [
+        -38.302,
+        -9.6
+      ],
+      "frontWasherRangeZMm": [
+        48,
+        49.6
+      ],
+      "nutRangeZMm": [
+        49.6,
+        57.6
+      ],
+      "axleRangeZMm": [
+        -36.902,
+        63.098
+      ],
+      "nominalThreadStartZMm": 41.098,
+      "lastBearingDistanceFromHeadMm": 74.892,
+      "nutSeatDistanceFromHeadMm": 86.502,
+      "measuredSmoothShankAcceptanceMm": [
+        75.392,
+        84.002
+      ],
+      "frontThreadProjectionMm": 5.498,
+      "coverRangeZMm": [
+        47.4,
+        66.598
+      ],
+      "coverOdMm": 20.6,
+      "coverNominalCavityIdMm": 16.6,
+      "coverStatus": "TPU-prototype-CAD-and-STL-supplied-physical-fit-pending",
+      "caveat": "Use actual washer seats, stock stacks and bolt measurements. Supplier thread-length tolerance can put a bearing on threads; screen the actual bolt. A smooth bolt shank is not a verified precision bearing journal. Cover retention, fit and mounting strength are untested."
+    },
+    "mechanism": {
+      "goldEnvelopeZMm": [
+        23,
+        45
+      ]
+    }
+  },
+  "checks": [
+    "single watertight outward-oriented solid",
+    "exact model bounds",
+    "serialized STL revalidated",
+    "CAD profile and mesh share the same revolved section",
+    "nominal nut corners and bolt tip clear cavity",
+    "retention lip clears maximum S3 sleeve",
+    "cap rear clears rotating hardware",
+    "nominal flexible throat engages only the outer washer rim"
+  ],
+  "caveat": "Nominal geometry only. TPU fit, lip strength, removal, retention and creep remain untested."
+}

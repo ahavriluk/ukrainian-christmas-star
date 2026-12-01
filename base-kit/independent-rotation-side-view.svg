@@ -1,0 +1,363 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600mm" height="810mm" viewBox="0 0 1200 1620" role="img" aria-labelledby="side-title side-desc">
+<title id="side-title">IR4 labelled handle mount, three metal sleeves and front locking nut</title>
+<desc id="side-desc">Uniform scales: overall swept envelope 1:2, cropped central section and handle cross-section 3:1. All 26 plywood IDs are identified. S1 rear is 15.01 mm, S2 middle is 20.02 mm, S3 front is 10.01 mm for 3 mm plywood. Three fixed washers and a steel M8 locking nut are labelled. The 100 mm bolt and 78 mm smooth shank require actual fit checks. The TPU cap section matches its supplied CAD and STL; retention remains untested. Handle length is 1447.8 mm; only fragments and a cross-section are shown, not a compressed full handle. Bearing and thread interiors are schematic. Reference, NOT a cut file.</desc>
+<defs>
+<clipPath id="core-window"><rect x="390" y="175" width="680" height="270"/></clipPath>
+</defs>
+<rect width="1200" height="1620" fill="#f7f6f2"/>
+<g font-family="Arial,sans-serif" fill="#292721">
+<text x="600" y="34" text-anchor="middle" font-size="25" font-weight="bold">IR4 - HANDLE MOUNT AND IDENTIFIED FIXED HARDWARE</text>
+<text x="600" y="59" text-anchor="middle" font-size="17">Stock 3 mm | equal horizontal and vertical scales | reference drawings, NOT laser toolpaths</text>
+<text x="30" y="96" font-size="20" font-weight="bold">A. OVERALL SIDE VIEW - 1:2</text>
+<text x="390" y="96" font-size="20" font-weight="bold">B. CENTRE SECTION - 3:1</text>
+<g data-view-scale="1" transform="translate(145 385) scale(1)" id="overall-side-view"><g data-mount-id="handle-fragment"><path d="M-38.302,-40 L-9.6,-40 L-9.6,-12 L-12.6,-12 L-12.6,12 L-9.6,12 L-9.6,55 L-38.302,55 L-38.302,12 L-35.302,12 L-35.302,-12 L-38.302,-12 Z M-35.302,-4.25 L-12.6,-4.25 L-12.6,4.25 L-35.302,4.25 Z" fill="#d8b98a" fill-rule="evenodd" stroke="#866b46" stroke-width=".12"/>
+<path d="M-38.302,52 l3,-2 l3,4 l3,-4 l3,4 l3,-4 l3,4 l3,-4 l3,4" fill="none" stroke="#866b46" stroke-width=".4"/></g>
+<g data-model-id="blue-layer-1" data-model-z-mm="0 3" data-model-diameter-mm="90">
+<path d="M0,-45 L3,-45 L3,45 L0,45 Z M0,-9 L3,-9 L3,9 L0,9 Z" fill="#145d99" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="blue-layer-2" data-model-z-mm="3 6" data-model-diameter-mm="284">
+<path d="M3,-142 L6,-142 L6,142 L3,142 Z M3,-11 L6,-11 L6,11 L3,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="blue-layer-3" data-model-z-mm="6 9" data-model-diameter-mm="550.2327">
+<path d="M6,-275.1163 L9,-275.1163 L9,275.1163 L6,275.1163 Z M6,-11 L9,-11 L9,11 L6,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="blue-layer-4" data-model-z-mm="9 12" data-model-diameter-mm="284">
+<path d="M9,-142 L12,-142 L12,142 L9,142 Z M9,-11 L12,-11 L12,11 L9,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="blue-layer-5" data-model-z-mm="12 15" data-model-diameter-mm="90">
+<path d="M12,-45 L15,-45 L15,45 L12,45 Z M12,-9 L15,-9 L15,9 L12,9 Z" fill="#145d99" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="blue-rear-shim" data-model-z-mm="3 4.01" data-model-diameter-mm="21.8">
+<path d="M3,-10.9 L4.01,-10.9 L4.01,10.9 L3,10.9 Z M3,-9.275 L4.01,-9.275 L4.01,9.275 L3,9.275 Z" fill="#ae6a36" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="blue-front-shim" data-model-z-mm="10.99 12" data-model-diameter-mm="21.8">
+<path d="M10.99,-10.9 L12,-10.9 L12,10.9 L10.99,10.9 Z M10.99,-9.275 L12,-9.275 L12,9.275 L10.99,9.275 Z" fill="#ae6a36" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-layer-1" data-model-z-mm="27 30" data-model-diameter-mm="90">
+<path d="M27,-45 L30,-45 L30,45 L27,45 Z M27,-9 L30,-9 L30,9 L27,9 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-layer-2" data-model-z-mm="30 33" data-model-diameter-mm="230">
+<path d="M30,-115 L33,-115 L33,115 L30,115 Z M30,-11 L33,-11 L33,11 L30,11 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-layer-3" data-model-z-mm="33 36" data-model-diameter-mm="488.2008">
+<path d="M33,-244.1004 L36,-244.1004 L36,244.1004 L33,244.1004 Z M33,-11 L36,-11 L36,11 L33,11 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-layer-4" data-model-z-mm="36 39" data-model-diameter-mm="230">
+<path d="M36,-115 L39,-115 L39,115 L36,115 Z M36,-11 L39,-11 L39,11 L36,11 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-layer-5" data-model-z-mm="39 42" data-model-diameter-mm="144">
+<path d="M39,-72 L42,-72 L42,72 L39,72 Z M39,-9 L42,-9 L42,9 L39,9 Z" fill="#12375c" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-rear-shim" data-model-z-mm="30 31.01" data-model-diameter-mm="21.8">
+<path d="M30,-10.9 L31.01,-10.9 L31.01,10.9 L30,10.9 Z M30,-9.275 L31.01,-9.275 L31.01,9.275 L30,9.275 Z" fill="#ae6a36" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-front-shim" data-model-z-mm="37.99 39" data-model-diameter-mm="21.8">
+<path d="M37.99,-10.9 L39,-10.9 L39,10.9 L37.99,10.9 Z M37.99,-9.275 L39,-9.275 L39,9.275 L37.99,9.275 Z" fill="#ae6a36" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="BH" data-model-z-mm="-42.202 -36.902" data-model-diameter-mm="13">
+<path d="M-42.202,-6.5 L-36.902,-6.5 L-36.902,6.5 L-42.202,6.5 Z " fill="#454b50" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="W1" data-model-z-mm="-36.902 -35.302" data-model-diameter-mm="16">
+<path d="M-36.902,-8 L-35.302,-8 L-35.302,8 L-36.902,8 Z M-36.902,-4.2 L-35.302,-4.2 L-35.302,4.2 L-36.902,4.2 Z" fill="#69747d" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="W2" data-model-z-mm="-12.6 -11" data-model-diameter-mm="16">
+<path d="M-12.6,-8 L-11,-8 L-11,8 L-12.6,8 Z M-12.6,-4.2 L-11,-4.2 L-11,4.2 L-12.6,4.2 Z" fill="#69747d" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="S1" data-model-z-mm="-11 4.01" data-model-diameter-mm="12">
+<path d="M-11,-6 L4.01,-6 L4.01,6 L-11,6 Z M-11,-4.1 L4.01,-4.1 L4.01,4.1 L-11,4.1 Z" fill="#23776b" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="BB1" data-model-z-mm="4.01 10.99" data-model-diameter-mm="21.94">
+<path d="M4.01,-10.97 L10.99,-10.97 L10.99,10.97 L4.01,10.97 Z M4.01,-4 L10.99,-4 L10.99,4 L4.01,4 Z" fill="#8898a7" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="S2" data-model-z-mm="10.99 31.01" data-model-diameter-mm="12">
+<path d="M10.99,-6 L31.01,-6 L31.01,6 L10.99,6 Z M10.99,-4.1 L31.01,-4.1 L31.01,4.1 L10.99,4.1 Z" fill="#bb3c31" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="GB1" data-model-z-mm="31.01 37.99" data-model-diameter-mm="21.94">
+<path d="M31.01,-10.97 L37.99,-10.97 L37.99,10.97 L31.01,10.97 Z M31.01,-4 L37.99,-4 L37.99,4 L31.01,4 Z" fill="#8898a7" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="S3" data-model-z-mm="37.99 48" data-model-diameter-mm="12">
+<path d="M37.99,-6 L48,-6 L48,6 L37.99,6 Z M37.99,-4.1 L48,-4.1 L48,4.1 L37.99,4.1 Z" fill="#76519a" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="W3" data-model-z-mm="48 49.6" data-model-diameter-mm="16">
+<path d="M48,-8 L49.6,-8 L49.6,8 L48,8 Z M48,-4.2 L49.6,-4.2 L49.6,4.2 L48,4.2 Z" fill="#69747d" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="N1" data-model-z-mm="49.6 57.6" data-model-diameter-mm="13">
+<path d="M49.6,-6.5 L57.6,-6.5 L57.6,6.5 L49.6,6.5 Z M49.6,-4 L57.6,-4 L57.6,4 L49.6,4 Z" fill="#69747d" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="fixed-axle" data-model-z-mm="-36.902 63.098" data-model-diameter-mm="8">
+<path d="M-36.902,-4 L63.098,-4 L63.098,4 L-36.902,4 Z " fill="#454b50" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="CAP1" data-model-z-mm="47.4 66.598" data-model-diameter-mm="20.6">
+<path d="M47.4,9.3 L48.4,10.3 L64.598,10.3 L66.598,8.3 L66.598,0 L64.598,0 L64.598,8.3 L48,8.3 L47.9,7.6 L47.75,7.6 L47.4,8.3 Z M47.4,-9.3 L48.4,-10.3 L64.598,-10.3 L66.598,-8.3 L66.598,0 L64.598,0 L64.598,-8.3 L48,-8.3 L47.9,-7.6 L47.75,-7.6 L47.4,-8.3 Z" fill="#145d99" fill-rule="nonzero" stroke="#544b40" stroke-width=".06"/></g>
+<path d="M41.098,-3.8 l.6,7.6 M42.348,-3.8 l.6,7.6 M43.598,-3.8 l.6,7.6 M44.848,-3.8 l.6,7.6 M46.098,-3.8 l.6,7.6 M47.348,-3.8 l.6,7.6 M48.598,-3.8 l.6,7.6 M49.848,-3.8 l.6,7.6 M51.098,-3.8 l.6,7.6 M52.348,-3.8 l.6,7.6 M53.598,-3.8 l.6,7.6 M54.848,-3.8 l.6,7.6 M56.098,-3.8 l.6,7.6 M57.348,-3.8 l.6,7.6 M58.598,-3.8 l.6,7.6 M59.848,-3.8 l.6,7.6 M61.098,-3.8 l.6,7.6 M62.348,-3.8 l.6,7.6" stroke="#c4c9cc" stroke-width=".08" fill="none"/></g>
+<path d="M75,109.8837 H147 M75,660.1163 H147 M85,109.8837 V660.1163" fill="none" stroke="#544b40" stroke-width="1"/>
+<text x="66" y="385" text-anchor="middle" font-size="17" transform="rotate(-90 66 385)">550.2327 mm swept diameter</text>
+<text x="105" y="135" font-size="17" fill="#145d99">Blue</text>
+<path d="M141,139 L152.5,150" stroke="#145d99"/>
+<text x="232" y="174" font-size="17" fill="#997019">Gold</text>
+<path d="M228,178 L179.5,186" stroke="#997019"/>
+<rect x="100.798" y="363" width="112.8" height="44" fill="none" stroke="#d08b20" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="227" y="379" font-size="17" fill="#9a6515">See B</text>
+<text x="30" y="687" font-size="16">The thin side profile is intentional:</text>
+<text x="30" y="709" font-size="16">550 mm star, 3 mm plywood layers.</text>
+<path d="M80,719 H180 M80,714 V724 M180,714 V724" stroke="#544b40"/>
+<text x="130" y="738" text-anchor="middle" font-size="15">100 mm scale bar</text>
+<text x="400" y="145" font-size="16" font-weight="bold">REAR</text>
+<text x="1015" y="145" font-size="16" font-weight="bold">FRONT</text>
+<text x="695" y="125" text-anchor="middle" font-size="18" fill="#145d99">BLUE: 1-5</text>
+<text x="857" y="125" text-anchor="middle" font-size="18" fill="#997019">GOLD: 1-5</text>
+<g clip-path="url(#core-window)">
+<g data-view-scale="6" transform="translate(650 310) scale(6)" id="core-section"><g data-mount-id="handle-fragment"><path d="M-38.302,-40 L-9.6,-40 L-9.6,-12 L-12.6,-12 L-12.6,12 L-9.6,12 L-9.6,55 L-38.302,55 L-38.302,12 L-35.302,12 L-35.302,-12 L-38.302,-12 Z M-35.302,-4.25 L-12.6,-4.25 L-12.6,4.25 L-35.302,4.25 Z" fill="#d8b98a" fill-rule="evenodd" stroke="#866b46" stroke-width=".12"/>
+<path d="M-38.302,52 l3,-2 l3,4 l3,-4 l3,4 l3,-4 l3,4 l3,-4 l3,4" fill="none" stroke="#866b46" stroke-width=".4"/></g>
+<g data-model-id="blue-layer-1" data-model-z-mm="0 3" data-model-diameter-mm="90">
+<path d="M0,-45 L3,-45 L3,45 L0,45 Z M0,-9 L3,-9 L3,9 L0,9 Z" fill="#145d99" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="blue-layer-2" data-model-z-mm="3 6" data-model-diameter-mm="284">
+<path d="M3,-142 L6,-142 L6,142 L3,142 Z M3,-11 L6,-11 L6,11 L3,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="blue-layer-3" data-model-z-mm="6 9" data-model-diameter-mm="550.2327">
+<path d="M6,-275.1163 L9,-275.1163 L9,275.1163 L6,275.1163 Z M6,-11 L9,-11 L9,11 L6,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="blue-layer-4" data-model-z-mm="9 12" data-model-diameter-mm="284">
+<path d="M9,-142 L12,-142 L12,142 L9,142 Z M9,-11 L12,-11 L12,11 L9,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="blue-layer-5" data-model-z-mm="12 15" data-model-diameter-mm="90">
+<path d="M12,-45 L15,-45 L15,45 L12,45 Z M12,-9 L15,-9 L15,9 L12,9 Z" fill="#145d99" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="blue-rear-shim" data-model-z-mm="3 4.01" data-model-diameter-mm="21.8">
+<path d="M3,-10.9 L4.01,-10.9 L4.01,10.9 L3,10.9 Z M3,-9.275 L4.01,-9.275 L4.01,9.275 L3,9.275 Z" fill="#ae6a36" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="blue-front-shim" data-model-z-mm="10.99 12" data-model-diameter-mm="21.8">
+<path d="M10.99,-10.9 L12,-10.9 L12,10.9 L10.99,10.9 Z M10.99,-9.275 L12,-9.275 L12,9.275 L10.99,9.275 Z" fill="#ae6a36" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-layer-1" data-model-z-mm="27 30" data-model-diameter-mm="90">
+<path d="M27,-45 L30,-45 L30,45 L27,45 Z M27,-9 L30,-9 L30,9 L27,9 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-layer-2" data-model-z-mm="30 33" data-model-diameter-mm="230">
+<path d="M30,-115 L33,-115 L33,115 L30,115 Z M30,-11 L33,-11 L33,11 L30,11 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-layer-3" data-model-z-mm="33 36" data-model-diameter-mm="488.2008">
+<path d="M33,-244.1004 L36,-244.1004 L36,244.1004 L33,244.1004 Z M33,-11 L36,-11 L36,11 L33,11 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-layer-4" data-model-z-mm="36 39" data-model-diameter-mm="230">
+<path d="M36,-115 L39,-115 L39,115 L36,115 Z M36,-11 L39,-11 L39,11 L36,11 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-layer-5" data-model-z-mm="39 42" data-model-diameter-mm="144">
+<path d="M39,-72 L42,-72 L42,72 L39,72 Z M39,-9 L42,-9 L42,9 L39,9 Z" fill="#12375c" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-rear-shim" data-model-z-mm="30 31.01" data-model-diameter-mm="21.8">
+<path d="M30,-10.9 L31.01,-10.9 L31.01,10.9 L30,10.9 Z M30,-9.275 L31.01,-9.275 L31.01,9.275 L30,9.275 Z" fill="#ae6a36" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="gold-front-shim" data-model-z-mm="37.99 39" data-model-diameter-mm="21.8">
+<path d="M37.99,-10.9 L39,-10.9 L39,10.9 L37.99,10.9 Z M37.99,-9.275 L39,-9.275 L39,9.275 L37.99,9.275 Z" fill="#ae6a36" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="BH" data-model-z-mm="-42.202 -36.902" data-model-diameter-mm="13" data-hardware-id="BH">
+<path d="M-42.202,-6.5 L-36.902,-6.5 L-36.902,6.5 L-42.202,6.5 Z " fill="#454b50" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="W1" data-model-z-mm="-36.902 -35.302" data-model-diameter-mm="16" data-hardware-id="W1">
+<path d="M-36.902,-8 L-35.302,-8 L-35.302,8 L-36.902,8 Z M-36.902,-4.2 L-35.302,-4.2 L-35.302,4.2 L-36.902,4.2 Z" fill="#69747d" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="W2" data-model-z-mm="-12.6 -11" data-model-diameter-mm="16" data-hardware-id="W2">
+<path d="M-12.6,-8 L-11,-8 L-11,8 L-12.6,8 Z M-12.6,-4.2 L-11,-4.2 L-11,4.2 L-12.6,4.2 Z" fill="#69747d" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="S1" data-model-z-mm="-11 4.01" data-model-diameter-mm="12" data-hardware-id="S1">
+<path d="M-11,-6 L4.01,-6 L4.01,6 L-11,6 Z M-11,-4.1 L4.01,-4.1 L4.01,4.1 L-11,4.1 Z" fill="#23776b" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="BB1" data-model-z-mm="4.01 10.99" data-model-diameter-mm="21.94" data-hardware-id="BB1">
+<path d="M4.01,-10.97 L10.99,-10.97 L10.99,10.97 L4.01,10.97 Z M4.01,-4 L10.99,-4 L10.99,4 L4.01,4 Z" fill="#8898a7" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="S2" data-model-z-mm="10.99 31.01" data-model-diameter-mm="12" data-hardware-id="S2">
+<path d="M10.99,-6 L31.01,-6 L31.01,6 L10.99,6 Z M10.99,-4.1 L31.01,-4.1 L31.01,4.1 L10.99,4.1 Z" fill="#bb3c31" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="GB1" data-model-z-mm="31.01 37.99" data-model-diameter-mm="21.94" data-hardware-id="GB1">
+<path d="M31.01,-10.97 L37.99,-10.97 L37.99,10.97 L31.01,10.97 Z M31.01,-4 L37.99,-4 L37.99,4 L31.01,4 Z" fill="#8898a7" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="S3" data-model-z-mm="37.99 48" data-model-diameter-mm="12" data-hardware-id="S3">
+<path d="M37.99,-6 L48,-6 L48,6 L37.99,6 Z M37.99,-4.1 L48,-4.1 L48,4.1 L37.99,4.1 Z" fill="#76519a" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="W3" data-model-z-mm="48 49.6" data-model-diameter-mm="16" data-hardware-id="W3">
+<path d="M48,-8 L49.6,-8 L49.6,8 L48,8 Z M48,-4.2 L49.6,-4.2 L49.6,4.2 L48,4.2 Z" fill="#69747d" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="N1" data-model-z-mm="49.6 57.6" data-model-diameter-mm="13" data-hardware-id="N1">
+<path d="M49.6,-6.5 L57.6,-6.5 L57.6,6.5 L49.6,6.5 Z M49.6,-4 L57.6,-4 L57.6,4 L49.6,4 Z" fill="#69747d" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="fixed-axle" data-model-z-mm="-36.902 63.098" data-model-diameter-mm="8">
+<path d="M-36.902,-4 L63.098,-4 L63.098,4 L-36.902,4 Z " fill="#454b50" fill-rule="evenodd" stroke="#544b40" stroke-width=".06"/>
+</g>
+<g data-model-id="CAP1" data-model-z-mm="47.4 66.598" data-model-diameter-mm="20.6" data-hardware-id="CAP1">
+<path d="M47.4,9.3 L48.4,10.3 L64.598,10.3 L66.598,8.3 L66.598,0 L64.598,0 L64.598,8.3 L48,8.3 L47.9,7.6 L47.75,7.6 L47.4,8.3 Z M47.4,-9.3 L48.4,-10.3 L64.598,-10.3 L66.598,-8.3 L66.598,0 L64.598,0 L64.598,-8.3 L48,-8.3 L47.9,-7.6 L47.75,-7.6 L47.4,-8.3 Z" fill="#145d99" fill-rule="nonzero" stroke="#544b40" stroke-width=".06"/></g>
+<path d="M41.098,-3.8 l.6,7.6 M42.348,-3.8 l.6,7.6 M43.598,-3.8 l.6,7.6 M44.848,-3.8 l.6,7.6 M46.098,-3.8 l.6,7.6 M47.348,-3.8 l.6,7.6 M48.598,-3.8 l.6,7.6 M49.848,-3.8 l.6,7.6 M51.098,-3.8 l.6,7.6 M52.348,-3.8 l.6,7.6 M53.598,-3.8 l.6,7.6 M54.848,-3.8 l.6,7.6 M56.098,-3.8 l.6,7.6 M57.348,-3.8 l.6,7.6 M58.598,-3.8 l.6,7.6 M59.848,-3.8 l.6,7.6 M61.098,-3.8 l.6,7.6 M62.348,-3.8 l.6,7.6" stroke="#c4c9cc" stroke-width=".08" fill="none"/></g>
+</g>
+<rect x="390" y="175" width="680" height="270" fill="none" stroke="#d08b20" stroke-width="1.5"/>
+<g aria-label="blue layer 1: BT1">
+<path d="M659,154 V171" stroke="#145d99"/>
+<circle cx="659" cy="147" r="7" fill="white" stroke="#145d99"/>
+<text x="659" y="152" text-anchor="middle" font-size="13" fill="#145d99">1</text></g>
+<g aria-label="blue layer 2: H2">
+<path d="M677,154 V171" stroke="#145d99"/>
+<circle cx="677" cy="147" r="7" fill="white" stroke="#145d99"/>
+<text x="677" y="152" text-anchor="middle" font-size="13" fill="#145d99">2</text></g>
+<g aria-label="blue layer 3: B1-B8 + C1">
+<path d="M695,154 V171" stroke="#145d99"/>
+<circle cx="695" cy="147" r="7" fill="white" stroke="#145d99"/>
+<text x="695" y="152" text-anchor="middle" font-size="13" fill="#145d99">3</text></g>
+<g aria-label="blue layer 4: H1">
+<path d="M713,154 V171" stroke="#145d99"/>
+<circle cx="713" cy="147" r="7" fill="white" stroke="#145d99"/>
+<text x="713" y="152" text-anchor="middle" font-size="13" fill="#145d99">4</text></g>
+<g aria-label="blue layer 5: BT2">
+<path d="M731,154 V171" stroke="#145d99"/>
+<circle cx="731" cy="147" r="7" fill="white" stroke="#145d99"/>
+<text x="731" y="152" text-anchor="middle" font-size="13" fill="#145d99">5</text></g>
+<g aria-label="gold layer 1: GT1">
+<path d="M821,154 V171" stroke="#997019"/>
+<circle cx="821" cy="147" r="7" fill="white" stroke="#997019"/>
+<text x="821" y="152" text-anchor="middle" font-size="13" fill="#997019">1</text></g>
+<g aria-label="gold layer 2: GH">
+<path d="M839,154 V171" stroke="#997019"/>
+<circle cx="839" cy="147" r="7" fill="white" stroke="#997019"/>
+<text x="839" y="152" text-anchor="middle" font-size="13" fill="#997019">2</text></g>
+<g aria-label="gold layer 3: G1-G8 + C2">
+<path d="M857,154 V171" stroke="#997019"/>
+<circle cx="857" cy="147" r="7" fill="white" stroke="#997019"/>
+<text x="857" y="152" text-anchor="middle" font-size="13" fill="#997019">3</text></g>
+<g aria-label="gold layer 4: F">
+<path d="M875,154 V171" stroke="#997019"/>
+<circle cx="875" cy="147" r="7" fill="white" stroke="#997019"/>
+<text x="875" y="152" text-anchor="middle" font-size="13" fill="#997019">4</text></g>
+<g aria-label="gold layer 5: M">
+<path d="M893,154 V171" stroke="#997019"/>
+<circle cx="893" cy="147" r="7" fill="white" stroke="#997019"/>
+<text x="893" y="152" text-anchor="middle" font-size="13" fill="#997019">5</text></g>
+<text x="695" y="266" text-anchor="middle" font-size="14" font-weight="bold">BB1</text>
+<text x="857" y="266" text-anchor="middle" font-size="14" font-weight="bold">GB1</text>
+<text x="412.688" y="315" text-anchor="middle" font-size="14" font-weight="bold" fill="white">BH</text>
+<text x="971.6" y="283" text-anchor="middle" font-size="12" font-weight="bold">N1</text>
+<text x="776" y="316" text-anchor="middle" font-size="14" font-weight="bold" fill="white">AXLE 8 mm</text>
+<text x="1080" y="375" font-size="17" font-weight="bold" fill="#145d99">CAP1</text>
+<path d="M1075,370 H1031.588" stroke="#145d99"/>
+<path d="M584,459 V474 M674.06,459 V474 M584,468 H674.06" fill="none" stroke="#23776b" stroke-width="1.2"/>
+<text x="629.03" y="492" text-anchor="middle" font-size="17" fill="#23776b">S1 rear: 15.01 mm</text>
+<path d="M715.94,513 V528 M836.06,513 V528 M715.94,522 H836.06" fill="none" stroke="#bb3c31" stroke-width="1.2"/>
+<text x="776" y="546" text-anchor="middle" font-size="17" fill="#bb3c31">S2 middle: 20.02 mm</text>
+<path d="M877.94,459 V474 M938,459 V474 M877.94,468 H938" fill="none" stroke="#76519a" stroke-width="1.2"/>
+<text x="907.97" y="492" text-anchor="middle" font-size="17" fill="#76519a">S3 front: 10.01 mm</text>
+<path d="M433.388,358 V451 H433.388 V564" fill="none" stroke="#69747d"/>
+<rect x="416.388" y="565" width="34" height="23" rx="3" fill="white" stroke="#69747d"/>
+<text x="433.388" y="582" text-anchor="middle" font-size="15" font-weight="bold">W1</text>
+<path d="M579.2,358 V451 H525 V564" fill="none" stroke="#69747d"/>
+<rect x="508" y="565" width="34" height="23" rx="3" fill="white" stroke="#69747d"/>
+<text x="525" y="582" text-anchor="middle" font-size="15" font-weight="bold">W2</text>
+<path d="M942.8,358 V451 H1010 V564" fill="none" stroke="#69747d"/>
+<rect x="993" y="565" width="34" height="23" rx="3" fill="white" stroke="#69747d"/>
+<text x="1010" y="582" text-anchor="middle" font-size="15" font-weight="bold">W3</text>
+<path d="M650,616 H710 M650,611 V621 M710,611 V621" stroke="#544b40"/>
+<text x="680" y="641" text-anchor="middle" font-size="15">10 mm scale bar</text>
+<text x="390" y="679" font-size="19" font-weight="bold">ALL THREE SLEEVES ARE STATIONARY METAL, NOT PLYWOOD.</text>
+<text x="390" y="713" font-size="17" font-weight="bold" fill="#23776b">S1: rear sleeve</text>
+<text x="665" y="713" font-size="17" font-weight="bold" fill="#bb3c31">S2: middle sleeve</text>
+<text x="940" y="713" font-size="17" font-weight="bold" fill="#76519a">S3: front sleeve</text>
+<text x="390" y="737" font-size="16">W2 to BB1 INNER race</text>
+<text x="665" y="737" font-size="16">BB1 to GB1 INNER races</text>
+<text x="940" y="737" font-size="16">GB1 INNER race to W3</text>
+<text x="390" y="773" font-size="16">BB1: blue bearing</text>
+<text x="665" y="773" font-size="16">GB1: gold bearing</text>
+<text x="940" y="773" font-size="16">N1: steel M8 locking nut</text>
+<text x="390" y="803" font-size="16">W1: bolt-head washer</text>
+<text x="665" y="803" font-size="16">W2: rear fixed washer</text>
+<text x="940" y="803" font-size="16">W3: front fixed washer</text>
+<text x="390" y="835" font-size="16">All 3 washers: 8.4 mm ID x 16 mm OD x 1.6 mm thick. BH = bolt head.</text>
+<text x="390" y="865" font-size="16" fill="#145d99">CAP1: stationary 20.6 mm TPU 95A cap. CAD and STL supplied; test fit first.</text>
+<text x="390" y="895" font-size="16">The metal nut clamps the inner-race stack. The cover carries NO clamp load.</text>
+<text x="390" y="925" font-size="16">100 mm bolt / 78 mm smooth shank shown NOMINALLY. Measure the actual bolt.</text>
+<text x="390" y="955" font-size="16">Acceptable measured smooth length: 75.392-84.002 mm; also check journal fit.</text>
+<text x="390" y="985" font-size="16">Thread/runout must stay clear of both bearings. Supplier tolerance alone does NOT prove fit.</text>
+<text x="390" y="1015" font-size="16">Bare rotor gap: 12 mm. H1-to-GH gap: 18 mm. Rotating envelopes: 5 mm clear.</text>
+<text x="390" y="1045" font-size="16">Full round handle is 5.6 mm behind the rear rotating envelope, nominally.</text>
+<text x="390" y="1075" font-size="16">S1 is 5 mm longer than IR3 to clear the unflattened handle. Do not use the old rear sleeve.</text>
+<text x="390" y="1105" font-size="16">Handle fragments are cropped; the 1447.8 mm length and lower taper are NOT compressed.</text>
+<text x="390" y="1135" font-size="16">M3 bolts lie outside this central slice. Bearing interiors and thread profiles are schematic.</text>
+<text x="390" y="1165" font-size="16">All geometry scales equally in X and Y. B and D are enlarged 6 times relative to A.</text>
+<text x="390" y="1187" font-size="15">Sleeve colors identify parts, not paint. CAP1 is a non-structural, untested TPU prototype.</text>
+<text x="30" y="789" font-size="19" font-weight="bold">D. HANDLE SECTION - 3:1</text>
+<g data-view-scale="6" transform="translate(175 900) scale(6)" id="handle-section">
+<path data-mount-id="handle-flat-section" data-seat-width-mm="22.702" d="M11.351,0 L11.351,0.4696 L11.351,0.9386 L11.351,1.4066 L11.351,1.8732 L11.351,2.3377 L11.351,2.7997 L11.351,3.2588 L11.351,3.7143 L11.351,4.1659 L11.351,4.613 L11.351,5.0551 L11.351,5.4919 L11.351,5.9228 L11.351,6.3473 L11.351,6.765 L11.351,7.1755 L11.351,7.5783 L11.351,7.973 L11.351,8.3591 L11.351,8.7363 L11.0935,9.1042 L10.7897,9.4623 L10.4743,9.8102 L10.1477,10.1477 L9.8102,10.4743 L9.4623,10.7897 L9.1042,11.0935 L8.7363,11.3854 L8.3591,11.6652 L7.973,11.9324 L7.5783,12.1869 L7.1755,12.4283 L6.765,12.6565 L6.3473,12.871 L5.9228,13.0718 L5.4919,13.2586 L5.0551,13.4312 L4.613,13.5894 L4.1659,13.7331 L3.7143,13.862 L3.2588,13.9761 L2.7997,14.0752 L2.3377,14.1593 L1.8732,14.2282 L1.4066,14.2819 L0.9386,14.3203 L0.4696,14.3433 L0,14.351 L-0.4696,14.3433 L-0.9386,14.3203 L-1.4066,14.2819 L-1.8732,14.2282 L-2.3377,14.1593 L-2.7997,14.0752 L-3.2588,13.9761 L-3.7143,13.862 L-4.1659,13.7331 L-4.613,13.5894 L-5.0551,13.4312 L-5.4919,13.2586 L-5.9228,13.0718 L-6.3473,12.871 L-6.765,12.6565 L-7.1755,12.4283 L-7.5783,12.1869 L-7.973,11.9324 L-8.3591,11.6652 L-8.7363,11.3854 L-9.1042,11.0935 L-9.4623,10.7897 L-9.8102,10.4743 L-10.1477,10.1477 L-10.4743,9.8102 L-10.7897,9.4623 L-11.0935,9.1042 L-11.351,8.7363 L-11.351,8.3591 L-11.351,7.973 L-11.351,7.5783 L-11.351,7.1755 L-11.351,6.765 L-11.351,6.3473 L-11.351,5.9228 L-11.351,5.4919 L-11.351,5.0551 L-11.351,4.613 L-11.351,4.1659 L-11.351,3.7143 L-11.351,3.2588 L-11.351,2.7997 L-11.351,2.3377 L-11.351,1.8732 L-11.351,1.4066 L-11.351,0.9386 L-11.351,0.4696 L-11.351,0 L-11.351,-0.4696 L-11.351,-0.9386 L-11.351,-1.4066 L-11.351,-1.8732 L-11.351,-2.3377 L-11.351,-2.7997 L-11.351,-3.2588 L-11.351,-3.7143 L-11.351,-4.1659 L-11.351,-4.613 L-11.351,-5.0551 L-11.351,-5.4919 L-11.351,-5.9228 L-11.351,-6.3473 L-11.351,-6.765 L-11.351,-7.1755 L-11.351,-7.5783 L-11.351,-7.973 L-11.351,-8.3591 L-11.351,-8.7363 L-11.0935,-9.1042 L-10.7897,-9.4623 L-10.4743,-9.8102 L-10.1477,-10.1477 L-9.8102,-10.4743 L-9.4623,-10.7897 L-9.1042,-11.0935 L-8.7363,-11.3854 L-8.3591,-11.6652 L-7.973,-11.9324 L-7.5783,-12.1869 L-7.1755,-12.4283 L-6.765,-12.6565 L-6.3473,-12.871 L-5.9228,-13.0718 L-5.4919,-13.2586 L-5.0551,-13.4312 L-4.613,-13.5894 L-4.1659,-13.7331 L-3.7143,-13.862 L-3.2588,-13.9761 L-2.7997,-14.0752 L-2.3377,-14.1593 L-1.8732,-14.2282 L-1.4066,-14.2819 L-0.9386,-14.3203 L-0.4696,-14.3433 L0,-14.351 L0.4696,-14.3433 L0.9386,-14.3203 L1.4066,-14.2819 L1.8732,-14.2282 L2.3377,-14.1593 L2.7997,-14.0752 L3.2588,-13.9761 L3.7143,-13.862 L4.1659,-13.7331 L4.613,-13.5894 L5.0551,-13.4312 L5.4919,-13.2586 L5.9228,-13.0718 L6.3473,-12.871 L6.765,-12.6565 L7.1755,-12.4283 L7.5783,-12.1869 L7.973,-11.9324 L8.3591,-11.6652 L8.7363,-11.3854 L9.1042,-11.0935 L9.4623,-10.7897 L9.8102,-10.4743 L10.1477,-10.1477 L10.4743,-9.8102 L10.7897,-9.4623 L11.0935,-9.1042 L11.351,-8.7363 L11.351,-8.3591 L11.351,-7.973 L11.351,-7.5783 L11.351,-7.1755 L11.351,-6.765 L11.351,-6.3473 L11.351,-5.9228 L11.351,-5.4919 L11.351,-5.0551 L11.351,-4.613 L11.351,-4.1659 L11.351,-3.7143 L11.351,-3.2588 L11.351,-2.7997 L11.351,-2.3377 L11.351,-1.8732 L11.351,-1.4066 L11.351,-0.9386 L11.351,-0.4696 Z M-11.351,-4.25 L11.351,-4.25 L11.351,4.25 L-11.351,4.25 Z" fill="#d8b98a" fill-rule="evenodd" stroke="#866b46" stroke-width=".12"/>
+<path d="M-15.351,-4 H15.351 V4 H-15.351 Z" fill="#454b50"/>
+</g>
+<text x="30" y="1029" font-size="16">Pole nominal OD: 28.702 mm</text>
+<text x="30" y="1059" font-size="16">Flats: 3 mm deep on EACH side</text>
+<text x="30" y="1089" font-size="16">Seat to seat: 22.702 mm</text>
+<text x="30" y="1119" font-size="16">Flat width: 17.562 mm</text>
+<text x="30" y="1149" font-size="16">Cross-hole: 8.5 mm; flats 24 mm long</text>
+<text x="30" y="1179" font-size="16">Hole 40 mm from UNTAPERED end</text>
+<path d="M40,1195 H1160" stroke="#c8c0b3"/>
+<text x="40" y="1220" font-size="22" font-weight="bold">C. PLYWOOD ORDER - REAR TO FRONT (numbers match B)</text>
+<text x="98" y="1245" font-size="18" fill="#145d99">Blue: 13 pieces</text>
+<text x="658" y="1245" font-size="18" fill="#997019">Gold: 13 pieces</text>
+<rect x="40" y="1254" width="1120" height="40" fill="white" stroke="#c8c0b3"/>
+<g data-part-ids="BT1" data-layer-z-mm="0 3">
+<text x="65" y="1279" text-anchor="middle" font-size="17">1</text>
+<text x="98" y="1279" font-size="18" font-weight="bold" fill="#145d99">BT1</text>
+<text x="295" y="1279" font-size="16">Rear retainer</text>
+<text x="580" y="1279" text-anchor="end" font-size="16">0-3 mm</text>
+</g><g data-part-ids="GT1" data-layer-z-mm="27 30">
+<text x="625" y="1279" text-anchor="middle" font-size="17">1</text>
+<text x="658" y="1279" font-size="18" font-weight="bold" fill="#997019">GT1</text>
+<text x="865" y="1279" font-size="16">Rear retainer</text>
+<text x="1145" y="1279" text-anchor="end" font-size="16">27-30 mm</text>
+</g>
+<rect x="40" y="1294" width="1120" height="40" fill="#f7f6f2" stroke="#c8c0b3"/>
+<g data-part-ids="H2" data-layer-z-mm="3 6">
+<text x="65" y="1319" text-anchor="middle" font-size="17">2</text>
+<text x="98" y="1319" font-size="18" font-weight="bold" fill="#145d99">H2</text>
+<text x="295" y="1319" font-size="16">Rear plate</text>
+<text x="580" y="1319" text-anchor="end" font-size="16">3-6 mm</text>
+</g><g data-part-ids="GH" data-layer-z-mm="30 33">
+<text x="625" y="1319" text-anchor="middle" font-size="17">2</text>
+<text x="658" y="1319" font-size="18" font-weight="bold" fill="#997019">GH</text>
+<text x="865" y="1319" font-size="16">Rear plate</text>
+<text x="1145" y="1319" text-anchor="end" font-size="16">30-33 mm</text>
+</g>
+<rect x="40" y="1334" width="1120" height="40" fill="white" stroke="#c8c0b3"/>
+<g data-part-ids="B1 B2 B3 B4 B5 B6 B7 B8 C1" data-layer-z-mm="6 9">
+<text x="65" y="1359" text-anchor="middle" font-size="17">3</text>
+<text x="98" y="1359" font-size="18" font-weight="bold" fill="#145d99">B1-B8 + C1</text>
+<text x="295" y="1359" font-size="16">One ray/infill plane</text>
+<text x="580" y="1359" text-anchor="end" font-size="16">6-9 mm</text>
+</g><g data-part-ids="C2 G1 G2 G3 G4 G5 G6 G7 G8" data-layer-z-mm="33 36">
+<text x="625" y="1359" text-anchor="middle" font-size="17">3</text>
+<text x="658" y="1359" font-size="18" font-weight="bold" fill="#997019">G1-G8 + C2</text>
+<text x="865" y="1359" font-size="16">One ray/infill plane</text>
+<text x="1145" y="1359" text-anchor="end" font-size="16">33-36 mm</text>
+</g>
+<rect x="40" y="1374" width="1120" height="40" fill="#f7f6f2" stroke="#c8c0b3"/>
+<g data-part-ids="H1" data-layer-z-mm="9 12">
+<text x="65" y="1399" text-anchor="middle" font-size="17">4</text>
+<text x="98" y="1399" font-size="18" font-weight="bold" fill="#145d99">H1</text>
+<text x="295" y="1399" font-size="16">Front root cover</text>
+<text x="580" y="1399" text-anchor="end" font-size="16">9-12 mm</text>
+</g><g data-part-ids="F" data-layer-z-mm="36 39">
+<text x="625" y="1399" text-anchor="middle" font-size="17">4</text>
+<text x="658" y="1399" font-size="18" font-weight="bold" fill="#997019">F</text>
+<text x="865" y="1399" font-size="16">Front window plate</text>
+<text x="1145" y="1399" text-anchor="end" font-size="16">36-39 mm</text>
+</g>
+<rect x="40" y="1414" width="1120" height="40" fill="white" stroke="#c8c0b3"/>
+<g data-part-ids="BT2" data-layer-z-mm="12 15">
+<text x="65" y="1439" text-anchor="middle" font-size="17">5</text>
+<text x="98" y="1439" font-size="18" font-weight="bold" fill="#145d99">BT2</text>
+<text x="295" y="1439" font-size="16">Front retainer</text>
+<text x="580" y="1439" text-anchor="end" font-size="16">12-15 mm</text>
+</g><g data-part-ids="M" data-layer-z-mm="39 42">
+<text x="625" y="1439" text-anchor="middle" font-size="17">5</text>
+<text x="658" y="1439" font-size="18" font-weight="bold" fill="#997019">M</text>
+<text x="865" y="1439" font-size="16">Medallion/front retainer</text>
+<text x="1145" y="1439" text-anchor="end" font-size="16">39-42 mm</text>
+</g>
+<path d="M600,1254 V1454" stroke="#c8c0b3"/>
+<text x="600" y="1485" text-anchor="middle" font-size="17">Each numbered layer is 3 mm thick. Rays and infill share ONE plane; they are not stacked.</text>
+<text x="600" y="1515" text-anchor="middle" font-size="16">Rear to front: BH - W1 - HANDLE - W2 - S1 - BB1 - S2 - GB1 - S3 - W3 - N1. CAP1 covers the front.</text>
+<text x="600" y="1545" text-anchor="middle" font-size="16">Brown = 4 outer-race shim packs, 1.01 mm per face. Sleeves touch INNER races only.</text>
+<text x="600" y="1575" text-anchor="middle" font-size="16">Nominal design only: verify handle seats, axle fit, nut engagement, cover fit and mounting strength before fabrication.</text>
+<text x="600" y="1605" text-anchor="middle" font-size="15">Print standalone SVG at 100% for labelled scales. Browser resizing preserves proportions, not physical print size.</text>
+</g></svg>

@@ -1,0 +1,14 @@
+{
+  "name": "ukrainian-christmas-star",
+  "version": "1.0.0",
+  "private": true,
+  "description": "550 mm laser-cut Ukrainian Christmas star with independent rotors and a layered Bethlehem centre",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build-project.mjs",
+    "test": "node --test scripts/cutting-set.test.mjs"
+  }
+}

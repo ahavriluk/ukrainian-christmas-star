@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260mm" height="150mm" viewBox="0 0 1040 600" role="img" aria-labelledby="fit-title fit-desc">
+<title id="fit-title">2. CENTRE ONE BEARING WITH EQUAL OUTER-RACE SHIMS</title><desc id="fit-desc">Assembled blue centre at 3:1; gold equivalent IDs are also identified. Bearing width 6.98 mm and two 1.01 mm outer-race shim packs fill the 9 mm core pocket.</desc>
+<defs><clipPath id="blue-core-clip"><rect x="120" y="110" width="330" height="325"/></clipPath>
+<clipPath id="gold-core-clip"><rect x="650" y="110" width="330" height="325"/></clipPath>
+<clipPath id="bearing-pocket-clip"><rect x="330" y="90" width="265" height="320"/></clipPath>
+<clipPath id="sleeve-stack-clip"><rect x="70" y="100" width="560" height="285"/></clipPath></defs>
+<rect width="1040" height="600" fill="#f7f6f2"/>
+<g font-family="Arial,sans-serif" fill="#292721">
+<text x="30" y="35" font-size="25" font-weight="bold">2. CENTRE ONE BEARING WITH EQUAL OUTER-RACE SHIMS</text>
+
+<text x="378" y="76" text-anchor="middle" font-size="17" font-weight="bold">BT1</text><text x="414" y="76" text-anchor="middle" font-size="17" font-weight="bold">H2</text><text x="450" y="76" text-anchor="middle" font-size="17" font-weight="bold">C1</text><text x="486" y="76" text-anchor="middle" font-size="17" font-weight="bold">H1</text><text x="522" y="76" text-anchor="middle" font-size="17" font-weight="bold">BT2</text>
+<g clip-path="url(#bearing-pocket-clip)"><g data-fit-scale="12" transform="translate(360 250) scale(12)">
+<g data-fit-id="BT1" data-fit-range-mm="0 3" data-fit-od-mm="90" data-fit-bore-mm="18">
+<path d="M0,-45 L3,-45 L3,45 L0,45 Z M0,-9 L3,-9 L3,9 L0,9 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g>
+<g data-fit-id="H2" data-fit-range-mm="3 6" data-fit-od-mm="284" data-fit-bore-mm="22">
+<path d="M3,-142 L6,-142 L6,142 L3,142 Z M3,-11 L6,-11 L6,11 L3,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="C1" data-fit-range-mm="6 9" data-fit-od-mm="174" data-fit-bore-mm="22">
+<path d="M6,-87 L9,-87 L9,87 L6,87 Z M6,-11 L9,-11 L9,11 L6,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="H1" data-fit-range-mm="9 12" data-fit-od-mm="284" data-fit-bore-mm="22">
+<path d="M9,-142 L12,-142 L12,142 L9,142 Z M9,-11 L12,-11 L12,11 L9,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g>
+<g data-fit-id="BT2" data-fit-range-mm="12 15" data-fit-od-mm="90" data-fit-bore-mm="18">
+<path d="M12,-45 L15,-45 L15,45 L12,45 Z M12,-9 L15,-9 L15,9 L12,9 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g>
+<g data-fit-id="rear-outer-shim" data-fit-range-mm="3 4.01" data-fit-od-mm="21.8" data-fit-bore-mm="18.55">
+<path d="M3,-10.9 L4.01,-10.9 L4.01,10.9 L3,10.9 Z M3,-9.275 L4.01,-9.275 L4.01,9.275 L3,9.275 Z" fill="#ae6a36" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g>
+<g data-fit-id="front-outer-shim" data-fit-range-mm="10.99 12" data-fit-od-mm="21.8" data-fit-bore-mm="18.55">
+<path d="M10.99,-10.9 L12,-10.9 L12,10.9 L10.99,10.9 Z M10.99,-9.275 L12,-9.275 L12,9.275 L10.99,9.275 Z" fill="#ae6a36" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g>
+<g data-fit-id="BB1" data-fit-range-mm="4.01 10.99" data-fit-od-mm="21.94" data-fit-bore-mm="8">
+<path d="M4.01,-10.97 L10.99,-10.97 L10.99,10.97 L4.01,10.97 Z M4.01,-4 L10.99,-4 L10.99,4 L4.01,4 Z" fill="#8898a7" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g>
+</g></g>
+<text x="30" y="152" font-size="18" font-weight="bold" fill="#ae6a36">REAR shim: 1.01 mm</text>
+<path d="M30,166 L320,166 L402.06,128" fill="none" stroke="#ae6a36" stroke-width="1.2"/>
+<text x="670" y="152" font-size="18" font-weight="bold" fill="#ae6a36">FRONT shim: 1.01 mm</text>
+<path d="M670,166 L610,166 L497.94,128" fill="none" stroke="#ae6a36" stroke-width="1.2"/>
+<text x="670" y="240" font-size="18" font-weight="bold">BB1 (blue) / GB1 (gold)</text>
+<text x="670" y="270" font-size="17">6.98 mm wide x 21.94 mm OD</text>
+<text x="670" y="300" font-size="17">Grey = measured bearing envelope.</text>
+<text x="670" y="330" font-size="17">Internal race / seal widths omitted.</text>
+<text x="30" y="250" font-size="17">Rear retainer</text>
+<text x="30" y="279" font-size="17">BT1 / GT1 stays removable.</text>
+<path d="M30,294 L315,294 L378,364" fill="none" stroke="#554c42" stroke-width="1.2"/>
+<path d="M396,438 L396,450" fill="none" stroke="#554c42" stroke-width="1.2"/>
+<path d="M504,438 L504,450" fill="none" stroke="#554c42" stroke-width="1.2"/><path d="M396,444 L504,444" fill="none" stroke="#554c42" stroke-width="1.2"/>
+<text x="450" y="469" text-anchor="middle" font-size="18" fill="#554c42">9 mm pocket = shim + 6.98 + shim</text>
+<text x="30" y="512" font-size="17">Fit from OPEN REAR: front shim first, then bearing, then rear shim. Bolt on BT1 / GT1 LAST.</text>
+<text x="30" y="543" font-size="17">Brown PETG rings: 21.8 mm OD / 18.55 mm ID. Gold: GT1-GH-C2-F-M. Scale 3:1.</text>
+<text x="30" y="583" font-size="15">Reference illustration only. Uniform scales; wood sections are cropped, not compressed. Verify actual fit before assembly.</text>
+</g></svg>

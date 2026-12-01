@@ -1,0 +1,82 @@
+{
+  "revision": "BETHLEHEM-M-APPLIQUE-LASER-02",
+  "status": "digital-toolpaths-checked-physical-tests-pending",
+  "units": "mm",
+  "toolpathsAreActualClosedVectors": true,
+  "flattenedPositionsNoTransforms": true,
+  "nativeCircularArcs": true,
+  "kerfCompensationMm": 0,
+  "materialThicknessMm": 3,
+  "backingCarrierHoleMm": 7.7,
+  "hexAcrossFlatsMm": 12.8,
+  "medallion": {
+    "diameterMm": 144,
+    "centreHoleMm": 18,
+    "screwSquareMm": 50,
+    "screwHoleMm": 3.4,
+    "engravingPaths": 1,
+    "starAndCrossEngravingRemoved": true
+  },
+  "stationaryRelief": {
+    "carrierDiameterMm": 24,
+    "starTipDiametersMm": [
+      128,
+      108,
+      88
+    ],
+    "thicknessAtNominalMaterialMm": 12,
+    "pocketDepthMm": 6,
+    "assumedHeadHeightMm": 5.5,
+    "crownClearanceMm": 0.5,
+    "centreSupportedLargeStarStrengthVerified": false
+  },
+  "accentMaterial": "birch plywood, same sheet as the other parts",
+  "accentThicknessMm": 3,
+  "accentAdhesiveThicknessMm": null,
+  "accentTipDiameterMm": 8,
+  "accentCount": 8,
+  "accentHeightClearanceVerified": false,
+  "nominalAccentGapBeforeAdhesiveAndTolerancesMm": 7.6,
+  "minimumSampledHoleToOutsideWebMm": 8.14939,
+  "minimumSampledPieceSeparationMm": 13,
+  "minimumSheetMarginMm": 5,
+  "includesCoupon": false,
+  "allPartsOnOnePlywoodSheet": true,
+  "pieceCountOnMainSheet": 13,
+  "cutFiles": [
+    {
+      "name": "CUT-01-plywood.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "pieceIds": [
+        "M",
+        "C",
+        "D1",
+        "D2",
+        "D3",
+        "MS1",
+        "MS2",
+        "MS3",
+        "MS4",
+        "MS5",
+        "MS6",
+        "MS7",
+        "MS8"
+      ],
+      "cutContourCount": 21,
+      "engravePathCount": 1,
+      "sha256": "5769cc206b3752c83a101e9098b32b541a449bdbcdcb21f56c307caf4290bfc1"
+    },
+    {
+      "name": "CUT-M-only.svg",
+      "widthMm": 154,
+      "heightMm": 154,
+      "pieceIds": [
+        "M"
+      ],
+      "cutContourCount": 6,
+      "engravePathCount": 1,
+      "sha256": "69374ddac50b799c5d2ff26f7c643d6ba305794fcf8dee6e37051f2d9d3df417"
+    }
+  ]
+}

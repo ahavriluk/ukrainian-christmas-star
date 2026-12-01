@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<title>CAP1 TPU 95A washer-retained prototype; dimensioned section at 4:1</title>
+<rect width="297" height="210" fill="#f7f6f2"/>
+<g font-family="Arial,sans-serif" fill="#292721">
+<text x="12" y="8" font-size="6" font-weight="bold">CAP1 - TPU 95A SNAP-OVER-WASHER PROTOTYPE</text>
+<text x="12" y="17" font-size="4">Nominal IR4 hardware | dimensions in mm | not a laser-cutting file</text>
+<g transform="translate(-78 -40) scale(4)" data-view-scale="4" id="cap1-section">
+<path d="M31,20 L35.6,20 L35.6,32 L31,32 Z M31,21.9 L35.6,21.9 L35.6,30.1 L31,30.1 Z" fill="#76519a" fill-rule="evenodd" stroke="#4b5055" stroke-width=".04"/><path d="M35.6,18 L37.2,18 L37.2,34 L35.6,34 Z M35.6,21.8 L37.2,21.8 L37.2,30.2 L35.6,30.2 Z" fill="#89939c" fill-rule="evenodd" stroke="#4b5055" stroke-width=".04"/><path d="M37.2,19.5 L45.2,19.5 L45.2,32.5 L37.2,32.5 Z M37.2,22 L45.2,22 L45.2,30 L37.2,30 Z" fill="#89939c" fill-rule="evenodd" stroke="#4b5055" stroke-width=".04"/><path d="M31,22 L50.698,22 L50.698,30 L31,30 Z " fill="#454b50" fill-rule="evenodd" stroke="#4b5055" stroke-width=".04"/>
+<path d="M35,35.3 L36,36.3 L52.198,36.3 L54.198,34.3 L54.198,26 L52.198,26 L52.198,34.3 L35.6,34.3 L35.5,33.6 L35.35,33.6 L35,34.3 Z M35,16.7 L36,15.7 L52.198,15.7 L54.198,17.7 L54.198,26 L52.198,26 L52.198,17.7 L35.6,17.7 L35.5,18.4 L35.35,18.4 L35,17.7 Z" fill="#145d99" fill-rule="nonzero" stroke="#273748" stroke-width=".06" data-cap-profile="true"/>
+</g>
+<text x="39" y="111" font-size="4">REAR / OPEN</text>
+<text x="111" y="111" font-size="4">FRONT / CLOSED</text>
+<text x="12" y="36" font-size="4" fill="#76519a">S3 sleeve (stationary)</text><path d="M55,35 H57 V44" fill="none" stroke="#4b5055" stroke-width=".12"/>
+<text x="169" y="39" font-size="4">Blue = flexible TPU cover</text><path d="M166,38 H123 V28" fill="none" stroke="#4b5055" stroke-width=".12"/>
+<text x="169" y="50" font-size="4">N1 = steel locking nut</text><path d="M166,49 H76 V44" fill="none" stroke="#4b5055" stroke-width=".12"/>
+<text x="169" y="61" font-size="4">W3 = 16 x 1.6 mm washer</text><path d="M166,60 H65.8 V33" fill="none" stroke="#4b5055" stroke-width=".12"/>
+<text x="169" y="72" font-size="4">M8 bolt tip: 1.5 mm clear</text><path d="M166,71 H127 V64" fill="none" stroke="#4b5055" stroke-width=".12"/>
+<text x="169" y="83" font-size="4">Cavity: 16.6 mm diameter</text>
+<text x="169" y="94" font-size="4">Throat: 15.2 mm diameter</text>
+<path d="M62,119 H138.792 M62,115 V123 M138.792,115 V123" fill="none" stroke="#4b5055" stroke-width=".3"/>
+<text x="99" y="130" text-anchor="middle" font-size="4">19.198 mm overall</text>
+<text x="169" y="108" font-size="4">Outside diameter: 20.6 mm</text>
+<text x="169" y="119" font-size="4">Front / cylindrical wall: 2 mm</text>
+<path d="M62,140 H102 M62,138 V142 M102,138 V142" stroke="#4b5055" stroke-width=".3"/>
+<text x="62" y="149" font-size="4">10 mm scale bar | section 4:1 at 100% print</text>
+<path d="M12,157 H285" stroke="#b8b4aa" stroke-width=".3"/>
+<text x="12" y="166" font-size="4">Retention: the 15.2 mm flexible throat stretches over W3, then sits BEHIND its outside rim.</text>
+<text x="12" y="176" font-size="4">Lip engagement: 0.4 mm radial. S3 clearance: 1.6 mm radial at 12 mm OD.</text>
+<text x="12" y="186" font-size="4">TPU ONLY. Metal carries all clamp load. Remove by peeling the rim, not twisting the nut.</text>
+<text x="12" y="196" font-size="4">Nominal fit checked digitally; print and test retention, creep and rotor clearance before use.</text>
+</g></svg>

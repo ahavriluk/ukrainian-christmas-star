@@ -1,0 +1,115 @@
+{
+  "design": {
+    "revision": "ORS-PETG-01",
+    "material": "PETG",
+    "units": "mm",
+    "quantity": 4,
+    "plywoodThicknessMm": 3,
+    "pocketDepthMm": 9,
+    "bearingWidthMm": 6.98,
+    "bearingOuterDiameterMm": 21.94,
+    "outerRaceBoundaryDiameterMm": 18.35,
+    "outsideDiameterMm": 21.8,
+    "insideDiameterMm": 18.55,
+    "thicknessMm": 1.01,
+    "radialShieldClearanceMm": 0.1,
+    "diametralOuterClearanceMm": 0.14,
+    "radialRingWidthMm": 1.625,
+    "retainerOpeningDiameterMm": 18,
+    "retainerSupportWidthMm": 1.625,
+    "profileRZMm": [
+      [
+        10.9,
+        0
+      ],
+      [
+        10.9,
+        1.01
+      ],
+      [
+        9.275,
+        1.01
+      ],
+      [
+        9.275,
+        0
+      ]
+    ],
+    "physicalStatus": "unprinted-PETG-prototype-contact-thickness-and-creep-checks-pending",
+    "measurementSource": "User baseline: plywood 3 mm, bearing width 6.98 mm, outer-race boundary diameter 18.35 mm; bearing OD 21.94 mm from earlier measurement. Current model parameters are recorded above."
+  },
+  "mesh": {
+    "status": "passed",
+    "watertight": true,
+    "singleConnectedSolid": true,
+    "throughHoles": 1,
+    "consistentOutwardNormals": true,
+    "degenerateTriangles": 0,
+    "duplicateTriangles": 0,
+    "facets": 192,
+    "vertices": 768,
+    "triangles": 1536,
+    "edges": 2304,
+    "eulerCharacteristic": 0,
+    "boundingBoxMm": [
+      [
+        -10.9,
+        10.9
+      ],
+      [
+        -10.9,
+        10.9
+      ],
+      [
+        0,
+        1.01
+      ]
+    ],
+    "signedVolumeMm3": 104.006537,
+    "analyticVolumeMm3": 104.025103,
+    "facetedBoreMinimumDiameterMm": 18.547517,
+    "printOrientation": "flat annular face on Z=0"
+  },
+  "serializedStl": {
+    "status": "passed",
+    "watertight": true,
+    "singleConnectedSolid": true,
+    "throughHoles": 1,
+    "consistentOutwardNormals": true,
+    "degenerateTriangles": 0,
+    "duplicateTriangles": 0,
+    "facets": 192,
+    "vertices": 768,
+    "triangles": 1536,
+    "edges": 2304,
+    "eulerCharacteristic": 0,
+    "boundingBoxMm": [
+      [
+        -10.9,
+        10.9
+      ],
+      [
+        -10.9,
+        10.9
+      ],
+      [
+        0,
+        1.01
+      ]
+    ],
+    "signedVolumeMm3": 104.006532,
+    "analyticVolumeMm3": 104.025103,
+    "facetedBoreMinimumDiameterMm": 18.547517,
+    "printOrientation": "flat annular face on Z=0"
+  },
+  "checks": [
+    "one connected watertight annulus, one through-hole",
+    "outward-oriented nondegenerate unique triangles",
+    "exact model thickness and diameters",
+    "serialized STL revalidated",
+    "faceted bore clears measured rim boundary",
+    "both equal shims and bearing fill the three-layer pocket",
+    "retainer supports the narrow outer shim ring; metal inner-race sleeves remain separate"
+  ],
+  "caveat": "User measurements and digital geometry only; printed accuracy, actual contact, wear, creep and free rotation remain untested."
+}

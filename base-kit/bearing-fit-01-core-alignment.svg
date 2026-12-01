@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260mm" height="150mm" viewBox="0 0 1040 600" role="img" aria-labelledby="fit-title fit-desc">
+<title id="fit-title">1. ALIGN THE THREE BEARING-SEAT LAYERS</title><desc id="fit-desc">Blue H2/C1/H1 and gold GH/C2/F have matching 22 mm nominal bores. Three 3 mm plywood planes form a 9 mm core. Central sections at 3:1.</desc>
+<defs><clipPath id="blue-core-clip"><rect x="120" y="110" width="330" height="325"/></clipPath>
+<clipPath id="gold-core-clip"><rect x="650" y="110" width="330" height="325"/></clipPath>
+<clipPath id="bearing-pocket-clip"><rect x="330" y="90" width="265" height="320"/></clipPath>
+<clipPath id="sleeve-stack-clip"><rect x="70" y="100" width="560" height="285"/></clipPath></defs>
+<rect width="1040" height="600" fill="#f7f6f2"/>
+<g font-family="Arial,sans-serif" fill="#292721">
+<text x="30" y="35" font-size="25" font-weight="bold">1. ALIGN THE THREE BEARING-SEAT LAYERS</text>
+
+<text x="280" y="73" text-anchor="middle" font-size="19" font-weight="bold" fill="#145d99">BLUE CORE</text>
+<text x="810" y="73" text-anchor="middle" font-size="19" font-weight="bold" fill="#997019">GOLD CORE</text>
+<text x="228" y="102" text-anchor="middle" font-size="17" font-weight="bold">H2</text><text x="264" y="102" text-anchor="middle" font-size="17" font-weight="bold">C1</text><text x="300" y="102" text-anchor="middle" font-size="17" font-weight="bold">H1</text><text x="758" y="102" text-anchor="middle" font-size="17" font-weight="bold">GH</text><text x="794" y="102" text-anchor="middle" font-size="17" font-weight="bold">C2</text><text x="830" y="102" text-anchor="middle" font-size="17" font-weight="bold">F</text>
+<g clip-path="url(#blue-core-clip)"><g data-fit-scale="12" transform="translate(210 270) scale(12)"><g data-fit-id="H2" data-fit-range-mm="0 3" data-fit-od-mm="284" data-fit-bore-mm="22">
+<path d="M0,-142 L3,-142 L3,142 L0,142 Z M0,-11 L3,-11 L3,11 L0,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="C1" data-fit-range-mm="3 6" data-fit-od-mm="174" data-fit-bore-mm="22">
+<path d="M3,-87 L6,-87 L6,87 L3,87 Z M3,-11 L6,-11 L6,11 L3,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="H1" data-fit-range-mm="6 9" data-fit-od-mm="284" data-fit-bore-mm="22">
+<path d="M6,-142 L9,-142 L9,142 L6,142 Z M6,-11 L9,-11 L9,11 L6,11 Z" fill="#145d99" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g></g></g>
+<g clip-path="url(#gold-core-clip)"><g data-fit-scale="12" transform="translate(740 270) scale(12)"><g data-fit-id="GH" data-fit-range-mm="0 3" data-fit-od-mm="230" data-fit-bore-mm="22">
+<path d="M0,-115 L3,-115 L3,115 L0,115 Z M0,-11 L3,-11 L3,11 L0,11 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="C2" data-fit-range-mm="3 6" data-fit-od-mm="134" data-fit-bore-mm="22">
+<path d="M3,-67 L6,-67 L6,67 L3,67 Z M3,-11 L6,-11 L6,11 L3,11 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g><g data-fit-id="F" data-fit-range-mm="6 9" data-fit-od-mm="230" data-fit-bore-mm="22">
+<path d="M6,-115 L9,-115 L9,115 L6,115 Z M6,-11 L9,-11 L9,11 L6,11 Z" fill="#dfb03e" fill-rule="evenodd" stroke="#554c42" stroke-width=".06"/></g></g></g>
+<path d="M150,270 H410 M680,270 H940" stroke="#69747d" stroke-dasharray="5 4"/>
+<text x="140" y="260" font-size="16">REAR</text><text x="365" y="260" font-size="16">FRONT</text>
+<text x="670" y="260" font-size="16">REAR</text><text x="895" y="260" font-size="16">FRONT</text>
+<path d="M210,453 L210,465" fill="none" stroke="#554c42" stroke-width="1.2"/>
+<path d="M318,453 L318,465" fill="none" stroke="#554c42" stroke-width="1.2"/><path d="M210,459 L318,459" fill="none" stroke="#554c42" stroke-width="1.2"/>
+<text x="264" y="484" text-anchor="middle" font-size="18" fill="#554c42">3t = 9 mm</text>
+<path d="M740,453 L740,465" fill="none" stroke="#554c42" stroke-width="1.2"/>
+<path d="M848,453 L848,465" fill="none" stroke="#554c42" stroke-width="1.2"/><path d="M740,459 L848,459" fill="none" stroke="#554c42" stroke-width="1.2"/>
+<text x="794" y="484" text-anchor="middle" font-size="18" fill="#554c42">3t = 9 mm</text>
+<text x="30" y="519" font-size="18">All six bores: 22 mm nominal. Coupon-select a close SLIDING bearing fit, not a forced fit.</text>
+<text x="30" y="549" font-size="17">Use M3 alignment holes and a straight removable bore mandrel. Rays share the infill plane. Sections: 3:1.</text>
+<text x="30" y="583" font-size="15">Reference illustration only. Uniform scales; wood sections are cropped, not compressed. Verify actual fit before assembly.</text>
+</g></svg>

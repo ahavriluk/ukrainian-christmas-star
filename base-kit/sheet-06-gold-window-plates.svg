@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="498mm" height="304.8mm" viewBox="0 0 498 304.8">
+<title>sheet-06-gold-window-plates.svg</title>
+<desc>IR3-single-bearing-cores. Gold front window plate F and rear window plate GH. TWO INDEPENDENT ROTORS: never glue or bolt blue to gold. All dimensions in millimeters, scale 1:1. RED #ff0000 = through cut; BLUE #0000ff = line engrave. Engrave first, interior cuts next, outlines last. Centerlines, no kerf compensation. Plywood calculation thickness 3 mm; measure actual material. Bearing pocket 22 mm nominal; calibrate first. No sheet border or labels are cut.</desc>
+<g id="ENGRAVE-BLUE" fill="none" stroke="#0000ff" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+<g id="engrave-GH"><path d="M397.1567,293.7634 L388.158,256.3599 L421.4177,242.5833 L441.5029,275.3946"/><path d="M468.5946,248.3029 L435.7833,228.2177 L449.5599,194.958 L486.9634,203.9567"/><path d="M486.9634,165.6433 L449.5599,174.642 L435.7833,141.3823 L468.5946,121.2971"/><path d="M441.5029,94.2054 L421.4177,127.0167 L388.158,113.2401 L397.1567,75.8366"/><path d="M358.8433,75.8366 L367.842,113.2401 L334.5823,127.0167 L314.4971,94.2054"/><path d="M287.4054,121.2971 L320.2167,141.3823 L306.4401,174.642 L269.0366,165.6433"/><path d="M269.0366,203.9567 L306.4401,194.958 L320.2167,228.2177 L287.4054,248.3029"/><path d="M314.4971,275.3946 L334.5823,242.5833 L367.842,256.3599 L358.8433,293.7634"/></g>
+</g>
+<g id="CUT-RED" fill="none" stroke="#ff0000" stroke-width="0.1">
+<g id="cut-F" data-rotor="gold">
+<circle cx="120" cy="120" r="11"/>
+<circle cx="95" cy="145" r="1.7"/>
+<circle cx="145" cy="145" r="1.7"/>
+<circle cx="145" cy="95" r="1.7"/>
+<circle cx="95" cy="95" r="1.7"/>
+<path d="M120,209 L108.7109,227.4084 L131.2891,227.4084 Z"/>
+<path d="M182.9325,182.9325 L187.9666,203.9318 L203.9318,187.9666 Z"/>
+<path d="M209,120 L227.4084,131.2891 L227.4084,108.7109 Z"/>
+<path d="M182.9325,57.0675 L203.9318,52.0334 L187.9666,36.0682 Z"/>
+<path d="M120,31 L131.2891,12.5916 L108.7109,12.5916 Z"/>
+<path d="M57.0675,57.0675 L52.0334,36.0682 L36.0682,52.0334 Z"/>
+<path d="M31,120 L12.5916,108.7109 L12.5916,131.2891 Z"/>
+<path d="M57.0675,182.9325 L36.0682,187.9666 L52.0334,203.9318 Z"/>
+<circle cx="120" cy="120" r="115"/>
+</g>
+<g id="cut-GH" data-rotor="gold">
+<circle cx="378" cy="184.8" r="11"/>
+<circle cx="353" cy="209.8" r="1.7"/>
+<circle cx="403" cy="209.8" r="1.7"/>
+<circle cx="403" cy="159.8" r="1.7"/>
+<circle cx="353" cy="159.8" r="1.7"/>
+<path d="M378,273.8 L366.7109,292.2084 L389.2891,292.2084 Z"/>
+<path d="M440.9325,247.7325 L445.9666,268.7318 L461.9318,252.7666 Z"/>
+<path d="M467,184.8 L485.4084,196.0891 L485.4084,173.5109 Z"/>
+<path d="M440.9325,121.8675 L461.9318,116.8334 L445.9666,100.8682 Z"/>
+<path d="M378,95.8 L389.2891,77.3916 L366.7109,77.3916 Z"/>
+<path d="M315.0675,121.8675 L310.0334,100.8682 L294.0682,116.8334 Z"/>
+<path d="M289,184.8 L270.5916,173.5109 L270.5916,196.0891 Z"/>
+<path d="M315.0675,247.7325 L294.0682,252.7666 L310.0334,268.7318 Z"/>
+<circle cx="378" cy="184.8" r="115"/>
+</g>
+</g>
+</svg>

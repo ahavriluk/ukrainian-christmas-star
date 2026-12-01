@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORS PETG - printable bearing shims</title><style>
+body{max-width:1100px;margin:24px auto;padding:0 20px;background:#f7f6f2;color:#292721;font:17px/1.5 Arial,sans-serif}
+a{color:#145d99}svg{width:100%;height:auto}.notice{padding:16px;background:#fff0d3;border-left:5px solid #b37b1b}
+table{border-collapse:collapse}td,th{padding:8px 15px;border:1px solid #aaa;text-align:left}code{background:#e9e5dc;padding:2px 5px}
+</style></head><body><h1>ORS-PETG-01: outer-race shims</h1>
+<p><a href="ORS-shim.scad">Editable OpenSCAD</a> &bull; <a href="ORS-shim.stl">Printable STL: ONE ring</a>
+ &bull; <a href="ORS-shim-dimensions.svg">Dimensioned SVG</a> &bull; <a href="shim-validation.json">Geometry checks</a></p>
+<div class="notice"><b>Print four separate, identical PETG rings.</b> One on each face of BB1 and GB1.
+These outer-race spacers are unprinted prototypes. They are <b>not</b> substitutes for S1/S2/S3 metal sleeves,
+M8 washers, the nut, or the TPU CAP1 cover. They must not carry the M8 axle clamp load.</div>
+<h2>Dimensions and measurement basis</h2><table><tr><th>Feature</th><th>Dimension</th></tr>
+<tr><td>Outside diameter</td><td>21.80 mm</td></tr>
+<tr><td>Inside diameter</td><td>18.55 mm</td></tr>
+<tr><td>Thickness, EACH face</td><td>1.010 mm</td></tr>
+<tr><td>Quantity</td><td>4; print the single-ring STL four times</td></tr>
+<tr><td>Plywood / three-plane pocket</td><td>3.000 / 9.000 mm</td></tr>
+<tr><td>Measured bearing width</td><td>6.980 mm</td></tr>
+<tr><td>Measured outer-race rim inner boundary</td><td>18.35 mm</td></tr></table>
+<p>The rim boundary is the diameter at the transition from the exposed outer steel rim to the shield/seal;
+it is not the 8 mm shaft hole. The opening adds 0.10 mm radial clearance to that measurement.
+The outside diameter is 0.14 mm smaller than the earlier measured bearing OD of
+21.94 mm. Nominal 608 designation and the Amazon listing do not verify actual rim contact.</p>
+<p>Thickness = (finished pocket depth - measured bearing width) / 2. Here the pocket assumes three uniform
+plywood layers and negligible glue lines. The updated 6.98 mm width replaces the earlier
+6.95 mm reference; do not use the earlier 1.025 mm shim value for this bearing.</p>
+<svg xmlns="http://www.w3.org/2000/svg" width="260mm" height="160mm" viewBox="0 0 1040 640" role="img" aria-labelledby="shim-title shim-desc">
+<title id="shim-title">ORS - printable PETG outer-race shim</title>
+<desc id="shim-desc">One flat ring, 21.8 mm OD, 18.55 mm ID, 1.01 mm thick. Print four. Both views use uniform 3:1 scale.</desc>
+<rect width="1040" height="640" fill="#f7f6f2"/>
+<g font-family="Arial,sans-serif" fill="#292721">
+<text x="30" y="38" font-size="25" font-weight="bold">ORS-PETG-01 - OUTER-RACE SHIM</text>
+<text x="30" y="72" font-size="18">Print FOUR separate identical rings. PETG. Measured-bearing prototype, not a precision metal shim.</text>
+<text x="250" y="111" text-anchor="middle" font-size="18" font-weight="bold">FACE VIEW - 3:1</text>
+<g transform="translate(250 260) scale(12)" data-shim-scale="12">
+<path data-shim-profile="face" fill="#ae6a36" fill-rule="evenodd" stroke="#554c42" stroke-width=".05"
+ d="M10.9,0 A10.9,10.9 0 1 0 -10.9,0 A10.9,10.9 0 1 0 10.9,0 Z M9.275,0 A9.275,9.275 0 1 0 -9.275,0 A9.275,9.275 0 1 0 9.275,0 Z"/>
+<circle r="9.175" fill="none" stroke="#bb3c31" stroke-width=".05" stroke-dasharray=".3 .15" data-shim-boundary-mm="18.35"/>
+</g>
+<path d="M119.19999999999999,412 V424 M380.8,412 V424 M119.19999999999999,418 H380.8" fill="none" stroke="#37434d"/>
+<text x="250" y="443" text-anchor="middle" font-size="18">Outside diameter 21.80 mm</text>
+<text x="30" y="485" font-size="18">Opening diameter: 18.55 mm</text>
+<text x="30" y="515" font-size="17" fill="#bb3c31">Red dashed: measured 18.35 mm rim boundary.</text>
+<text x="30" y="543" font-size="17">Hole clears this boundary by 0.10 mm radially.</text>
+<text x="630" y="111" text-anchor="middle" font-size="18" font-weight="bold">AXIAL SECTION - 3:1</text>
+<g transform="translate(625 260) scale(12)" data-shim-scale="12">
+<path data-shim-profile="section" fill="#ae6a36" fill-rule="evenodd" stroke="#554c42" stroke-width=".05"
+ d="M0,-10.9 H1.01 V10.9 H0 Z M0,-9.275 H1.01 V9.275 H0 Z"/>
+</g>
+<path d="M637.12,139 H700" fill="none" stroke="#554c42"/>
+<text x="713" y="143" font-size="18">Flat, square faces.</text>
+<text x="713" y="175" font-size="17">No countersink or taper.</text>
+<text x="713" y="237" font-size="18" font-weight="bold">1.625 mm radial ring width</text>
+<text x="713" y="270" font-size="17">No contact with shields</text>
+<text x="713" y="298" font-size="17">or bearing inner race.</text>
+<path d="M625,412 V424 M637.12,412 V424 M625,418 H637.12" fill="none" stroke="#37434d"/>
+<text x="631.06" y="443" text-anchor="middle" font-size="18">Thickness 1.010 mm</text>
+<text x="550" y="485" font-size="18">(9.000 mm pocket - 6.980 mm bearing) / 2</text>
+<text x="550" y="515" font-size="17">One ring at each bearing face; two bearings total.</text>
+<text x="550" y="543" font-size="17">Measure both finished faces; print fit must be checked.</text>
+<text x="30" y="590" font-size="17" font-weight="bold">Outer rings rotate with each star. S1, S2 and S3 remain METAL and stationary.</text>
+<text x="30" y="620" font-size="15">Reference drawing only, NOT laser toolpaths. Geometry is to scale; displayed/printed page size may vary.</text>
+</g></svg>
+<h2>Printing and matching the pair</h2><ol>
+<li>Use PETG, with a broad flat annular face on the bed (STL Z=0). No supports are intended.
+A 0.4 mm nozzle and 0.10 mm regular layers are a starting point; use your filament/printer settings.
+Make the narrow ring fully solid using perimeters/solid infill, and use the same settings for all four.</li>
+<li>Check the slicer’s actual final height. A model thickness of 1.010 mm is NOT proof of printed thickness.
+For the default 1.010 mm ring, a 0.210 mm first layer plus eight 0.100 mm layers totals 1.010 mm.
+Use this only if your slicer and printer support it; otherwise calibrate the print and measure, rather than blindly rounding.
+Do not scale the entire STL to change only its thickness.</li>
+<li>Print one ring first. Check both faces are flat and free from seam blobs, stringing and elephant foot.
+The <b>actual opening must clear the measured shield boundary with margin</b> (target ID 18.55 mm);
+the OD must slip into the pocket. Use calibrated hole/elephant-foot compensation if needed.
+The 0.10 mm CAD radial margin is not a guarantee of FDM accuracy.</li>
+<li>Measure thickness at several points with a micrometer or suitable caliper.
+Print four only after the first ring fits. Match each front/rear pair in thickness.
+Do not force or bend the plywood retainers to compensate for a thick print.
+If adjustment is needed, keep both ring faces flat; avoid uneven hand-sanding.</li></ol>
+<h2>Install and verify before cutting all rays</h2><ol>
+<li>Measure both bearing faces: the supplied rim boundary must apply to both bearings and both sides.
+Test each ring directly against the outer steel rim. It must sit flat, with a visible gap to the shield,
+not on a shield lip, outer-edge chamfer, or the inner race. Check the actual flat rim supports the ring.</li>
+<li>From the open rear of each core: front ring, bearing, rear ring, then removable BT1/GT1.
+The PETG rings rotate with that bearing outer race and star. Their faces space the outer race against the retainers.</li>
+<li>Finish the separate metal sleeve/inner-race clamp stack. Never replace those sleeves with PETG.
+Rotate each star independently with the other held still. There must be no shield rub, binding or wobble.
+Do not tighten the axle nut to hide a poor fit or preload the bearings.</li>
+<li>Recheck after use and temperature changes. PETG can deform/creep; strength, wear, heat resistance and long-term
+retention are not validated. Stop if the rings deform, loosen or bind. Use machined metal shims if stable fit cannot be maintained.</li></ol>
+<h2>Edit or regenerate</h2><p>Edit the measured parameters in <a href="ORS-shim.scad">OpenSCAD</a>, render (F6),
+then export STL. Node regeneration is also self-contained: <code>node .\generate-shims.mjs</code>.
+Options: <code>--plywood-thickness=3</code>, <code>--bearing-width=6.98</code>, <code>--rim-diameter=18.35</code>.
+Regeneration rewrites the generated CAD, guide and checks; save custom SCAD edits under another filename first.</p>
+<p>The digital checks confirm one closed annular solid, dimensions and geometric clearances, not physical printed fit.
+<a href="../START-HERE.html#bearing-fit">Assembly guide (full-star bundle only)</a>.</p></body></html>

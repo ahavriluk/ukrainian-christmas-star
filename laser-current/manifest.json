@@ -1,0 +1,131 @@
+{
+  "revision": "CURRENT-BETHLEHEM-02-GOLD-BORDER-3MM",
+  "status": "digital-geometry-checked-physical-tests-pending",
+  "units": "mm",
+  "material": "nominal 3 mm laser-compatible birch plywood",
+  "sheetCount": 7,
+  "pieceCount": 38,
+  "cutContours": 283,
+  "engravingPaths": 17,
+  "includesCoupon": false,
+  "kerfCompensationMm": 0,
+  "carrierHoleMm": 7.7,
+  "hexAcrossFlatsMm": 12.8,
+  "goldOuterFaceBorderWidthMm": 3,
+  "notes": [
+    "Cut each of these seven sheets once; do not also cut the base or centre-only source sheets.",
+    "Sheet 04 omits the original M and its star/cross engraving. Revised M is on sheet 07.",
+    "Gold face borders are paint only and add no cut or engraving paths.",
+    "Bells, ties, glue thickness, strength, fit and full physical rotation remain untested."
+  ],
+  "sheets": [
+    {
+      "file": "sheet-01-rays.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "partIds": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "G1",
+        "G2",
+        "BT1",
+        "BT2"
+      ],
+      "cutContours": 84,
+      "engravingPaths": 0,
+      "sha256": "f31c64c2bf5edcb0012791eebebc352713d4922398683f1b9c057a64ecd6c9a8"
+    },
+    {
+      "file": "sheet-02-rays.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "partIds": [
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "G3",
+        "G4",
+        "GT1"
+      ],
+      "cutContours": 78,
+      "engravingPaths": 0,
+      "sha256": "f8146051e0e6c26c655888e80fa5b7266f07b3f975c9d93b906d3bf1bb0a6899"
+    },
+    {
+      "file": "sheet-03-gold-rays.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "partIds": [
+        "G5",
+        "G6",
+        "G7",
+        "G8"
+      ],
+      "cutContours": 48,
+      "engravingPaths": 0,
+      "sha256": "00645ff56fef701c0c284d9d6f7b1836de869050cf6e680a1fccf83ccf12de3f"
+    },
+    {
+      "file": "sheet-04-blue-back-and-gold-center.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "partIds": [
+        "H2",
+        "C2"
+      ],
+      "cutContours": 12,
+      "engravingPaths": 8,
+      "sha256": "93614d4c0b0ca614be1a73e584b323db03661505b473bc273662bff2e6331835"
+    },
+    {
+      "file": "sheet-05-blue-front-and-infill.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "partIds": [
+        "H1",
+        "C1"
+      ],
+      "cutContours": 12,
+      "engravingPaths": 0,
+      "sha256": "958de16adb3b270db8b6f10195b0d4609fd896ad9b6b813f7f74c4b60fbba3aa"
+    },
+    {
+      "file": "sheet-06-gold-window-plates.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "partIds": [
+        "F",
+        "GH"
+      ],
+      "cutContours": 28,
+      "engravingPaths": 8,
+      "sha256": "f36e06ae78ce92f976f565590f1299e0d831f128fbb4fb8ef1dc6ab6f6cb9830"
+    },
+    {
+      "file": "sheet-07-bethlehem-centre.svg",
+      "widthMm": 498,
+      "heightMm": 304.8,
+      "partIds": [
+        "M",
+        "C",
+        "D1",
+        "D2",
+        "D3",
+        "MS1",
+        "MS2",
+        "MS3",
+        "MS4",
+        "MS5",
+        "MS6",
+        "MS7",
+        "MS8"
+      ],
+      "cutContours": 21,
+      "engravingPaths": 1,
+      "sha256": "5769cc206b3752c83a101e9098b32b541a449bdbcdcb21f56c307caf4290bfc1"
+    }
+  ]
+}
